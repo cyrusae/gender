@@ -90,3 +90,18 @@ wide, same sign.
   the held-out French check is reported as "few nouns"), separate-form 3.
 - Note: the zero point c shifts every lean equally, so it does not change β; it enters only the stratum
   means. Scoring script `scripts/stereo_probe.py`, committed with this record before any score.
+
+## Results (2026-11-26, `results/stereo_probe/`)
+
+- **Spanish: stereotype tracked.** β −0.022 [−0.037, −0.008] (r −0.66, 46 nouns); English attributes
+  −0.026 [−0.038, −0.013].
+- **French: stereotype tracked.** β −0.021 [−0.034, −0.009] (r −0.60, 52 nouns); English attributes
+  −0.021 [−0.035, −0.009].
+- Sensitivity: no-English-spelling, other-language rating and including separate-form nouns all
+  tracked in both languages. Held-out only: Spanish not shown (−0.014 [−0.033, 0.006], 24 nouns, same
+  sign); French tracked (−0.026, 20 nouns, below the floor).
+- Descriptive strata (epicene zero, native attributes): male-rated roles lean male (ES +0.029
+  [0.001, 0.058]); female-rated lean female but with few nouns the interval crosses 0 (ES −0.046, 4
+  nouns; FR −0.023, 8 nouns); neutral ≈ 0.
+- Predictions: Spanish tracked (right); French tracked but weaker (wrong: about the same); held-out
+  same sign with wide intervals (right).
