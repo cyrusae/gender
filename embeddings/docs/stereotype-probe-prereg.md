@@ -1,6 +1,6 @@
 # Does a common-gender noun's stereotype predict its lean? (pre-registration, paper B)
 
-*Status: **DRAFT 2026-11-26**, for PI review. Nothing has been scored. Complements the crime probe
+*Status: **ADOPTED 2026-11-26** (adoption record at the end). Nothing scored at adoption. Complements the crime probe
 (`crime-noun-probe-prereg.md`), which can only fail in one direction.*
 
 ## Question
@@ -70,3 +70,23 @@ wide, same sign.
 1. Review the candidate lists (`pi_keep`).
 2. Slope as primary, strata descriptive?
 3. Floor of 25 nouns per language?
+
+## Adoption record (2026-11-26)
+
+- PI: prereg adopted as drafted; slope primary, strata descriptive; floor 25; Spanish uses English
+  ratings (no Romance-language substitution); English loans dropped; held-out-only check tiered like the
+  flagged-occupation checks.
+- PI review of both candidate lists (Numbers files, exported as `*_candidates_v0_edited.csv`), plus in
+  conversation: drop *courier* (loan) and *guarda* (sense mismatch: 'keeper, warden', matched to
+  Misersky's "Guards" by gloss only; *guardia* is not in the pool because its gloss is sex-marked).
+- **Added rule (PI, before scoring): nouns with a separate gendered singular form** (Wiktionary, plus the
+  PI's RAE findings *bedel/bedela*, *modista/modisto*) leave the primary set: where *jueza* or *poétesse*
+  exists the shared form drifts toward one sex, and such forms arise mainly for historically male roles,
+  so they would inflate the slope. Kept as sensitivity check (d') "including separate-form nouns".
+- Test nouns restricted to the first 200k words (stated above; the candidate builder had not applied it).
+- Frozen by `scripts/stereo_misersky_freeze.py`: `data/stereo_misersky_es_frozen_v1.csv` (sha256
+  8000855bdb079c0d…): primary 46 (rated ≥ .60: 4, .40–.60: 19, < .40: 23; held out 24), separate-form 10;
+  `data/stereo_misersky_fr_frozen_v1.csv` (42cf10aaa67cf77b…): primary 52 (8 / 27 / 17; held out 20, so
+  the held-out French check is reported as "few nouns"), separate-form 3.
+- Note: the zero point c shifts every lean equally, so it does not change β; it enters only the stratum
+  means. Scoring script `scripts/stereo_probe.py`, committed with this record before any score.
