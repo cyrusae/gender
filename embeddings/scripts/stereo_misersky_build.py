@@ -4,7 +4,7 @@ role-noun norms (paper B; docs/stereotype-probe-prereg.md, DRAFT 2026-11-26). Bu
 Pool: common-gender person nouns (one form for both sexes: el/la periodista) by the rule of the frozen
 zero-point "common" set (zero_ref_lists.build), Zipf >= 2, gloss not sex-denoting. Matched to a Misersky
 role noun by the English gloss's plural (regular plural rule; -man -> -men). Rating = estimated share of
-women, 0-1 (Spanish: English rating, French: French rating; the other language's rating is kept).
+women, 0-1 (Spanish: English rating, French: French rating, Italian: Italian rating; the other language's rating is kept).
 Flags (for the PI's review; not dropped here):
   loan            the lemma is the English gloss itself or another English word (cheerleader, runner)
   in_exploratory  the noun was in the exploratory common-gender check (frozen zero-point "common" set)
@@ -13,6 +13,7 @@ Output data/stereo_misersky_{es,fr}_candidates_v0.csv with claude_suggest_unveri
     uv run python embeddings/scripts/stereo_misersky_build.py
 """
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -62,7 +63,7 @@ def main():
     idx = {n.lower(): r for n, r in zip(N.english, N.itertuples())}
     wn = _wordnet()
     EN = en_vocab()
-    for lang in ("es", "fr"):
+    for lang in os.environ.get("STEREO_LANGS", "es fr").split():
         d = pd.read_csv(ROOT / f"data/lexicon/{lang}_nouns.csv", low_memory=False)
         d["person_share"] = d.concept_en.map(lambda c: person_share(wn, c))
         personish = (d.person_share > 0.5) | (d.person_share.isna() & d.animacy_reason.astype(str).str.contains("gloss"))
@@ -75,14 +76,16 @@ def main():
         row = {x: idx[x.lower()] for x in com.role}
         com["en_rating"] = [row[x].en_m for x in com.role]
         com["fr_rating"] = [row[x].fr_m for x in com.role]
-        com["rating"] = com.en_rating if lang == "es" else com.fr_rating
-        frozen = set(pd.read_csv(OUT / f"zero_ref_{lang}_frozen_v1.csv", dtype=str).query("set == 'common'").lemma)
+        com["it_rating"] = [row[x].it_m for x in com.role]
+        com["rating"] = {"es": com.en_rating, "fr": com.fr_rating, "it": com.it_rating}[lang]
+        zr = OUT / (f"zero_ref_{lang}_frozen_v1.csv" if lang != "it" else "zero_ref_candidates_it_v0.csv")
+        frozen = set(pd.read_csv(zr, dtype=str).query("set == 'common'").lemma) if lang != "it" else set()  # Italian: no exploratory check yet
         com["in_exploratory"] = com.lemma.isin(frozen)
         loan = (com.lemma.str.lower() == com.concept_en.astype(str).str.lower()) | (com.lemma.isin(EN) & ~com.lemma.str.contains("[áéíóúñàâçèêëîïôûü]") & (com.lemma.str.len() > 3) & com.lemma.str.match(r"^[a-z]+$") & ~com.lemma.str.endswith(("ista", "iste", "ta", "te", "nte", "logue", "ogo", "ga")))  # fmt: skip
         com["loan"] = loan
         com["claude_suggest_unverified"] = ["drop: English loan" if x else "" for x in loan]
         com["pi_keep"] = ""
-        cols = ["lemma", "concept_en", "gloss", "zipf", "role", "rating", "en_rating", "fr_rating", "in_exploratory", "loan", "claude_suggest_unverified", "pi_keep"]
+        cols = ["lemma", "concept_en", "gloss", "zipf", "role", "rating", "en_rating", "fr_rating", "it_rating", "in_exploratory", "loan", "claude_suggest_unverified", "pi_keep"]
         com = com.sort_values("rating")[cols]
         com.to_csv(OUT / f"stereo_misersky_{lang}_candidates_v0.csv", index=False)
         print(lang, len(com), "loan", int(com.loan.sum()), "in_exploratory", int(com.in_exploratory.sum()), "| loans:", ", ".join(com[com.loan].lemma))
