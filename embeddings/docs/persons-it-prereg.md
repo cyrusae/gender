@@ -48,15 +48,23 @@ checks are exactly those of the Spanish/French preregistrations named below; onl
 5. English-default Q2–Q3 (`english-default-prereg.md` + addendum A's 38 sex-word pairs).
 6. Stereotype probe (`stereotype-probe-prereg.md`): slope of lean on rating.
 7. Counts companions for every retrieval result (descriptive).
+8. Crime probe (`crime-noun-probe-prereg.md`; added 2026-11-28, PI): crime lean L from the epicene
+   zero point, crime-specific contrast K against the other common-gender nouns, act-word set; floor 8;
+   leave-one-out, inanimate anchor, 50k-only and without sex-coded words (*boss, gangster*) as
+   robustness. Candidates: `scripts/crime_it_build.py` → `data/crime_candidates_it_v0.csv` (the
+   criteria used for Spanish/French, now written as a script); gendered pairs (*assassino/assassina*)
+   are listed but not analysed, as before. Crime nouns are removed from the Italian common-gender
+   anchor set at freeze, so K compares against non-crime nouns only.
 Not repeated: English-default Q1 (about English only); person-noun generic-masculine Δρ (fragile:
 verdicts flipped with vocabulary size in both languages).
 
 ## Predictions (Claude, before scoring)
 
 Spanish-like: occupation-specific intrusion (P2 < 0), persons near 0; plain-translation default
-stronger for occupations; stereotype tracked; plural intrusion present; MWEAT-0 inconclusive.
+stronger for occupations; stereotype tracked; plural intrusion present; MWEAT-0 inconclusive; crime nouns male-leaning, crime-specificity not shown.
 
 ## Open for the PI
 
-1. Review the candidate lists: persons, cues, anchors (epicene, common), stereotype-probe nouns.
+1. Review the candidate lists: persons, cues, anchors (epicene, common), stereotype-probe nouns, crime
+   nouns.
 2. Adopt as drafted?
