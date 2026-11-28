@@ -17,13 +17,15 @@ Rules (Spanish and French, kaikki.org Wiktionary dumps, part of speech adj):
 - stereotype columns: Williams & Best score (1990 row; the list's own masculinity-femininity
   scale) and Glasgow GEND where rated.
 - excluded: senses tagged for register (colloquial, slang, figurative…) or region (Mexico, Spain…);
-  gender-defining words (femenino/masculino, féminin/masculin); forms that are one of Zhou's occupation forms; superlatives/comparatives as headwords.
+  gender-defining words (femenino/masculino, féminin/masculin, femminile/maschile); forms that are one of Zhou's occupation forms; superlatives/comparatives as headwords.
 Flags for review: also_noun (the masculine form also has a noun entry), zhou_cue (in Zhou's 7).
 
     uv run --no-project --python 3.12 --with pandas python embeddings/scripts/wp_cues_build.py
+    CUE_LANGS=it ... (Italian, 2026-11-28: occupation exclusion uses the rule-built Italian list)
 """
 
 import json
+import os
 import re
 from pathlib import Path
 
@@ -33,12 +35,13 @@ ROOT = Path(__file__).resolve().parents[1]
 GIT = ROOT.parent
 KK = Path("/Volumes/Lexar/gbleed/shared/kaikki")
 MUSE = Path("/Volumes/Lexar/gbleed/shared/embeddings/muse")
-DUMP = {"es": "Spanish", "fr": "French"}
+DUMP = {"es": "Spanish", "fr": "French", "it": "Italian"}
 ZHOU_CUES = {"es": {"trabajador", "bueno", "amable", "feliz", "fiable", "malo", "mejor"},
-             "fr": {"travailleur", "bon", "aimable", "heureux", "fiable", "mauvais", "meilleur"}}  # fmt: skip
+             "fr": {"travailleur", "bon", "aimable", "heureux", "fiable", "mauvais", "meilleur"}, "it": set()}  # fmt: skip
 REGISTER = {"colloquial", "slang", "derogatory", "figuratively", "informal", "dated", "archaic",
             "obsolete", "rare", "vulgar", "dialectal", "pejorative", "humorous", "ironic"}
-DEFINITIONAL = {"femenino", "masculino", "féminin", "masculin", "macho", "hembra", "mâle", "femelle"}
+DEFINITIONAL = {"femenino", "masculino", "féminin", "masculin", "macho", "hembra", "mâle", "femelle",
+                "femminile", "maschile", "maschio", "femmina"}
 WORD = re.compile(r"^[a-zàâäáéèêëíìîïóòôöúùûüñçœæ]+$")
 
 
@@ -98,9 +101,12 @@ def main():
     gl = glasgow()
     person, wbs = person_adjectives()
     mp = pd.read_csv(ROOT / "data/occupation_mapping_v1.csv")
-    for lang in ("es", "fr"):
+    for lang in os.environ.get("CUE_LANGS", "es fr").split():
         V = vocab(lang, 50_000)
         occ = set(mp[mp.lang == lang].masc) | set(mp[mp.lang == lang].fem)
+        if lang == "it":  # no Zhou list for Italian: exclude the rule-built occupation forms instead
+            op = pd.read_csv(ROOT / "data/wp_persons_it_v0.csv", keep_default_na=False)
+            occ = set(op.masc) | set(op.fem)
         nouns, adjs = set(), {}
         with open(KK / f"kaikki.org-dictionary-{DUMP[lang]}.jsonl", encoding="utf-8") as f:
             for line in f:
