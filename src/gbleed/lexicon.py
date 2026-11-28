@@ -34,7 +34,7 @@ from . import paths
 
 NLTK_DIR = Path("data/raw/nltk_data")
 LEX_DIR = Path("data/lexicon")
-LANG_NAMES = {"de": "German", "es": "Spanish", "ru": "Russian", "fr": "French"}
+LANG_NAMES = {"de": "German", "es": "Spanish", "ru": "Russian", "fr": "French", "it": "Italian"}
 URL = "https://kaikki.org/dictionary/{name}/kaikki.org-dictionary-{name}.jsonl"
 
 GENDER_TAGS = {"masculine": "m", "feminine": "f", "neuter": "n"}
@@ -60,6 +60,7 @@ WORD_RE = {
     "es": re.compile(r"^[a-záéíóúüñ]+$"),
     "ru": re.compile(r"^[а-яё]+$"),  # page titles are unstressed and lowercase
     "fr": re.compile(r"^[a-zàâäçéèêëîïôöùûüÿœæ]+$"),  # no elided, hyphenated or multiword forms
+    "it": re.compile(r"^[a-zàèéìíîòóùú]+$"),  # no elided (l'), hyphenated or multiword forms
 }
 
 # ---- animacy heuristics -----------------------------------------------------
@@ -150,6 +151,13 @@ def fr_morphology(word: str, gender: str) -> dict:
     else:
         regular = ""
     return {"fr_suffix": "-" + suf if suf else "", "fr_suffix_regular": regular, "fr_final_e": word.endswith("e")}
+
+
+def it_morphology(word: str, gender: str) -> dict:
+    """Italian: -o masculine / -a feminine as the regular cue (-e and others carry no cue)."""
+    ending = word[-1] if word[-1] in "oa" else "other"
+    regular = "" if ending == "other" or gender not in ("m", "f") else ("yes" if gender == {"o": "m", "a": "f"}[ending] else "no")
+    return {"it_ending": ending, "it_regular": regular}
 
 
 def ru_head(expansion: str) -> str:
@@ -537,6 +545,8 @@ def build_lexicon(lang: str, force_download: bool = False) -> pd.DataFrame:
             row.update(ru_morphology(word, gender, tags, [h for e in ents for h in e["heads"]]))
         elif lang == "fr":
             row.update(fr_morphology(word, gender))
+        elif lang == "it":
+            row.update(it_morphology(word, gender))
         else:
             row.update(es_morphology(word, gender, first["etymology"], tags))
         rows.append(row)

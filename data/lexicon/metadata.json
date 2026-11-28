@@ -68,5 +68,23 @@
       "uncertain": 10325,
       "animate": 7629
     }
+  },
+  "it": {
+    "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl",
+    "dump_mtime": "2026-11-28T14:51:53.460000+00:00",
+    "dump_sha256": "f112deb9747b7f33f4247da4999dfba0aa739bb4aaff9dd42fdf0615918a9c11",
+    "built": "2026-11-28T18:51:51+00:00",
+    "n_lemmas": 57646,
+    "by_gender": {
+      "m": 29845,
+      "f": 24677,
+      "multi": 3123,
+      "n": 1
+    },
+    "by_animacy": {
+      "inanimate": 31883,
+      "uncertain": 14433,
+      "animate": 11330
+    }
   }
 }
