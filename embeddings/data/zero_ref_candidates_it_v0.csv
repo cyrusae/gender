@@ -82,7 +82,7 @@ epicene,banchiere,m,banker,banker (all senses),3.53,wordnet:noun.person,1.0,True
 epicene,jolly,m,joker,joker,3.52,wordnet:noun.person,1.0,True,False,,,
 epicene,zar,m,tsar,"tsar, czar",3.52,wordnet:noun.person,1.0,True,False,,,
 epicene,aggressore,m,aggressor,"aggressor, attacker, assailant, mugger",3.51,wordnet:noun.person,1.0,True,False,,,
-epicene,cela,m,chela,chela (pupil),3.5,wordnet:noun.person,1.0,True,False,,,
+epicene,cela,m,chela,chela (pupil),3.5,wordnet:noun.person,1.0,True,False,,drop: rare Hindi loan 'chela' (a guru's disciple); its frequency comes from the verb form cela (celare 'to hide'),
 epicene,muratore,m,mason,"mason, bricklayer",3.5,people-category;wordnet:noun.person,1.0,True,False,,,
 epicene,mascotte,f,mascot,mascot,3.5,wordnet:noun.person,1.0,True,False,,,
 epicene,maggiordomo,m,butler,"butler, majordomo",3.5,wordnet:noun.person,1.0,True,False,6.353,check: concept rated clearly gendered (Glasgow),
