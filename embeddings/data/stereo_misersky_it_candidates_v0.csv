@@ -9,7 +9,7 @@ brigatista,terrorist,"a terrorist, especially one belonging to the Red Brigades"
 batterista,drummer,"drummer, percussionist",3.32,Drummers,0.23,0.26,0.25,0.23,False,False,,
 presidente,president,"president, head (leader)",5.44,Presidents,0.24,0.16,0.15,0.24,False,False,,
 golfista,golfer,golfer,2.51,Golfers,0.25,0.27,0.24,0.25,False,False,,
-agricola,farmer,farmer,4.16,Farmers,0.26,0.27,0.27,0.26,False,True,drop: English loan,
+agricola,farmer,farmer,4.16,Farmers,0.26,0.27,0.27,0.26,False,False,,
 cestista,basketball player,"basketball player, basketballer",2.39,Basketball players,0.27,0.23,0.27,0.27,False,False,,
 vice,deputy,"deputy, substitute, vice",4.56,Deputies,0.27,0.41,0.3,0.27,False,True,drop: English loan,
 detective,detective,detective,3.99,Detectives,0.3,0.33,0.32,0.3,False,True,drop: English loan,
