@@ -88,7 +88,7 @@ Freeze: `scripts/it_freeze.py`, `scripts/stereo_misersky_freeze.py` (`STEREO_LAN
   kept as Spanish *monstruo* (PI's note asked; flagged in `s6_pi_borderline` with *divinità*, *anima*).
   Crime nouns removed: *bandito, boss, delinquente, fuorilegge, gangster, sicario*. sha256
   7e816a41aa26897a2100608fe41bbd0028684a4fd72199bbb2a4f39adae9dcad; re-saved with the S7 flag column
-  (below), sha256 3ae141d651261ebb1c7388e660bc329f7f57e781d9cc3b99b9815e372bf36a1a.
+  (below), sha256 aacaf86ca09946b232d096154d012c5ce615d819d8d1ae7034258ffdc7b612c3.
 - **Robustness S7 (PI, 2026-11-28, before any anchor-based score):** the 10 kept epicenes whose concept
   Glasgow rates clearly gendered (all masculine nouns, male-rated: *guardia, boia, banchiere,
   controllore, falegname, pugile, commendatore, carnefice, minatore, titano*) are flagged
