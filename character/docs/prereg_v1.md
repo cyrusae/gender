@@ -222,3 +222,10 @@ Batch 1 is the final dataset. Coder frozen at commit `7475b9f` (`character/code_
 
 Any change after sign-off is logged in `docs/decisions.md` with date and reason, and reported in the
 write-up.
+
+**2026-11-28 correction after the original analysis.** The PI included *frindle* in generation at a
+friend’s request. It was outside the planned analysis. The original Q5 modifier-frame average
+accidentally included it through the full phrase list. The corrected primary Q5 estimate uses
+the 80 planned phrases. The original output is preserved in commit `6e5b5d2`. The separate Q2
+frame estimates called for in §1 were tabulated from the final batch at the same time, with
+pointwise confidence intervals. [Analysis audit](../../docs/writeups/character-study-analysis-audit.md)

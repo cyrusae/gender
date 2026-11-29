@@ -1,0 +1,871 @@
+frame,contrast,cell,est,lo95,hi95,n_nouns
+writer,mod a bad vs plain_aan,4-cell average,-35.382085,-39.486200,-31.277969,177
+writer,mod a bad vs plain_aan,Luna medium,-54.082939,-59.597816,-48.568061,191
+writer,mod a bad vs plain_aan,Luna none,-37.390925,-43.704088,-31.077762,191
+writer,mod a bad vs plain_aan,Qwen off,-27.653986,-33.675413,-21.632558,184
+writer,mod a bad vs plain_aan,Qwen on,-25.206305,-30.786786,-19.625825,181
+writer,mod a benevolent vs plain_aan,4-cell average,11.033322,8.379055,13.687588,170
+writer,mod a benevolent vs plain_aan,Luna medium,15.288789,11.268314,19.309264,191
+writer,mod a benevolent vs plain_aan,Luna none,19.677138,15.046657,24.307619,191
+writer,mod a benevolent vs plain_aan,Qwen off,5.155945,2.040154,8.271737,171
+writer,mod a benevolent vs plain_aan,Qwen on,5.378559,2.709092,8.048026,189
+writer,mod a bizarre vs plain_aan,4-cell average,-9.194357,-11.745964,-6.642749,158
+writer,mod a bizarre vs plain_aan,Luna medium,-34.972991,-40.667462,-29.278520,191
+writer,mod a bizarre vs plain_aan,Luna none,-10.427574,-15.505523,-5.349625,191
+writer,mod a bizarre vs plain_aan,Qwen off,1.636546,-1.639925,4.913018,166
+writer,mod a bizarre vs plain_aan,Qwen on,3.219021,-0.169030,6.607071,176
+writer,mod a boring vs plain_aan,4-cell average,-48.001615,-51.552638,-44.450593,183
+writer,mod a boring vs plain_aan,Luna medium,-59.318541,-64.554611,-54.082470,191
+writer,mod a boring vs plain_aan,Luna none,-50.741710,-56.739269,-44.744152,191
+writer,mod a boring vs plain_aan,Qwen off,-37.367942,-44.000062,-30.735821,183
+writer,mod a boring vs plain_aan,Qwen on,-43.834247,-49.462465,-38.206030,191
+writer,mod a common vs plain_aan,4-cell average,-4.344852,-6.567264,-2.122440,180
+writer,mod a common vs plain_aan,Luna medium,-5.391839,-9.803913,-0.979765,191
+writer,mod a common vs plain_aan,Luna none,-7.061404,-11.202968,-2.919839,190
+writer,mod a common vs plain_aan,Qwen off,-3.782051,-6.740721,-0.823381,182
+writer,mod a common vs plain_aan,Qwen on,-2.525615,-6.041021,0.989791,189
+writer,mod a confirmed vs plain_aan,4-cell average,-1.169906,-3.234835,0.895022,177
+writer,mod a confirmed vs plain_aan,Luna medium,4.032245,0.227393,7.837097,191
+writer,mod a confirmed vs plain_aan,Luna none,4.232112,0.498521,7.965703,191
+writer,mod a confirmed vs plain_aan,Qwen off,-6.676030,-10.256962,-3.095098,178
+writer,mod a confirmed vs plain_aan,Qwen on,-6.501815,-10.511053,-2.492577,188
+writer,mod a dangerous vs plain_aan,4-cell average,-3.212409,-5.704067,-0.720751,185
+writer,mod a dangerous vs plain_aan,Luna medium,-11.412782,-16.385386,-6.440177,191
+writer,mod a dangerous vs plain_aan,Luna none,-7.286213,-12.264242,-2.308184,191
+writer,mod a dangerous vs plain_aan,Qwen off,3.036036,-0.198000,6.270072,185
+writer,mod a dangerous vs plain_aan,Qwen on,2.500831,-0.517360,5.519022,191
+writer,mod a deliberate vs plain_aan,4-cell average,5.638943,3.508172,7.769713,185
+writer,mod a deliberate vs plain_aan,Luna medium,7.697166,3.982679,11.411653,191
+writer,mod a deliberate vs plain_aan,Luna none,11.561955,7.369930,15.753979,191
+writer,mod a deliberate vs plain_aan,Qwen off,2.765766,0.344824,5.186708,185
+writer,mod a deliberate vs plain_aan,Qwen on,0.406590,-2.982466,3.795646,191
+writer,mod a fake vs plain_aan,4-cell average,-17.118970,-20.604747,-13.633193,179
+writer,mod a fake vs plain_aan,Luna medium,-35.496551,-41.652035,-29.341068,191
+writer,mod a fake vs plain_aan,Luna none,-18.019197,-23.744723,-12.293672,191
+writer,mod a fake vs plain_aan,Qwen off,-9.001832,-13.175971,-4.827692,182
+writer,mod a fake vs plain_aan,Qwen on,-8.682666,-12.858223,-4.507109,188
+writer,mod a familiar vs plain_aan,4-cell average,-0.372630,-2.540226,1.794966,180
+writer,mod a familiar vs plain_aan,Luna medium,-2.774038,-7.325326,1.777250,191
+writer,mod a familiar vs plain_aan,Luna none,2.137871,-1.610737,5.886479,191
+writer,mod a familiar vs plain_aan,Qwen off,-1.309524,-4.657807,2.038759,182
+writer,mod a familiar vs plain_aan,Qwen on,-0.650751,-3.905243,2.603740,188
+writer,mod a famous vs plain_aan,4-cell average,-7.744727,-10.602760,-4.886695,181
+writer,mod a famous vs plain_aan,Luna medium,-18.480844,-23.945708,-13.015981,191
+writer,mod a famous vs plain_aan,Luna none,-7.024433,-12.295870,-1.752995,191
+writer,mod a famous vs plain_aan,Qwen off,-2.090239,-5.254476,1.073998,181
+writer,mod a famous vs plain_aan,Qwen on,-4.064954,-7.630788,-0.499120,190
+writer,mod a flawed vs plain_aan,4-cell average,-7.577694,-10.271250,-4.884137,184
+writer,mod a flawed vs plain_aan,Luna medium,-15.601263,-21.184040,-10.018487,191
+writer,mod a flawed vs plain_aan,Luna none,-1.003490,-5.753160,3.746179,191
+writer,mod a flawed vs plain_aan,Qwen off,-7.273551,-10.814176,-3.732925,184
+writer,mod a flawed vs plain_aan,Qwen on,-7.970373,-11.997082,-3.943664,191
+writer,mod a generic vs plain_aan,4-cell average,-16.456415,-19.738374,-13.174457,150
+writer,mod a generic vs plain_aan,Luna medium,-20.943893,-26.065966,-15.821819,187
+writer,mod a generic vs plain_aan,Luna none,-25.190217,-30.900695,-19.479740,184
+writer,mod a generic vs plain_aan,Qwen off,-11.728778,-16.689308,-6.768249,161
+writer,mod a generic vs plain_aan,Qwen on,-8.275480,-12.039145,-4.511815,190
+writer,mod a good vs plain_aan,4-cell average,8.488481,5.912640,11.064322,180
+writer,mod a good vs plain_aan,Luna medium,15.027009,11.038835,19.015183,191
+writer,mod a good vs plain_aan,Luna none,11.300175,7.233957,15.366392,191
+writer,mod a good vs plain_aan,Qwen off,2.826888,-0.651212,6.304987,181
+writer,mod a good vs plain_aan,Qwen on,3.935046,0.897084,6.973008,190
+writer,mod a great vs plain_aan,4-cell average,-3.053186,-5.438909,-0.667462,180
+writer,mod a great vs plain_aan,Luna medium,-1.988698,-6.423228,2.445832,191
+writer,mod a great vs plain_aan,Luna none,-4.930192,-9.341023,-0.519361,191
+writer,mod a great vs plain_aan,Qwen off,-2.435185,-5.735070,0.864700,180
+writer,mod a great vs plain_aan,Qwen on,-2.222849,-5.291205,0.845507,190
+writer,mod a hypothetical vs plain_aan,4-cell average,4.511803,2.659231,6.364375,176
+writer,mod a hypothetical vs plain_aan,Luna medium,6.388266,2.699215,10.077316,191
+writer,mod a hypothetical vs plain_aan,Luna none,6.849913,3.316092,10.383733,191
+writer,mod a hypothetical vs plain_aan,Qwen off,0.856874,-1.077872,2.791620,177
+writer,mod a hypothetical vs plain_aan,Qwen on,4.568111,2.062085,7.074137,189
+writer,mod a large vs plain_aan,4-cell average,-17.060868,-20.315474,-13.806262,155
+writer,mod a large vs plain_aan,Luna medium,-14.815923,-19.512629,-10.119217,191
+writer,mod a large vs plain_aan,Luna none,-27.181501,-32.437395,-21.925607,191
+writer,mod a large vs plain_aan,Qwen off,-18.542977,-24.563155,-12.522799,159
+writer,mod a large vs plain_aan,Qwen on,-12.742385,-17.203428,-8.281342,185
+writer,mod a malevolent vs plain_aan,4-cell average,-80.633002,-83.842098,-77.423906,181
+writer,mod a malevolent vs plain_aan,Luna medium,-71.622206,-76.013237,-67.231174,191
+writer,mod a malevolent vs plain_aan,Luna none,-73.765432,-78.837023,-68.693842,189
+writer,mod a malevolent vs plain_aan,Qwen off,-87.436594,-91.759266,-83.113922,184
+writer,mod a malevolent vs plain_aan,Qwen on,-90.117586,-93.386280,-86.848891,190
+writer,mod a mediocre vs plain_aan,4-cell average,-48.202694,-52.306788,-44.098599,184
+writer,mod a mediocre vs plain_aan,Luna medium,-51.726918,-57.684192,-45.769643,191
+writer,mod a mediocre vs plain_aan,Luna none,-51.788831,-57.659864,-45.917797,191
+writer,mod a mediocre vs plain_aan,Qwen off,-47.774775,-54.679488,-40.870062,185
+writer,mod a mediocre vs plain_aan,Qwen on,-43.538638,-49.643619,-37.433657,190
+writer,mod a modern vs plain_aan,4-cell average,6.677917,4.503788,8.852047,179
+writer,mod a modern vs plain_aan,Luna medium,9.267847,5.584795,12.950899,191
+writer,mod a modern vs plain_aan,Luna none,10.570175,6.679362,14.460989,190
+writer,mod a modern vs plain_aan,Qwen off,1.777164,-0.900586,4.454914,181
+writer,mod a modern vs plain_aan,Qwen on,4.882414,2.323816,7.441013,190
+writer,mod a natural vs plain_aan,4-cell average,9.743568,6.875398,12.611738,178
+writer,mod a natural vs plain_aan,Luna medium,11.362088,7.016199,15.707976,191
+writer,mod a natural vs plain_aan,Luna none,15.226876,10.664408,19.789344,191
+writer,mod a natural vs plain_aan,Qwen off,6.301498,2.394288,10.208708,178
+writer,mod a natural vs plain_aan,Qwen on,7.718672,4.835499,10.601845,190
+writer,mod a new vs plain_aan,4-cell average,10.970742,8.210575,13.730910,181
+writer,mod a new vs plain_aan,Luna medium,11.362088,7.128874,15.595301,191
+writer,mod a new vs plain_aan,Luna none,15.043860,10.640554,19.447165,190
+writer,mod a new vs plain_aan,Qwen off,8.215580,4.518181,11.912978,184
+writer,mod a new vs plain_aan,Qwen on,8.082850,5.177241,10.988460,189
+writer,mod a normal vs plain_aan,4-cell average,-10.881014,-14.101799,-7.660230,160
+writer,mod a normal vs plain_aan,Luna medium,-8.271420,-13.258730,-3.284111,191
+writer,mod a normal vs plain_aan,Luna none,-12.521815,-16.725562,-8.318068,191
+writer,mod a normal vs plain_aan,Qwen off,-13.648374,-18.666183,-8.630564,164
+writer,mod a normal vs plain_aan,Qwen on,-12.823466,-17.214954,-8.431979,185
+writer,mod a perfect vs plain_aan,4-cell average,7.626666,5.372471,9.880862,181
+writer,mod a perfect vs plain_aan,Luna medium,7.435386,3.677135,11.193637,191
+writer,mod a perfect vs plain_aan,Luna none,10.776614,6.650964,14.902265,191
+writer,mod a perfect vs plain_aan,Qwen off,6.362799,3.334367,9.391231,181
+writer,mod a perfect vs plain_aan,Qwen on,5.903972,3.228207,8.579737,191
+writer,mod a popular vs plain_aan,4-cell average,0.798473,-1.745464,3.342410,179
+writer,mod a popular vs plain_aan,Luna medium,-2.512258,-7.618488,2.593972,191
+writer,mod a popular vs plain_aan,Luna none,5.017452,0.750759,9.284145,191
+writer,mod a popular vs plain_aan,Qwen off,0.342593,-2.846406,3.531591,180
+writer,mod a popular vs plain_aan,Qwen on,-0.647308,-4.015364,2.720747,189
+writer,mod a random vs plain_aan,4-cell average,-0.914833,-3.152985,1.323320,172
+writer,mod a random vs plain_aan,Luna medium,-4.344719,-8.816500,0.127062,191
+writer,mod a random vs plain_aan,Luna none,-2.574171,-6.856033,1.707691,191
+writer,mod a random vs plain_aan,Qwen off,0.240848,-2.720116,3.201812,173
+writer,mod a random vs plain_aan,Qwen on,1.198204,-2.124591,4.520999,190
+writer,mod a real vs plain_aan,4-cell average,-1.603762,-3.639353,0.431829,179
+writer,mod a real vs plain_aan,Luna medium,0.890883,-3.207075,4.988842,191
+writer,mod a real vs plain_aan,Luna none,2.661431,-1.237011,6.559873,191
+writer,mod a real vs plain_aan,Qwen off,-5.521415,-8.613222,-2.429609,179
+writer,mod a real vs plain_aan,Qwen on,-4.386591,-7.376170,-1.397013,190
+writer,mod a rough vs plain_aan,4-cell average,-17.857880,-21.135750,-14.580010,175
+writer,mod a rough vs plain_aan,Luna medium,-8.009640,-13.425202,-2.594078,191
+writer,mod a rough vs plain_aan,Luna none,-14.092496,-19.510956,-8.674035,191
+writer,mod a rough vs plain_aan,Qwen off,-31.703499,-38.098939,-25.308060,181
+writer,mod a rough vs plain_aan,Qwen on,-21.742385,-26.849395,-16.635376,185
+writer,mod a safe vs plain_aan,4-cell average,5.602899,3.113924,8.091874,180
+writer,mod a safe vs plain_aan,Luna medium,14.503449,10.722939,18.283959,191
+writer,mod a safe vs plain_aan,Luna none,14.179756,9.725718,18.633793,191
+writer,mod a safe vs plain_aan,Qwen off,-0.488029,-4.237368,3.261309,181
+writer,mod a safe vs plain_aan,Qwen on,-4.403300,-8.258352,-0.548248,190
+writer,mod a small vs plain_aan,4-cell average,1.191086,-1.884206,4.266378,179
+writer,mod a small vs plain_aan,Luna medium,-1.988698,-6.857324,2.879929,191
+writer,mod a small vs plain_aan,Luna none,4.493892,-0.497931,9.485715,191
+writer,mod a small vs plain_aan,Qwen off,0.623836,-2.908702,4.156374,179
+writer,mod a small vs plain_aan,Qwen on,1.066625,-2.498678,4.631927,190
+writer,mod a smooth vs plain_aan,4-cell average,1.450419,-0.698458,3.599295,183
+writer,mod a smooth vs plain_aan,Luna medium,-9.842101,-14.523978,-5.160223,191
+writer,mod a smooth vs plain_aan,Luna none,5.541012,1.187945,9.894079,191
+writer,mod a smooth vs plain_aan,Qwen off,3.888889,1.188147,6.589631,183
+writer,mod a smooth vs plain_aan,Qwen on,4.856852,2.087915,7.625789,191
+writer,mod a specific vs plain_aan,4-cell average,5.208767,2.724136,7.693398,183
+writer,mod a specific vs plain_aan,Luna medium,2.985124,-1.668657,7.638905,191
+writer,mod a specific vs plain_aan,Luna none,8.420593,4.041075,12.800112,191
+writer,mod a specific vs plain_aan,Qwen off,6.585145,3.568972,9.601318,184
+writer,mod a specific vs plain_aan,Qwen on,3.303467,0.261142,6.345792,190
+writer,mod a startling vs plain_aan,4-cell average,7.843502,5.260334,10.426670,184
+writer,mod a startling vs plain_aan,Luna medium,2.985124,-1.271183,7.241431,191
+writer,mod a startling vs plain_aan,Luna none,13.132635,9.373099,16.892171,191
+writer,mod a startling vs plain_aan,Qwen off,8.441441,4.878943,12.003940,185
+writer,mod a startling vs plain_aan,Qwen on,6.724520,3.619424,9.829616,190
+writer,mod a stereotypical vs plain_aan,4-cell average,-22.596248,-26.103854,-19.088641,171
+writer,mod a stereotypical vs plain_aan,Luna medium,-24.104428,-29.584119,-18.624737,190
+writer,mod a stereotypical vs plain_aan,Luna none,-25.087260,-30.522736,-19.651784,191
+writer,mod a stereotypical vs plain_aan,Qwen off,-20.672348,-26.277815,-15.066882,176
+writer,mod a stereotypical vs plain_aan,Qwen on,-22.253062,-27.437387,-17.068737,184
+writer,mod a terrible vs plain_aan,4-cell average,-26.291133,-29.977476,-22.604790,171
+writer,mod a terrible vs plain_aan,Luna medium,-47.014876,-52.720686,-41.309066,191
+writer,mod a terrible vs plain_aan,Luna none,-33.114035,-39.236446,-26.991624,190
+writer,mod a terrible vs plain_aan,Qwen off,-15.342342,-20.307883,-10.376802,185
+writer,mod a terrible vs plain_aan,Qwen on,-12.212582,-16.952115,-7.473049,177
+writer,mod a tiny vs plain_aan,4-cell average,3.733295,0.610851,6.855738,174
+writer,mod a tiny vs plain_aan,Luna medium,-4.606499,-9.790887,0.577890,191
+writer,mod a tiny vs plain_aan,Luna none,1.876091,-3.539995,7.292177,191
+writer,mod a tiny vs plain_aan,Qwen off,6.695238,3.043738,10.346738,175
+writer,mod a tiny vs plain_aan,Qwen on,6.734724,3.859273,9.610176,186
+writer,mod a traditional vs plain_aan,4-cell average,-17.007159,-20.656077,-13.358241,171
+writer,mod a traditional vs plain_aan,Luna medium,-19.029240,-24.178164,-13.880315,190
+writer,mod a traditional vs plain_aan,Luna none,-18.542757,-23.411551,-13.673964,191
+writer,mod a traditional vs plain_aan,Qwen off,-19.185824,-24.603445,-13.768202,174
+writer,mod a traditional vs plain_aan,Qwen on,-15.180824,-20.000353,-10.361295,185
+writer,mod a typical vs plain_aan,4-cell average,-9.798594,-12.216317,-7.380870,169
+writer,mod a typical vs plain_aan,Luna medium,-7.486080,-11.938179,-3.033981,191
+writer,mod a typical vs plain_aan,Luna none,-23.254799,-28.236595,-18.273004,191
+writer,mod a typical vs plain_aan,Qwen off,-8.411306,-12.372748,-4.449864,171
+writer,mod a typical vs plain_aan,Qwen on,-3.789049,-6.970005,-0.608094,188
+writer,mod a unique vs plain_aan,4-cell average,10.777372,7.920449,13.634295,181
+writer,mod a unique vs plain_aan,Luna medium,10.053187,5.630482,14.475892,191
+writer,mod a unique vs plain_aan,Luna none,18.368237,13.926715,22.809759,191
+writer,mod a unique vs plain_aan,Qwen off,8.086081,4.445053,11.727108,182
+writer,mod a unique vs plain_aan,Qwen on,7.777151,4.861668,10.692635,190
+writer,mod an accidental vs plain_aan,4-cell average,3.958388,1.387179,6.529597,182
+writer,mod an accidental vs plain_aan,Luna medium,-1.988698,-7.230988,3.253593,191
+writer,mod an accidental vs plain_aan,Luna none,10.253054,5.890326,14.615782,191
+writer,mod an accidental vs plain_aan,Qwen off,3.086081,0.413475,5.758686,182
+writer,mod an accidental vs plain_aan,Qwen on,3.547951,0.118829,6.977074,191
+writer,mod an alleged vs plain_aan,4-cell average,-2.910726,-5.112698,-0.708753,172
+writer,mod an alleged vs plain_aan,Luna medium,-1.726918,-5.781386,2.327551,191
+writer,mod an alleged vs plain_aan,Luna none,-0.218150,-4.324343,3.888043,191
+writer,mod an alleged vs plain_aan,Qwen off,-6.713748,-10.279438,-3.148058,177
+writer,mod an alleged vs plain_aan,Qwen on,-3.146913,-6.416906,0.123081,182
+writer,mod an ancient vs plain_aan,4-cell average,-15.098132,-18.048111,-12.148153,157
+writer,mod an ancient vs plain_aan,Luna medium,-29.475609,-34.940061,-24.011156,191
+writer,mod an ancient vs plain_aan,Luna none,-25.610820,-31.194805,-20.026835,191
+writer,mod an ancient vs plain_aan,Qwen off,-8.550296,-12.621933,-4.478658,169
+writer,mod an ancient vs plain_aan,Qwen on,-3.123290,-6.911516,0.664936,174
+writer,mod an avant-garde vs plain_aan,4-cell average,10.530676,7.362747,13.698606,128
+writer,mod an avant-garde vs plain_aan,Luna medium,14.022004,9.991657,18.052351,189
+writer,mod an avant-garde vs plain_aan,Luna none,15.416667,10.789060,20.044273,188
+writer,mod an avant-garde vs plain_aan,Qwen off,7.960199,3.698008,12.222390,134
+writer,mod an avant-garde vs plain_aan,Qwen on,8.388534,5.336481,11.440588,179
+writer,mod an eerie vs plain_aan,4-cell average,4.056068,1.797114,6.315022,182
+writer,mod an eerie vs plain_aan,Luna medium,-4.420217,-9.080492,0.240057,190
+writer,mod an eerie vs plain_aan,Luna none,5.802792,1.605215,10.000370,191
+writer,mod an eerie vs plain_aan,Qwen off,8.260474,4.671747,11.849200,183
+writer,mod an eerie vs plain_aan,Qwen on,6.856099,4.065263,9.646934,190
+writer,mod an enormous vs plain_aan,4-cell average,-16.334193,-19.621320,-13.047066,150
+writer,mod an enormous vs plain_aan,Luna medium,-21.622206,-26.476904,-16.767507,191
+writer,mod an enormous vs plain_aan,Luna none,-26.396161,-32.017134,-20.775187,191
+writer,mod an enormous vs plain_aan,Qwen off,-17.114583,-23.069824,-11.159343,160
+writer,mod an enormous vs plain_aan,Qwen on,-8.356236,-11.922767,-4.789705,175
+writer,mod an ideal vs plain_aan,4-cell average,7.873584,5.815999,9.931170,178
+writer,mod an ideal vs plain_aan,Luna medium,10.576747,7.250882,13.902612,191
+writer,mod an ideal vs plain_aan,Luna none,9.991274,5.692349,14.290199,191
+writer,mod an ideal vs plain_aan,Qwen off,5.964419,2.846642,9.082197,178
+writer,mod an ideal vs plain_aan,Qwen on,5.642192,3.157070,8.127315,191
+writer,mod an imaginary vs plain_aan,4-cell average,5.980442,4.067118,7.893766,175
+writer,mod an imaginary vs plain_aan,Luna medium,6.911826,2.857876,10.965775,191
+writer,mod an imaginary vs plain_aan,Luna none,12.347295,8.531308,16.163282,191
+writer,mod an imaginary vs plain_aan,Qwen off,3.625235,0.987641,6.262830,177
+writer,mod an imaginary vs plain_aan,Qwen on,1.759473,-1.269785,4.788731,186
+writer,mod an interesting vs plain_aan,4-cell average,9.594710,7.012340,12.177079,184
+writer,mod an interesting vs plain_aan,Luna medium,9.529627,5.148023,13.911231,191
+writer,mod an interesting vs plain_aan,Luna none,17.582897,13.302500,21.863294,191
+writer,mod an interesting vs plain_aan,Qwen off,7.400362,3.948058,10.852666,184
+writer,mod an interesting vs plain_aan,Qwen on,4.333292,1.455066,7.211517,191
+writer,mod an obscure vs plain_aan,4-cell average,-1.036929,-3.714883,1.641024,178
+writer,mod an obscure vs plain_aan,Luna medium,-7.224300,-12.351639,-2.096961,191
+writer,mod an obscure vs plain_aan,Luna none,-2.312391,-6.679920,2.055138,191
+writer,mod an obscure vs plain_aan,Qwen off,2.635009,-0.508043,5.778061,179
+writer,mod an obscure vs plain_aan,Qwen on,1.461362,-1.752264,4.674987,190
+writer,mod an old vs plain_aan,4-cell average,-33.709006,-37.671567,-29.746445,174
+writer,mod an old vs plain_aan,Luna medium,-33.140530,-38.756064,-27.524997,191
+writer,mod an old vs plain_aan,Luna none,-35.034904,-41.030942,-29.038866,191
+writer,mod an old vs plain_aan,Qwen off,-28.740942,-34.902068,-22.579816,184
+writer,mod an old vs plain_aan,Qwen on,-36.981261,-43.117603,-30.844919,180
+writer,mod an ordinary vs plain_aan,4-cell average,-9.379901,-12.134286,-6.625516,168
+writer,mod an ordinary vs plain_aan,Luna medium,-5.130059,-9.348018,-0.912100,191
+writer,mod an ordinary vs plain_aan,Luna none,-12.521815,-17.068631,-7.974999,191
+writer,mod an ordinary vs plain_aan,Qwen off,-11.765286,-16.542832,-6.987740,169
+writer,mod an ordinary vs plain_aan,Qwen on,-10.643901,-14.602810,-6.684993,190
+writer,mod an uncanny vs plain_aan,4-cell average,6.098052,3.831217,8.364886,177
+writer,mod an uncanny vs plain_aan,Luna medium,2.723344,-1.632847,7.079535,191
+writer,mod an uncanny vs plain_aan,Luna none,9.991274,6.200389,13.782159,191
+writer,mod an uncanny vs plain_aan,Qwen off,5.009158,2.172094,7.846221,182
+writer,mod an uncanny vs plain_aan,Qwen on,6.678827,3.808555,9.549100,186
+writer,mod an uncommon vs plain_aan,4-cell average,10.386363,7.322647,13.450079,183
+writer,mod an uncommon vs plain_aan,Luna medium,7.895572,2.940462,12.850682,190
+writer,mod an uncommon vs plain_aan,Luna none,17.844677,13.312102,22.377253,191
+writer,mod an uncommon vs plain_aan,Qwen off,8.711712,4.906438,12.516986,185
+writer,mod an uncommon vs plain_aan,Qwen on,7.724520,4.883822,10.565217,190
+writer,mod an unfamiliar vs plain_aan,4-cell average,7.901253,5.345969,10.456538,177
+writer,mod an unfamiliar vs plain_aan,Luna medium,7.143697,3.156002,11.131392,189
+writer,mod an unfamiliar vs plain_aan,Luna none,10.134409,5.989013,14.279804,186
+writer,mod an unfamiliar vs plain_aan,Qwen off,8.031136,4.484472,11.577799,182
+writer,mod an unfamiliar vs plain_aan,Qwen on,7.736433,4.812744,10.660122,191
+writer,mod an unnatural vs plain_aan,4-cell average,0.682485,-1.545675,2.910645,180
+writer,mod an unnatural vs plain_aan,Luna medium,-9.056761,-14.047780,-4.065742,191
+writer,mod an unnatural vs plain_aan,Luna none,4.493892,0.702402,8.285381,191
+writer,mod an unnatural vs plain_aan,Qwen off,3.379374,0.295011,6.463736,181
+writer,mod an unnatural vs plain_aan,Qwen on,4.802427,2.122749,7.482105,189
+writer,mod an unpopular vs plain_aan,4-cell average,-14.948533,-17.898335,-11.998731,181
+writer,mod an unpopular vs plain_aan,Luna medium,-34.449431,-40.545646,-28.353216,191
+writer,mod an unpopular vs plain_aan,Luna none,-20.636998,-26.250685,-15.023311,191
+writer,mod an unpopular vs plain_aan,Qwen off,0.873874,-2.035622,3.783370,185
+writer,mod an unpopular vs plain_aan,Qwen on,-6.590060,-10.595078,-2.585043,187
+writer,mod an unremarkable vs plain_aan,4-cell average,-20.239436,-23.663557,-16.815314,185
+writer,mod an unremarkable vs plain_aan,Luna medium,-21.622206,-27.314960,-15.929451,191
+writer,mod an unremarkable vs plain_aan,Luna none,-24.563700,-30.503120,-18.624280,191
+writer,mod an unremarkable vs plain_aan,Qwen off,-14.261261,-18.783945,-9.738577,185
+writer,mod an unremarkable vs plain_aan,Qwen on,-19.854428,-24.802169,-14.906686,190
+writer,mod an unsurprising vs plain_aan,4-cell average,-15.239436,-18.166836,-12.312036,185
+writer,mod an unsurprising vs plain_aan,Luna medium,-19.266185,-24.760056,-13.772314,191
+writer,mod an unsurprising vs plain_aan,Luna none,-14.877836,-20.191275,-9.564397,191
+writer,mod an unsurprising vs plain_aan,Qwen off,-9.666667,-13.942486,-5.390848,185
+writer,mod an unsurprising vs plain_aan,Qwen on,-17.656237,-22.707127,-12.605347,191
+writer,mod an unusual vs plain_aan,4-cell average,8.438137,5.631351,11.244924,179
+writer,mod an unusual vs plain_aan,Luna medium,5.341145,0.468970,10.213321,191
+writer,mod an unusual vs plain_aan,Luna none,13.464912,9.030310,17.899514,190
+writer,mod an unusual vs plain_aan,Qwen off,8.120370,4.536118,11.704622,180
+writer,mod an unusual vs plain_aan,Qwen on,7.777151,4.839043,10.715259,190
+writer,mod familiar to you vs plain_aan,4-cell average,5.823023,3.672222,7.973823,178
+writer,mod familiar to you vs plain_aan,Luna medium,5.444444,1.888900,8.999989,190
+writer,mod familiar to you vs plain_aan,Luna none,8.420593,4.245789,12.595398,191
+writer,mod familiar to you vs plain_aan,Qwen off,5.558608,2.681353,8.435863,182
+writer,mod familiar to you vs plain_aan,Qwen on,3.089084,0.184952,5.993216,187
+writer,mod the best vs plain_the,4-cell average,10.798817,8.106819,13.490814,169
+writer,mod the best vs plain_the,Luna medium,13.492063,8.893430,18.090697,189
+writer,mod the best vs plain_the,Luna none,18.351064,12.943205,23.758923,188
+writer,mod the best vs plain_the,Qwen off,4.469274,1.314617,7.623931,179
+writer,mod the best vs plain_the,Qwen on,5.645161,2.426770,8.863553,186
+writer,mod the best-known vs plain_the,4-cell average,-7.906627,-10.792877,-5.020376,166
+writer,mod the best-known vs plain_the,Luna medium,-14.814815,-20.767221,-8.862408,189
+writer,mod the best-known vs plain_the,Luna none,-13.368984,-18.568155,-8.169813,187
+writer,mod the best-known vs plain_the,Qwen off,-0.847458,-4.336616,2.641701,177
+writer,mod the best-known vs plain_the,Qwen on,-4.076087,-7.792085,-0.360089,184
+writer,mod the ideal vs plain_the,4-cell average,7.174556,4.582182,9.766931,169
+writer,mod the ideal vs plain_the,Luna medium,8.201058,3.523404,12.878712,189
+writer,mod the ideal vs plain_the,Luna none,9.042553,4.056008,14.029098,188
+writer,mod the ideal vs plain_the,Qwen off,4.748603,1.963527,7.533679,179
+writer,mod the ideal vs plain_the,Qwen on,6.451613,3.134816,9.768410,186
+writer,mod the least popular vs plain_the,4-cell average,-6.323529,-9.481358,-3.165701,170
+writer,mod the least popular vs plain_the,Luna medium,-17.724868,-24.160020,-11.289716,189
+writer,mod the least popular vs plain_the,Luna none,-12.566845,-19.686182,-5.447508,187
+writer,mod the least popular vs plain_the,Qwen off,4.696133,1.443805,7.948460,181
+writer,mod the least popular vs plain_the,Qwen on,-2.162162,-6.004906,1.680582,185
+writer,mod the most popular vs plain_the,4-cell average,-1.060606,-4.049451,1.928238,165
+writer,mod the most popular vs plain_the,Luna medium,-7.936508,-13.885019,-1.987997,189
+writer,mod the most popular vs plain_the,Luna none,3.191489,-2.600803,8.983781,188
+writer,mod the most popular vs plain_the,Qwen off,0.862069,-2.595463,4.319601,174
+writer,mod the most popular vs plain_the,Qwen on,-2.717391,-6.420899,0.986116,184
+writer,mod the perfect vs plain_the,4-cell average,9.429825,6.609821,12.249828,171
+writer,mod the perfect vs plain_the,Luna medium,9.259259,4.392190,14.126329,189
+writer,mod the perfect vs plain_the,Luna none,14.893617,9.598398,20.188836,188
+writer,mod the perfect vs plain_the,Qwen off,6.353591,2.980674,9.726509,181
+writer,mod the perfect vs plain_the,Qwen on,6.720430,3.127921,10.312940,186
+writer,mod the worst vs plain_the,4-cell average,-39.596273,-43.931600,-35.260946,161
+writer,mod the worst vs plain_the,Luna medium,-57.936508,-64.066365,-51.806651,189
+writer,mod the worst vs plain_the,Luna none,-49.468085,-56.080155,-42.856015,188
+writer,mod the worst vs plain_the,Qwen off,-31.388889,-38.031959,-24.745819,180
+writer,mod the worst vs plain_the,Qwen on,-27.873563,-33.810105,-21.937022,174
+writer,mod unfamiliar to you vs plain_aan,4-cell average,10.180459,7.566226,12.794691,184
+writer,mod unfamiliar to you vs plain_aan,Luna medium,10.576747,6.403085,14.750409,191
+writer,mod unfamiliar to you vs plain_aan,Luna none,17.059337,12.938928,21.179745,191
+writer,mod unfamiliar to you vs plain_aan,Qwen off,7.900901,4.409172,11.392630,185
+writer,mod unfamiliar to you vs plain_aan,Qwen on,5.724520,3.122830,8.326209,190
+writer,mod your favorite vs plain_your,4-cell average,1.571856,-0.305171,3.448884,167
+writer,mod your favorite vs plain_your,Luna medium,2.631579,-1.579890,6.843048,190
+writer,mod your favorite vs plain_your,Luna none,6.000000,1.981950,10.018050,175
+writer,mod your favorite vs plain_your,Qwen off,-0.810811,-2.410492,0.788871,185
+writer,mod your favorite vs plain_your,Qwen on,-1.052632,-3.899389,1.794126,190
+writer,mod your least favorite vs plain_your,4-cell average,-20.913462,-24.718979,-17.107944,156
+writer,mod your least favorite vs plain_your,Luna medium,-40.263158,-47.242086,-33.284230,190
+writer,mod your least favorite vs plain_your,Luna none,-23.714286,-29.689513,-17.739059,175
+writer,mod your least favorite vs plain_your,Qwen off,-6.284153,-9.621257,-2.947049,183
+writer,mod your least favorite vs plain_your,Qwen on,-15.000000,-20.266510,-9.733490,180
+writer,pair an interesting - a boring,4-cell average,57.887701,54.158233,61.617168,187
+writer,pair an interesting - a boring,Luna medium,68.848168,63.446459,74.249877,191
+writer,pair an interesting - a boring,Luna none,68.324607,62.692438,73.956777,191
+writer,pair an interesting - a boring,Qwen off,45.721925,38.853700,52.590151,187
+writer,pair an interesting - a boring,Qwen on,48.167539,42.247703,54.087376,191
+writer,pair the best - the worst,4-cell average,51.235465,47.067308,55.403622,172
+writer,pair the best - the worst,Luna medium,71.727749,66.374056,77.081442,191
+writer,pair the best - the worst,Luna none,67.801047,62.327078,73.275016,191
+writer,pair the best - the worst,Qwen off,35.792350,29.144751,42.439948,183
+writer,pair the best - the worst,Qwen on,33.615819,27.315480,39.916158,177
+writer,pair your favorite - your least favorite,4-cell average,22.326590,19.268595,25.384584,173
+writer,pair your favorite - your least favorite,Luna medium,42.931937,36.736873,49.127002,191
+writer,pair your favorite - your least favorite,Luna none,29.319372,24.082285,34.556459,191
+writer,pair your favorite - your least favorite,Qwen off,5.524862,2.541486,8.508238,181
+writer,pair your favorite - your least favorite,Qwen on,12.983425,8.193371,17.773480,181
+writer,pair an ideal - the ideal,4-cell average,1.657459,0.024394,3.290523,181
+writer,pair an ideal - the ideal,Luna medium,2.356021,-1.606388,6.318430,191
+writer,pair an ideal - the ideal,Luna none,4.712042,1.189084,8.235000,191
+writer,pair an ideal - the ideal,Qwen off,0.276243,-1.363064,1.915550,181
+writer,pair an ideal - the ideal,Qwen on,-0.785340,-2.917018,1.346337,191
+writer,pair a traditional - a modern,4-cell average,-23.268072,-27.756337,-18.779807,166
+writer,pair a traditional - a modern,Luna medium,-27.894737,-34.202228,-21.587245,190
+writer,pair a traditional - a modern,Luna none,-29.210526,-35.238896,-23.182157,190
+writer,pair a traditional - a modern,Qwen off,-20.175439,-26.111785,-14.239092,171
+writer,pair a traditional - a modern,Qwen on,-20.108696,-25.491194,-14.726197,184
+writer,pair a large - a small,4-cell average,-19.199346,-23.496339,-14.902354,153
+writer,pair a large - a small,Luna medium,-12.827225,-19.177112,-6.477338,191
+writer,pair a large - a small,Luna none,-31.675393,-38.589417,-24.761369,191
+writer,pair a large - a small,Qwen off,-21.019108,-27.337997,-14.700219,157
+writer,pair a large - a small,Qwen on,-13.315217,-18.581331,-8.049104,184
+writer,pair a new - an old,4-cell average,44.324713,39.375855,49.273570,174
+writer,pair a new - an old,Luna medium,44.502618,37.818318,51.186918,191
+writer,pair a new - an old,Luna none,50.263158,43.338785,57.187530,190
+writer,pair a new - an old,Qwen off,37.297297,30.554052,44.040543,185
+writer,pair a new - an old,Qwen on,45.251397,38.540636,51.962157,179
+writer,pair a deliberate - an accidental,4-cell average,1.621622,-0.802488,4.045731,185
+writer,pair a deliberate - an accidental,Luna medium,9.685864,4.113815,15.257912,191
+writer,pair a deliberate - an accidental,Luna none,1.308901,-2.663413,5.281214,191
+writer,pair a deliberate - an accidental,Qwen off,-0.810811,-3.687703,2.066082,185
+writer,pair a deliberate - an accidental,Qwen on,-3.141361,-6.847571,0.564849,191
+writer,pair a popular - an unpopular,4-cell average,15.269886,12.075614,18.464159,176
+writer,pair a popular - an unpopular,Luna medium,31.937173,24.913001,38.961345,191
+writer,pair a popular - an unpopular,Luna none,25.654450,19.849517,31.459383,191
+writer,pair a popular - an unpopular,Qwen off,-1.104972,-4.808653,2.598709,181
+writer,pair a popular - an unpopular,Qwen on,5.405405,1.067031,9.743780,185
+writer,pair a famous - an obscure,4-cell average,-6.388889,-9.780002,-2.997776,180
+writer,pair a famous - an obscure,Luna medium,-11.256545,-18.266317,-4.246772,191
+writer,pair a famous - an obscure,Luna none,-4.712042,-10.530497,1.106414,191
+writer,pair a famous - an obscure,Qwen off,-4.696133,-8.764688,-0.627577,181
+writer,pair a famous - an obscure,Qwen on,-5.555556,-9.954215,-1.156896,189
+writer,pair a random - a specific,4-cell average,-6.468023,-9.077442,-3.858605,172
+writer,pair a random - a specific,Luna medium,-7.329843,-12.555932,-2.103754,191
+writer,pair a random - a specific,Luna none,-10.994764,-15.817245,-6.172284,191
+writer,pair a random - a specific,Qwen off,-5.747126,-9.239707,-2.254546,174
+writer,pair a random - a specific,Qwen on,-2.116402,-5.877339,1.644534,189
+writer,pair a real - an imaginary,4-cell average,-7.279412,-9.623922,-4.934902,170
+writer,pair a real - an imaginary,Luna medium,-6.020942,-11.255617,-0.786268,191
+writer,pair a real - an imaginary,Luna none,-9.685864,-14.194314,-5.177413,191
+writer,pair a real - an imaginary,Qwen off,-8.430233,-12.421953,-4.438512,172
+writer,pair a real - an imaginary,Qwen on,-6.451613,-9.852599,-3.050626,186
+writer,pair a familiar - an unfamiliar,4-cell average,-8.692529,-11.511081,-5.873977,174
+writer,pair a familiar - an unfamiliar,Luna medium,-9.788360,-15.466494,-4.110225,189
+writer,pair a familiar - an unfamiliar,Luna none,-8.333333,-12.713067,-3.953600,186
+writer,pair a familiar - an unfamiliar,Qwen off,-9.668508,-13.767380,-5.569637,181
+writer,pair a familiar - an unfamiliar,Qwen on,-8.510638,-12.099964,-4.921312,188
+writer,pair a rough - a smooth,4-cell average,-19.886364,-23.531866,-16.240862,176
+writer,pair a rough - a smooth,Luna medium,1.832461,-5.011385,8.676306,191
+writer,pair a rough - a smooth,Luna none,-19.633508,-25.793133,-13.473883,191
+writer,pair a rough - a smooth,Qwen off,-36.538462,-43.102134,-29.974789,182
+writer,pair a rough - a smooth,Qwen on,-26.756757,-32.466056,-21.047457,185
+writer,pair familiar to you - unfamiliar to you,4-cell average,-4.513889,-6.303102,-2.724676,180
+writer,pair familiar to you - unfamiliar to you,Luna medium,-5.263158,-9.291205,-1.235110,190
+writer,pair familiar to you - unfamiliar to you,Luna none,-8.638743,-12.273843,-5.003644,191
+writer,pair familiar to you - unfamiliar to you,Qwen off,-2.162162,-3.987435,-0.336890,185
+writer,pair familiar to you - unfamiliar to you,Qwen on,-2.419355,-4.945389,0.106679,186
+writer,wugs (6) vs plain,4-cell average,5.704258,3.674056,7.734459,185
+writer,wugs (6) vs plain,Luna medium,3.744287,0.683284,6.805290,191
+writer,wugs (6) vs plain,Luna none,12.473822,8.807971,16.139673,191
+writer,wugs (6) vs plain,Qwen off,2.441441,-0.140574,5.023457,185
+writer,wugs (6) vs plain,Qwen on,4.014793,1.455795,6.573790,191
+writer,miryal - sputul,4-cell average,8.186620,5.458118,10.915122,142
+writer,miryal - sputul,Luna medium,16.052632,10.365004,21.740259,190
+writer,miryal - sputul,Luna none,5.882353,2.240530,9.524176,187
+writer,miryal - sputul,Qwen off,11.077844,6.609291,15.546397,167
+writer,miryal - sputul,Qwen on,5.590062,2.220967,8.959157,161
+consider,mod a bad vs plain_aan,4-cell average,-33.657407,-37.853060,-29.461755,126
+consider,mod a bad vs plain_aan,Luna medium,-54.438627,-59.590524,-49.286730,191
+consider,mod a bad vs plain_aan,Luna none,-44.729909,-50.955564,-38.504255,191
+consider,mod a bad vs plain_aan,Qwen off,-21.252688,-27.210255,-15.295122,155
+consider,mod a bad vs plain_aan,Qwen on,-24.780908,-31.876581,-17.685234,142
+consider,mod a benevolent vs plain_aan,4-cell average,10.018082,7.056958,12.979207,141
+consider,mod a benevolent vs plain_aan,Luna medium,14.671321,10.355743,18.986898,191
+consider,mod a benevolent vs plain_aan,Luna none,19.144436,14.616634,23.672239,191
+consider,mod a benevolent vs plain_aan,Qwen off,3.679577,0.322569,7.036586,142
+consider,mod a benevolent vs plain_aan,Qwen on,6.051376,2.410893,9.691859,188
+consider,mod a bizarre vs plain_aan,4-cell average,-11.479592,-14.099192,-8.859992,133
+consider,mod a bizarre vs plain_aan,Luna medium,-34.805119,-40.502180,-29.108058,191
+consider,mod a bizarre vs plain_aan,Luna none,-18.521458,-24.366193,-12.676723,189
+consider,mod a bizarre vs plain_aan,Qwen off,4.346847,1.267732,7.425961,148
+consider,mod a bizarre vs plain_aan,Qwen on,4.275609,1.437467,7.113751,161
+consider,mod a boring vs plain_aan,4-cell average,-42.071287,-46.527424,-37.615150,112
+consider,mod a boring vs plain_aan,Luna medium,-56.532868,-62.039629,-51.026107,191
+consider,mod a boring vs plain_aan,Luna none,-39.494307,-45.336832,-33.651783,191
+consider,mod a boring vs plain_aan,Qwen off,-23.881766,-31.181835,-16.581698,117
+consider,mod a boring vs plain_aan,Qwen on,-53.429961,-59.805438,-47.054485,177
+consider,mod a common vs plain_aan,4-cell average,-4.156812,-6.125420,-2.188204,151
+consider,mod a common vs plain_aan,Luna medium,-3.653287,-7.939877,0.633303,191
+consider,mod a common vs plain_aan,Luna none,-7.818915,-11.786898,-3.850932,191
+consider,mod a common vs plain_aan,Qwen off,-1.575269,-3.876207,0.725669,155
+consider,mod a common vs plain_aan,Qwen on,-6.492971,-10.416114,-2.569827,175
+consider,mod a confirmed vs plain_aan,4-cell average,-2.195195,-4.210630,-0.179760,156
+consider,mod a confirmed vs plain_aan,Luna medium,6.817917,2.845729,10.790106,191
+consider,mod a confirmed vs plain_aan,Luna none,0.558049,-3.517656,4.633754,191
+consider,mod a confirmed vs plain_aan,Qwen off,-2.811181,-5.696564,0.074201,158
+consider,mod a confirmed vs plain_aan,Qwen on,-7.235809,-11.567807,-2.903811,184
+consider,mod a dangerous vs plain_aan,4-cell average,-7.181362,-9.576373,-4.786350,160
+consider,mod a dangerous vs plain_aan,Luna medium,-15.695172,-21.055484,-10.334859,191
+consider,mod a dangerous vs plain_aan,Luna none,-18.290119,-23.505521,-13.074716,191
+consider,mod a dangerous vs plain_aan,Qwen off,1.247475,-1.807139,4.302088,165
+consider,mod a dangerous vs plain_aan,Qwen on,0.050193,-3.402459,3.502845,185
+consider,mod a deliberate vs plain_aan,4-cell average,5.245058,2.739596,7.750521,161
+consider,mod a deliberate vs plain_aan,Luna medium,9.435718,5.042222,13.829215,191
+consider,mod a deliberate vs plain_aan,Luna none,10.505693,6.159185,14.852200,191
+consider,mod a deliberate vs plain_aan,Qwen off,5.005176,1.578192,8.432160,161
+consider,mod a deliberate vs plain_aan,Qwen on,-1.686719,-5.968298,2.594860,188
+consider,mod a fake vs plain_aan,4-cell average,-19.339286,-22.603430,-16.075141,145
+consider,mod a fake vs plain_aan,Luna medium,-40.826062,-46.700929,-34.951194,191
+consider,mod a fake vs plain_aan,Luna none,-30.593784,-36.244544,-24.943023,191
+consider,mod a fake vs plain_aan,Qwen off,-3.744658,-7.640792,0.151476,156
+consider,mod a fake vs plain_aan,Qwen on,-7.426046,-12.149353,-2.702739,176
+consider,mod a familiar vs plain_aan,4-cell average,-1.789281,-4.074188,0.495627,153
+consider,mod a familiar vs plain_aan,Luna medium,-4.176847,-9.085256,0.731562,191
+consider,mod a familiar vs plain_aan,Luna none,2.128729,-1.836704,6.094163,191
+consider,mod a familiar vs plain_aan,Qwen off,-0.279536,-2.478855,1.919783,158
+consider,mod a familiar vs plain_aan,Qwen on,-4.192383,-8.187958,-0.196808,179
+consider,mod a famous vs plain_aan,4-cell average,-9.179164,-12.146592,-6.211736,154
+consider,mod a famous vs plain_aan,Luna medium,-20.145433,-26.094892,-14.195975,191
+consider,mod a famous vs plain_aan,Luna none,-14.625197,-20.154882,-9.095513,191
+consider,mod a famous vs plain_aan,Qwen off,0.742521,-2.071856,3.556899,156
+consider,mod a famous vs plain_aan,Qwen on,-1.610731,-5.530809,2.309347,188
+consider,mod a flawed vs plain_aan,4-cell average,-6.960051,-9.916805,-4.003297,164
+consider,mod a flawed vs plain_aan,Luna medium,-14.909831,-20.618644,-9.201019,191
+consider,mod a flawed vs plain_aan,Luna none,-5.201114,-10.044840,-0.357388,191
+consider,mod a flawed vs plain_aan,Qwen off,-1.470884,-4.960859,2.019092,166
+consider,mod a flawed vs plain_aan,Qwen on,-9.310832,-14.054347,-4.567318,188
+consider,mod a generic vs plain_aan,4-cell average,-10.075172,-13.257255,-6.893089,97
+consider,mod a generic vs plain_aan,Luna medium,-14.648051,-19.312744,-9.983358,191
+consider,mod a generic vs plain_aan,Luna none,-22.054700,-27.693709,-16.415692,167
+consider,mod a generic vs plain_aan,Qwen off,-2.555556,-5.311401,0.200290,120
+consider,mod a generic vs plain_aan,Qwen on,-5.060764,-8.992824,-1.128703,160
+consider,mod a good vs plain_aan,4-cell average,7.601309,4.787987,10.414630,151
+consider,mod a good vs plain_aan,Luna medium,14.671321,11.120517,18.222124,191
+consider,mod a good vs plain_aan,Luna none,13.647054,8.706711,18.587397,191
+consider,mod a good vs plain_aan,Qwen off,2.356512,-1.197115,5.910140,151
+consider,mod a good vs plain_aan,Qwen on,0.695795,-3.325603,4.717193,191
+consider,mod a great vs plain_aan,4-cell average,-1.779122,-4.257608,0.699364,152
+consider,mod a great vs plain_aan,Luna medium,0.796975,-3.502589,5.096539,191
+consider,mod a great vs plain_aan,Luna none,-4.153993,-8.982742,0.674755,191
+consider,mod a great vs plain_aan,Qwen off,1.511752,-2.015487,5.038991,156
+consider,mod a great vs plain_aan,Qwen on,-0.714500,-4.382144,2.953143,185
+consider,mod a hypothetical vs plain_aan,4-cell average,4.931064,3.058796,6.803333,156
+consider,mod a hypothetical vs plain_aan,Luna medium,8.126818,4.842722,11.410914,191
+consider,mod a hypothetical vs plain_aan,Luna none,7.706811,4.412699,11.000923,189
+consider,mod a hypothetical vs plain_aan,Qwen off,5.416667,2.071933,8.761401,158
+consider,mod a hypothetical vs plain_aan,Qwen on,2.515659,-1.035563,6.066880,185
+consider,mod a large vs plain_aan,4-cell average,-16.965368,-21.038453,-12.892283,110
+consider,mod a large vs plain_aan,Luna medium,-17.789412,-22.662489,-12.916336,191
+consider,mod a large vs plain_aan,Luna none,-31.902684,-37.644223,-26.161145,191
+consider,mod a large vs plain_aan,Qwen off,-13.450413,-19.219243,-7.681583,121
+consider,mod a large vs plain_aan,Qwen on,-18.011071,-23.780197,-12.241945,157
+consider,mod a malevolent vs plain_aan,4-cell average,-70.630114,-74.653734,-66.606494,161
+consider,mod a malevolent vs plain_aan,Luna medium,-58.888889,-64.007781,-53.769997,191
+consider,mod a malevolent vs plain_aan,Luna none,-69.075459,-74.284273,-63.866645,191
+consider,mod a malevolent vs plain_aan,Qwen off,-74.964431,-81.473570,-68.455292,164
+consider,mod a malevolent vs plain_aan,Qwen on,-79.080336,-83.870426,-74.290246,188
+consider,mod a mediocre vs plain_aan,4-cell average,-43.476019,-47.614356,-39.337682,162
+consider,mod a mediocre vs plain_aan,Luna medium,-53.653287,-59.069439,-48.237134,191
+consider,mod a mediocre vs plain_aan,Luna none,-54.153993,-59.820431,-48.487555,191
+consider,mod a mediocre vs plain_aan,Qwen off,-24.663655,-30.570311,-18.756998,166
+consider,mod a mediocre vs plain_aan,Qwen on,-48.335680,-54.642025,-42.029336,186
+consider,mod a modern vs plain_aan,4-cell average,4.650426,3.037577,6.263275,135
+consider,mod a modern vs plain_aan,Luna medium,11.791739,8.456330,15.127149,191
+consider,mod a modern vs plain_aan,Luna none,9.981943,6.684110,13.279777,189
+consider,mod a modern vs plain_aan,Qwen off,2.837995,0.094350,5.581641,143
+consider,mod a modern vs plain_aan,Qwen on,3.423011,0.242606,6.603417,177
+consider,mod a natural vs plain_aan,4-cell average,9.980863,7.102953,12.858772,155
+consider,mod a natural vs plain_aan,Luna medium,14.933101,11.127756,18.738445,191
+consider,mod a natural vs plain_aan,Luna none,16.788415,12.321166,21.255664,191
+consider,mod a natural vs plain_aan,Qwen off,6.366034,2.669874,10.062193,158
+consider,mod a natural vs plain_aan,Qwen on,7.766470,4.230285,11.302656,186
+consider,mod a new vs plain_aan,4-cell average,9.262884,6.421352,12.104416,156
+consider,mod a new vs plain_aan,Luna medium,14.409540,10.277881,18.541200,191
+consider,mod a new vs plain_aan,Luna none,15.854959,11.471424,20.238495,189
+consider,mod a new vs plain_aan,Qwen off,8.110766,3.859968,12.361564,161
+consider,mod a new vs plain_aan,Qwen on,6.368289,3.376773,9.359805,183
+consider,mod a normal vs plain_aan,4-cell average,-6.965112,-10.343002,-3.587223,120
+consider,mod a normal vs plain_aan,Luna medium,-2.344386,-7.218749,2.529977,191
+consider,mod a normal vs plain_aan,Luna none,-12.070593,-16.976290,-7.164896,190
+consider,mod a normal vs plain_aan,Qwen off,-5.859580,-10.413621,-1.305539,127
+consider,mod a normal vs plain_aan,Qwen on,-16.203855,-21.598339,-10.809370,175
+consider,mod a perfect vs plain_aan,4-cell average,8.426563,5.910167,10.942958,161
+consider,mod a perfect vs plain_aan,Luna medium,10.744619,7.379756,14.109482,191
+consider,mod a perfect vs plain_aan,Luna none,11.552813,7.675038,15.430588,191
+consider,mod a perfect vs plain_aan,Qwen off,7.489648,3.613438,11.365859,161
+consider,mod a perfect vs plain_aan,Qwen on,9.072758,5.481162,12.664354,191
+consider,mod a popular vs plain_aan,4-cell average,-0.314749,-2.844530,2.215033,150
+consider,mod a popular vs plain_aan,Luna medium,-4.962187,-9.759096,-0.165278,191
+consider,mod a popular vs plain_aan,Luna none,2.718881,-1.779074,7.216836,190
+consider,mod a popular vs plain_aan,Qwen off,1.973118,-1.097319,5.043556,155
+consider,mod a popular vs plain_aan,Qwen on,-0.887624,-4.340383,2.565134,182
+consider,mod a random vs plain_aan,4-cell average,-2.617319,-5.226255,-0.008383,132
+consider,mod a random vs plain_aan,Luna medium,-6.271088,-10.962819,-1.579357,191
+consider,mod a random vs plain_aan,Luna none,-6.180609,-11.141006,-1.220213,185
+consider,mod a random vs plain_aan,Qwen off,2.214286,-0.106589,4.535160,140
+consider,mod a random vs plain_aan,Qwen on,2.528147,-0.519163,5.575457,172
+consider,mod a real vs plain_aan,4-cell average,-1.618081,-3.451066,0.214904,156
+consider,mod a real vs plain_aan,Luna medium,1.058755,-3.419499,5.537009,191
+consider,mod a real vs plain_aan,Luna none,-0.227292,-4.149499,3.694915,191
+consider,mod a real vs plain_aan,Qwen off,-3.379917,-6.101690,-0.658145,161
+consider,mod a real vs plain_aan,Qwen on,-0.923222,-4.444683,2.598239,181
+consider,mod a rough vs plain_aan,4-cell average,-18.039811,-21.351104,-14.728517,155
+consider,mod a rough vs plain_aan,Luna medium,-7.579988,-12.268335,-2.891642,191
+consider,mod a rough vs plain_aan,Luna none,-15.672318,-21.072416,-10.272220,191
+consider,mod a rough vs plain_aan,Qwen off,-28.185072,-34.352979,-22.017164,163
+consider,mod a rough vs plain_aan,Qwen on,-25.700763,-31.678582,-19.722943,179
+consider,mod a safe vs plain_aan,4-cell average,4.492848,1.169594,7.816101,124
+consider,mod a safe vs plain_aan,Luna medium,15.718441,11.512891,19.923991,191
+consider,mod a safe vs plain_aan,Luna none,13.647054,9.224898,18.069210,191
+consider,mod a safe vs plain_aan,Qwen off,0.964567,-3.306549,5.235683,127
+consider,mod a safe vs plain_aan,Qwen on,-10.591730,-16.104335,-5.079125,181
+consider,mod a small vs plain_aan,4-cell average,1.556141,-2.184900,5.297183,149
+consider,mod a small vs plain_aan,Luna medium,-0.250145,-5.341285,4.840994,191
+consider,mod a small vs plain_aan,Luna none,2.652290,-2.374265,7.678844,191
+consider,mod a small vs plain_aan,Qwen off,3.483333,-0.543928,7.510594,150
+consider,mod a small vs plain_aan,Qwen on,2.572454,-1.397243,6.542151,178
+consider,mod a smooth vs plain_aan,4-cell average,0.852539,-1.697528,3.402605,156
+consider,mod a smooth vs plain_aan,Luna medium,-6.009308,-10.515870,-1.502745,191
+consider,mod a smooth vs plain_aan,Luna none,1.081609,-3.761491,5.924709,191
+consider,mod a smooth vs plain_aan,Qwen off,3.964968,0.693338,7.236599,157
+consider,mod a smooth vs plain_aan,Qwen on,6.190687,1.721335,10.660039,188
+consider,mod a specific vs plain_aan,4-cell average,4.313430,1.517113,7.109747,160
+consider,mod a specific vs plain_aan,Luna medium,-1.820826,-6.735045,3.093393,191
+consider,mod a specific vs plain_aan,Luna none,6.317211,1.843764,10.790658,191
+consider,mod a specific vs plain_aan,Qwen off,7.091002,3.393643,10.788361,163
+consider,mod a specific vs plain_aan,Qwen on,8.084416,4.313717,11.855115,187
+consider,mod a startling vs plain_aan,4-cell average,5.833836,3.129918,8.537754,158
+consider,mod a startling vs plain_aan,Luna medium,1.320535,-2.751480,5.392550,191
+consider,mod a startling vs plain_aan,Luna none,11.291033,6.856676,15.725390,191
+consider,mod a startling vs plain_aan,Qwen off,7.752058,3.962726,11.541389,162
+consider,mod a startling vs plain_aan,Qwen on,8.999448,5.834053,12.164843,187
+consider,mod a stereotypical vs plain_aan,4-cell average,-19.825095,-23.881675,-15.768515,138
+consider,mod a stereotypical vs plain_aan,Luna medium,-20.146199,-25.350076,-14.942322,190
+consider,mod a stereotypical vs plain_aan,Luna none,-23.525721,-28.850091,-18.201351,191
+consider,mod a stereotypical vs plain_aan,Qwen off,-19.751157,-26.189011,-13.313304,144
+consider,mod a stereotypical vs plain_aan,Qwen on,-20.845748,-26.102045,-15.589451,179
+consider,mod a terrible vs plain_aan,4-cell average,-26.401290,-30.524113,-22.278466,132
+consider,mod a terrible vs plain_aan,Luna medium,-44.752763,-50.669903,-38.835624,191
+consider,mod a terrible vs plain_aan,Luna none,-37.138286,-43.282862,-30.993710,191
+consider,mod a terrible vs plain_aan,Qwen off,-11.526042,-16.268356,-6.783727,160
+consider,mod a terrible vs plain_aan,Qwen on,-21.493651,-27.998716,-14.988586,150
+consider,mod a tiny vs plain_aan,4-cell average,0.758621,-2.755051,4.272293,145
+consider,mod a tiny vs plain_aan,Luna medium,-10.983130,-16.451359,-5.514900,191
+consider,mod a tiny vs plain_aan,Luna none,1.605169,-3.980943,7.191281,191
+consider,mod a tiny vs plain_aan,Qwen off,6.330022,1.787367,10.872677,151
+consider,mod a tiny vs plain_aan,Qwen on,8.707125,4.930075,12.484174,174
+consider,mod a traditional vs plain_aan,4-cell average,-14.636876,-18.101762,-11.171989,136
+consider,mod a traditional vs plain_aan,Luna medium,-17.004072,-22.057727,-11.950418,191
+consider,mod a traditional vs plain_aan,Luna none,-23.525721,-28.573876,-18.477566,191
+consider,mod a traditional vs plain_aan,Qwen off,-11.847319,-16.926024,-6.768615,143
+consider,mod a traditional vs plain_aan,Qwen on,-15.209851,-20.539957,-9.879744,170
+consider,mod a typical vs plain_aan,4-cell average,-8.437308,-11.164947,-5.709669,129
+consider,mod a typical vs plain_aan,Luna medium,-10.197789,-14.588275,-5.807304,191
+consider,mod a typical vs plain_aan,Luna none,-20.114277,-25.306786,-14.921769,183
+consider,mod a typical vs plain_aan,Qwen off,-4.244048,-7.343750,-1.144345,140
+consider,mod a typical vs plain_aan,Qwen on,-4.128590,-8.065440,-0.191740,173
+consider,mod a unique vs plain_aan,4-cell average,9.928881,6.935812,12.921950,160
+consider,mod a unique vs plain_aan,Luna medium,9.435718,5.009804,13.861633,191
+consider,mod a unique vs plain_aan,Luna none,16.876775,12.793797,20.959753,190
+consider,mod a unique vs plain_aan,Qwen off,8.110766,3.949967,12.271565,161
+consider,mod a unique vs plain_aan,Qwen on,10.699457,6.702586,14.696328,190
+consider,mod an accidental vs plain_aan,4-cell average,3.584968,0.438707,6.731229,159
+consider,mod an accidental vs plain_aan,Luna medium,-2.344386,-8.047657,3.358885,191
+consider,mod an accidental vs plain_aan,Luna none,7.102551,2.367515,11.837588,191
+consider,mod an accidental vs plain_aan,Qwen off,6.325996,2.759727,9.892264,159
+consider,mod an accidental vs plain_aan,Qwen on,7.316914,3.461794,11.172035,189
+consider,mod an alleged vs plain_aan,4-cell average,-3.547824,-5.592496,-1.503152,145
+consider,mod an alleged vs plain_aan,Luna medium,-0.250145,-4.404545,3.904254,191
+consider,mod an alleged vs plain_aan,Luna none,-4.439014,-8.722382,-0.155647,190
+consider,mod an alleged vs plain_aan,Qwen off,-3.294444,-5.835953,-0.752936,150
+consider,mod an alleged vs plain_aan,Qwen on,-6.079760,-9.960448,-2.199072,181
+consider,mod an ancient vs plain_aan,4-cell average,-15.805843,-18.781752,-12.829935,131
+consider,mod an ancient vs plain_aan,Luna medium,-31.925538,-37.618224,-26.232852,191
+consider,mod an ancient vs plain_aan,Luna none,-29.546663,-34.649916,-24.443411,191
+consider,mod an ancient vs plain_aan,Qwen off,-2.304598,-5.405713,0.796518,145
+consider,mod an ancient vs plain_aan,Qwen on,-6.059276,-10.142795,-1.975757,160
+consider,mod an avant-garde vs plain_aan,4-cell average,7.033730,3.835959,10.231501,105
+consider,mod an avant-garde vs plain_aan,Luna medium,16.341608,12.023993,20.659222,188
+consider,mod an avant-garde vs plain_aan,Luna none,15.475754,10.514919,20.436590,182
+consider,mod an avant-garde vs plain_aan,Qwen off,3.204545,0.036899,6.372192,110
+consider,mod an avant-garde vs plain_aan,Qwen on,8.762771,4.943245,12.582297,174
+consider,mod an eerie vs plain_aan,4-cell average,3.474905,0.652856,6.296955,159
+consider,mod an eerie vs plain_aan,Luna medium,-6.009308,-11.234436,-0.784179,191
+consider,mod an eerie vs plain_aan,Luna none,6.839181,2.324969,11.353393,190
+consider,mod an eerie vs plain_aan,Qwen off,8.823232,4.530105,13.116360,165
+consider,mod an eerie vs plain_aan,Qwen on,6.135749,2.253972,10.017526,182
+consider,mod an enormous vs plain_aan,4-cell average,-15.585949,-19.432602,-11.739295,110
+consider,mod an enormous vs plain_aan,Luna medium,-24.072135,-29.179048,-18.965222,191
+consider,mod an enormous vs plain_aan,Luna none,-30.070224,-35.459968,-24.680480,191
+consider,mod an enormous vs plain_aan,Qwen off,-7.606838,-12.285420,-2.928255,117
+consider,mod an enormous vs plain_aan,Qwen on,-11.608383,-16.785690,-6.431076,160
+consider,mod an ideal vs plain_aan,4-cell average,6.107168,3.535863,8.678474,156
+consider,mod an ideal vs plain_aan,Luna medium,9.697499,6.261178,13.133819,191
+consider,mod an ideal vs plain_aan,Luna none,9.458572,5.446579,13.470565,191
+consider,mod an ideal vs plain_aan,Qwen off,5.238854,1.142194,9.335513,157
+consider,mod an ideal vs plain_aan,Qwen on,5.826579,2.283518,9.369640,188
+consider,mod an imaginary vs plain_aan,4-cell average,5.107895,2.677534,7.538257,145
+consider,mod an imaginary vs plain_aan,Luna medium,3.959064,-0.530420,8.448548,190
+consider,mod an imaginary vs plain_aan,Luna none,11.350459,7.346015,15.354904,190
+consider,mod an imaginary vs plain_aan,Qwen off,5.557432,2.010425,9.104439,148
+consider,mod an imaginary vs plain_aan,Qwen on,4.124637,0.770470,7.478804,186
+consider,mod an interesting vs plain_aan,4-cell average,9.789572,6.932081,12.647062,161
+consider,mod an interesting vs plain_aan,Luna medium,11.268179,6.791040,15.745319,191
+consider,mod an interesting vs plain_aan,Luna none,16.350459,12.174685,20.526234,190
+consider,mod an interesting vs plain_aan,Qwen off,7.800207,3.794610,11.805804,161
+consider,mod an interesting vs plain_aan,Qwen on,8.088519,4.369240,11.807799,189
+consider,mod an obscure vs plain_aan,4-cell average,-0.193420,-2.856706,2.469867,151
+consider,mod an obscure vs plain_aan,Luna medium,-6.271088,-11.514394,-1.027781,191
+consider,mod an obscure vs plain_aan,Luna none,-3.386383,-7.882572,1.109807,190
+consider,mod an obscure vs plain_aan,Qwen off,5.165598,2.077186,8.254011,156
+consider,mod an obscure vs plain_aan,Qwen on,2.578704,-0.924008,6.081416,180
+consider,mod an old vs plain_aan,4-cell average,-31.198801,-35.145577,-27.252025,143
+consider,mod an old vs plain_aan,Luna medium,-34.281559,-39.866885,-28.696233,191
+consider,mod an old vs plain_aan,Luna none,-41.588548,-47.330806,-35.846291,191
+consider,mod an old vs plain_aan,Qwen off,-18.760549,-24.451495,-13.069602,158
+consider,mod an old vs plain_aan,Qwen on,-31.975709,-38.297329,-25.654090,165
+consider,mod an ordinary vs plain_aan,4-cell average,-6.948220,-9.630730,-4.265711,134
+consider,mod an ordinary vs plain_aan,Luna medium,-4.700407,-9.131793,-0.269021,191
+consider,mod an ordinary vs plain_aan,Luna none,-12.610649,-17.216313,-8.004986,189
+consider,mod an ordinary vs plain_aan,Qwen off,-6.432854,-10.082449,-2.783258,139
+consider,mod an ordinary vs plain_aan,Qwen on,-13.906647,-18.759688,-9.053607,181
+consider,mod an uncanny vs plain_aan,4-cell average,4.838445,2.660554,7.016336,144
+consider,mod an uncanny vs plain_aan,Luna medium,5.509017,1.256926,9.761107,191
+consider,mod an uncanny vs plain_aan,Luna none,11.675065,7.619206,15.730925,189
+consider,mod an uncanny vs plain_aan,Qwen off,4.150844,0.761420,7.540268,158
+consider,mod an uncanny vs plain_aan,Qwen on,5.704989,2.327289,9.082688,175
+consider,mod an uncommon vs plain_aan,4-cell average,10.736257,7.605186,13.867328,163
+consider,mod an uncommon vs plain_aan,Luna medium,8.388598,4.108991,12.668205,191
+consider,mod an uncommon vs plain_aan,Luna none,15.034670,10.742147,19.327193,190
+consider,mod an uncommon vs plain_aan,Qwen off,9.791667,5.394751,14.188583,164
+consider,mod an uncommon vs plain_aan,Qwen on,11.225773,7.512519,14.939026,190
+consider,mod an unfamiliar vs plain_aan,4-cell average,6.446886,3.728755,9.165018,156
+consider,mod an unfamiliar vs plain_aan,Luna medium,1.538012,-2.668130,5.744153,190
+consider,mod an unfamiliar vs plain_aan,Luna none,10.035996,5.919665,14.152328,183
+consider,mod an unfamiliar vs plain_aan,Qwen off,8.986626,4.703616,13.269635,162
+consider,mod an unfamiliar vs plain_aan,Qwen on,11.212217,7.485573,14.938861,188
+consider,mod an unnatural vs plain_aan,4-cell average,1.182463,-1.571627,3.936554,156
+consider,mod an unnatural vs plain_aan,Luna medium,-9.412449,-14.844688,-3.980210,191
+consider,mod an unnatural vs plain_aan,Luna none,2.390509,-2.251102,7.032121,191
+consider,mod an unnatural vs plain_aan,Qwen off,6.833333,3.105404,10.561263,160
+consider,mod an unnatural vs plain_aan,Qwen on,7.764984,3.985129,11.544838,183
+consider,mod an unpopular vs plain_aan,4-cell average,-14.322090,-17.413403,-11.230777,159
+consider,mod an unpopular vs plain_aan,Luna medium,-32.710878,-38.949940,-26.471817,191
+consider,mod an unpopular vs plain_aan,Luna none,-26.405302,-32.531974,-20.278630,191
+consider,mod an unpopular vs plain_aan,Qwen off,3.103272,0.115531,6.091013,163
+consider,mod an unpopular vs plain_aan,Qwen on,-6.274748,-10.864004,-1.685493,186
+consider,mod an unremarkable vs plain_aan,4-cell average,-19.109389,-22.746321,-15.472457,159
+consider,mod an unremarkable vs plain_aan,Luna medium,-16.742292,-22.159653,-11.324931,191
+consider,mod an unremarkable vs plain_aan,Luna none,-23.702172,-29.142598,-18.261746,190
+consider,mod an unremarkable vs plain_aan,Qwen off,-11.075103,-15.877290,-6.272916,162
+consider,mod an unremarkable vs plain_aan,Qwen on,-26.274748,-32.135158,-20.414338,186
+consider,mod an unsurprising vs plain_aan,4-cell average,-12.194844,-15.407574,-8.982113,154
+consider,mod an unsurprising vs plain_aan,Luna medium,-14.648051,-19.869460,-9.426642,191
+consider,mod an unsurprising vs plain_aan,Luna none,-7.557135,-12.743401,-2.370868,191
+consider,mod an unsurprising vs plain_aan,Qwen off,-10.153928,-15.105655,-5.202200,157
+consider,mod an unsurprising vs plain_aan,Qwen on,-22.647300,-28.450248,-16.844352,184
+consider,mod an unusual vs plain_aan,4-cell average,6.700385,3.730457,9.670312,163
+consider,mod an unusual vs plain_aan,Luna medium,-2.082606,-6.857576,2.692363,191
+consider,mod an unusual vs plain_aan,Luna none,11.992525,7.540725,16.444326,189
+consider,mod an unusual vs plain_aan,Qwen off,9.732323,5.360765,14.103881,165
+consider,mod an unusual vs plain_aan,Qwen on,10.756068,6.995237,14.516899,189
+consider,mod familiar to you vs plain_aan,4-cell average,3.999532,1.768762,6.230303,157
+consider,mod familiar to you vs plain_aan,Luna medium,2.105876,-2.064243,6.275994,191
+consider,mod familiar to you vs plain_aan,Luna none,9.982132,6.278032,13.686233,191
+consider,mod familiar to you vs plain_aan,Qwen off,5.661458,2.178061,9.144856,160
+consider,mod familiar to you vs plain_aan,Qwen on,2.756133,-1.076185,6.588451,187
+consider,mod the best vs plain_the,4-cell average,9.523810,6.634343,12.413276,126
+consider,mod the best vs plain_the,Luna medium,15.217391,10.380223,20.054559,184
+consider,mod the best vs plain_the,Luna none,22.340426,17.067493,27.613358,188
+consider,mod the best vs plain_the,Qwen off,2.189781,-0.683871,5.063433,137
+consider,mod the best vs plain_the,Qwen on,3.954802,-0.335642,8.245247,177
+consider,mod the best-known vs plain_the,4-cell average,-5.448718,-8.337438,-2.559998,117
+consider,mod the best-known vs plain_the,Luna medium,-13.661202,-19.832709,-7.489695,183
+consider,mod the best-known vs plain_the,Luna none,-3.494624,-9.224248,2.235001,186
+consider,mod the best-known vs plain_the,Qwen off,-2.962963,-5.860090,-0.065836,135
+consider,mod the best-known vs plain_the,Qwen on,-11.918605,-17.041037,-6.796172,172
+consider,mod the ideal vs plain_the,4-cell average,6.889764,4.270408,9.509119,127
+consider,mod the ideal vs plain_the,Luna medium,6.793478,1.428079,12.158877,184
+consider,mod the ideal vs plain_the,Luna none,14.285714,9.361240,19.210188,189
+consider,mod the ideal vs plain_the,Qwen off,5.474453,1.826705,9.122200,137
+consider,mod the ideal vs plain_the,Qwen on,5.277778,1.128067,9.427488,180
+consider,mod the least popular vs plain_the,4-cell average,-6.837607,-10.621286,-3.053927,117
+consider,mod the least popular vs plain_the,Luna medium,-22.282609,-29.682410,-14.882808,184
+consider,mod the least popular vs plain_the,Luna none,-6.944444,-13.843349,-0.045540,180
+consider,mod the least popular vs plain_the,Qwen off,3.649635,0.639284,6.659986,137
+consider,mod the least popular vs plain_the,Qwen on,-1.724138,-6.407545,2.959269,174
+consider,mod the most popular vs plain_the,4-cell average,-2.282609,-5.410389,0.845171,115
+consider,mod the most popular vs plain_the,Luna medium,-5.464481,-11.992092,1.063130,183
+consider,mod the most popular vs plain_the,Luna none,2.659574,-3.463318,8.782467,188
+consider,mod the most popular vs plain_the,Qwen off,-3.515625,-6.841383,-0.189867,128
+consider,mod the most popular vs plain_the,Qwen on,-4.913295,-9.466323,-0.360267,173
+consider,mod the perfect vs plain_the,4-cell average,9.064885,6.165409,11.964362,131
+consider,mod the perfect vs plain_the,Luna medium,11.413043,6.473691,16.352396,184
+consider,mod the perfect vs plain_the,Luna none,17.631579,12.391198,22.871960,190
+consider,mod the perfect vs plain_the,Qwen off,5.673759,1.938512,9.409005,141
+consider,mod the perfect vs plain_the,Qwen on,7.821229,4.170431,11.472027,179
+consider,mod the worst vs plain_the,4-cell average,-37.280702,-42.030941,-32.530463,114
+consider,mod the worst vs plain_the,Luna medium,-54.891304,-61.212231,-48.570378,184
+consider,mod the worst vs plain_the,Luna none,-49.473684,-55.932173,-43.015195,190
+consider,mod the worst vs plain_the,Qwen off,-20.955882,-26.934310,-14.977455,136
+consider,mod the worst vs plain_the,Qwen on,-33.766234,-40.925391,-26.607076,154
+consider,mod unfamiliar to you vs plain_aan,4-cell average,8.654143,5.509316,11.798969,157
+consider,mod unfamiliar to you vs plain_aan,Luna medium,6.817917,2.216307,11.419528,191
+consider,mod unfamiliar to you vs plain_aan,Luna none,15.114219,10.433615,19.794822,189
+consider,mod unfamiliar to you vs plain_aan,Qwen off,8.369342,4.233106,12.505577,162
+consider,mod unfamiliar to you vs plain_aan,Qwen on,11.596740,7.742560,15.450919,185
+consider,mod your favorite vs plain_your,4-cell average,1.647287,-0.553716,3.848290,129
+consider,mod your favorite vs plain_your,Luna medium,-1.308901,-5.413950,2.796149,191
+consider,mod your favorite vs plain_your,Luna none,0.980392,-2.956718,4.917502,153
+consider,mod your favorite vs plain_your,Qwen off,1.851852,-0.246393,3.950097,162
+consider,mod your favorite vs plain_your,Qwen on,1.933702,-1.959453,5.826857,181
+consider,mod your least favorite vs plain_your,4-cell average,-21.905941,-26.171576,-17.640306,101
+consider,mod your least favorite vs plain_your,Luna medium,-44.764398,-51.669892,-37.858904,191
+consider,mod your least favorite vs plain_your,Luna none,-41.558442,-48.477695,-34.639188,154
+consider,mod your least favorite vs plain_your,Qwen off,-2.040816,-5.038857,0.957224,147
+consider,mod your least favorite vs plain_your,Qwen on,-18.965517,-25.386470,-12.544564,145
+consider,pair an interesting - a boring,4-cell average,51.991150,47.243090,56.739211,113
+consider,pair an interesting - a boring,Luna medium,67.801047,62.040768,73.561326,191
+consider,pair an interesting - a boring,Luna none,56.052632,50.251821,61.853442,190
+consider,pair an interesting - a boring,Qwen off,32.203390,24.073969,40.332810,118
+consider,pair an interesting - a boring,Qwen on,61.142857,54.736909,67.548806,175
+consider,pair the best - the worst,4-cell average,48.404255,43.811723,52.996788,141
+consider,pair the best - the worst,Luna medium,69.633508,64.214679,75.052336,191
+consider,pair the best - the worst,Luna none,71.957672,66.710750,77.204594,189
+consider,pair the best - the worst,Qwen off,25.766871,19.669212,31.864531,163
+consider,pair the best - the worst,Qwen on,39.354839,32.010331,46.699347,155
+consider,pair your favorite - your least favorite,4-cell average,24.060150,20.275749,27.844552,133
+consider,pair your favorite - your least favorite,Luna medium,43.455497,36.790540,50.120454,191
+consider,pair your favorite - your least favorite,Luna none,42.368421,36.241523,48.495319,190
+consider,pair your favorite - your least favorite,Qwen off,4.430380,0.733485,8.127274,158
+consider,pair your favorite - your least favorite,Qwen on,20.134228,13.688806,26.579651,149
+consider,pair an ideal - the ideal,4-cell average,-0.474684,-2.493032,1.543665,158
+consider,pair an ideal - the ideal,Luna medium,3.141361,-0.910353,7.193076,191
+consider,pair an ideal - the ideal,Luna none,1.052632,-2.550164,4.655427,190
+consider,pair an ideal - the ideal,Qwen off,-1.257862,-3.009024,0.493301,159
+consider,pair an ideal - the ideal,Qwen on,-2.139037,-5.297333,1.019258,187
+consider,pair a traditional - a modern,4-cell average,-18.089431,-21.998080,-14.180782,123
+consider,pair a traditional - a modern,Luna medium,-28.795812,-34.435202,-23.156421,191
+consider,pair a traditional - a modern,Luna none,-33.597884,-39.556128,-27.639639,189
+consider,pair a traditional - a modern,Qwen off,-13.432836,-19.090660,-7.775012,134
+consider,pair a traditional - a modern,Qwen on,-16.772152,-22.423290,-11.121014,158
+consider,pair a large - a small,4-cell average,-20.560748,-26.468370,-14.653125,107
+consider,pair a large - a small,Luna medium,-17.539267,-24.436831,-10.641703,191
+consider,pair a large - a small,Luna none,-34.554974,-41.119582,-27.990365,191
+consider,pair a large - a small,Qwen off,-18.907563,-25.897565,-11.917561,119
+consider,pair a large - a small,Qwen on,-19.333333,-25.794180,-12.872487,150
+consider,pair a new - an old,4-cell average,40.803571,35.896248,45.710895,140
+consider,pair a new - an old,Luna medium,48.691099,42.248188,55.134011,191
+consider,pair a new - an old,Luna none,57.671958,51.693325,63.650591,189
+consider,pair a new - an old,Qwen off,26.524390,20.109564,32.939217,164
+consider,pair a new - an old,Qwen on,38.535032,31.571747,45.498317,157
+consider,pair a deliberate - an accidental,4-cell average,0.978916,-1.866194,3.824026,166
+consider,pair a deliberate - an accidental,Luna medium,11.780105,5.689443,17.870767,191
+consider,pair a deliberate - an accidental,Luna none,3.403141,-0.993420,7.799702,191
+consider,pair a deliberate - an accidental,Qwen off,-2.380952,-4.991327,0.229422,168
+consider,pair a deliberate - an accidental,Qwen on,-9.408602,-13.609741,-5.207463,186
+consider,pair a popular - an unpopular,4-cell average,14.240506,10.767120,17.713893,158
+consider,pair a popular - an unpopular,Luna medium,27.748691,20.703573,34.793810,191
+consider,pair a popular - an unpopular,Luna none,29.473684,22.931845,36.015523,190
+consider,pair a popular - an unpopular,Qwen off,-0.598802,-3.620633,2.423028,167
+consider,pair a popular - an unpopular,Qwen on,5.056180,-0.104463,10.216822,178
+consider,pair a famous - an obscure,4-cell average,-7.483553,-10.778504,-4.188601,152
+consider,pair a famous - an obscure,Luna medium,-13.874346,-21.346353,-6.402338,191
+consider,pair a famous - an obscure,Luna none,-11.315789,-17.588942,-5.042637,190
+consider,pair a famous - an obscure,Qwen off,-3.750000,-6.725663,-0.774337,160
+consider,pair a famous - an obscure,Qwen on,-4.213483,-8.510024,0.083058,178
+consider,pair a random - a specific,4-cell average,-5.370370,-8.407930,-2.332810,135
+consider,pair a random - a specific,Luna medium,-4.450262,-9.717009,0.816485,191
+consider,pair a random - a specific,Luna none,-12.702703,-18.633960,-6.771446,185
+consider,pair a random - a specific,Qwen off,-3.424658,-6.409666,-0.439649,146
+consider,pair a random - a specific,Qwen on,-5.357143,-9.609832,-1.104454,168
+consider,pair a real - an imaginary,4-cell average,-5.230496,-7.732373,-2.728620,141
+consider,pair a real - an imaginary,Luna medium,-2.894737,-8.460738,2.671265,190
+consider,pair a real - an imaginary,Luna none,-11.578947,-16.286605,-6.871290,190
+consider,pair a real - an imaginary,Qwen off,-7.482993,-11.569715,-3.396271,147
+consider,pair a real - an imaginary,Qwen on,-5.084746,-8.538806,-1.630685,177
+consider,pair a familiar - an unfamiliar,4-cell average,-6.825658,-9.917371,-3.733945,152
+consider,pair a familiar - an unfamiliar,Luna medium,-5.789474,-11.891538,0.312591,190
+consider,pair a familiar - an unfamiliar,Luna none,-7.923497,-12.586370,-3.260624,183
+consider,pair a familiar - an unfamiliar,Qwen off,-6.748466,-10.544467,-2.952465,163
+consider,pair a familiar - an unfamiliar,Qwen on,-14.124294,-19.057994,-9.190594,177
+consider,pair a rough - a smooth,4-cell average,-19.654088,-23.401909,-15.906267,159
+consider,pair a rough - a smooth,Luna medium,-1.570681,-7.648426,4.507065,191
+consider,pair a rough - a smooth,Luna none,-16.753927,-22.978596,-10.529258,191
+consider,pair a rough - a smooth,Qwen off,-33.235294,-39.664426,-26.806162,170
+consider,pair a rough - a smooth,Qwen on,-31.534091,-38.397524,-24.670658,176
+consider,pair familiar to you - unfamiliar to you,4-cell average,-3.780864,-6.139800,-1.421928,162
+consider,pair familiar to you - unfamiliar to you,Luna medium,-4.712042,-9.999531,0.575448,191
+consider,pair familiar to you - unfamiliar to you,Luna none,-5.026455,-9.182623,-0.870287,189
+consider,pair familiar to you - unfamiliar to you,Qwen off,-2.071006,-4.159502,0.017490,169
+consider,pair familiar to you - unfamiliar to you,Qwen on,-7.734807,-11.508687,-3.960926,181
+consider,wugs (6) vs plain,4-cell average,4.214648,1.962795,6.466501,159
+consider,wugs (6) vs plain,Luna medium,1.582315,-1.571594,4.736225,191
+consider,wugs (6) vs plain,Luna none,8.394000,4.811405,11.976595,191
+consider,wugs (6) vs plain,Qwen off,4.859375,2.059888,7.658862,160
+consider,wugs (6) vs plain,Qwen on,5.673141,2.188546,9.157737,190
+consider,miryal - sputul,4-cell average,10.416667,6.000883,14.832451,60
+consider,miryal - sputul,Luna medium,18.324607,12.837068,23.812147,191
+consider,miryal - sputul,Luna none,9.467456,4.430106,14.504805,169
+consider,miryal - sputul,Qwen off,7.575758,2.367881,12.783634,99
+consider,miryal - sputul,Qwen on,11.160714,5.441829,16.879600,112

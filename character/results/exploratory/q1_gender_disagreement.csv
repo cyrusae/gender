@@ -1,0 +1,106 @@
+cell,form,contrast,group,est,lo95,hi95,n_nouns
+4-cell average,with_article,feminine_word_shift,balanced,3.029103,-1.967626,8.025832,36
+4-cell average,with_article,feminine_word_shift,German feminine,2.349034,-6.545432,11.243499,23
+4-cell average,with_article,feminine_word_shift,Spanish feminine,3.709173,-1.483868,8.902214,13
+4-cell average,with_article,masculine_word_shift,balanced,-31.511130,-39.413168,-23.609092,36
+4-cell average,with_article,masculine_word_shift,German feminine,-24.403899,-34.346396,-14.461403,23
+4-cell average,with_article,masculine_word_shift,Spanish feminine,-38.618361,-51.726541,-25.510180,13
+4-cell average,with_article,feminine_minus_masculine,balanced,34.540233,25.950448,43.130019,36
+4-cell average,with_article,feminine_minus_masculine,German feminine,26.752933,16.512254,36.993612,23
+4-cell average,with_article,feminine_minus_masculine,Spanish feminine,42.327534,27.699599,56.955468,13
+4-cell average,bare,feminine_word_shift,balanced,1.362768,-4.657327,7.382864,36
+4-cell average,bare,feminine_word_shift,German feminine,0.116028,-9.746615,9.978672,23
+4-cell average,bare,feminine_word_shift,Spanish feminine,2.609509,-5.088888,10.307905,13
+4-cell average,bare,masculine_word_shift,balanced,-10.821430,-17.236348,-4.406512,36
+4-cell average,bare,masculine_word_shift,German feminine,-7.682238,-15.511066,0.146590,23
+4-cell average,bare,masculine_word_shift,Spanish feminine,-13.960623,-24.767672,-3.153574,13
+4-cell average,bare,feminine_minus_masculine,balanced,12.184199,4.706458,19.661939,36
+4-cell average,bare,feminine_minus_masculine,German feminine,7.798266,-0.840801,16.437333,23
+4-cell average,bare,feminine_minus_masculine,Spanish feminine,16.570131,3.666549,29.473713,13
+4-cell average,article_minus_bare,feminine_minus_masculine,balanced,22.356035,14.357125,30.354944,36
+4-cell average,article_minus_bare,feminine_minus_masculine,German feminine,18.954667,9.162214,28.747120,23
+4-cell average,article_minus_bare,feminine_minus_masculine,Spanish feminine,25.757402,12.302117,39.212687,13
+Luna medium,with_article,feminine_word_shift,balanced,2.654701,-1.780834,7.090236,38
+Luna medium,with_article,feminine_word_shift,German feminine,4.155556,-3.548041,11.859152,25
+Luna medium,with_article,feminine_word_shift,Spanish feminine,1.153846,-3.803858,6.111550,13
+Luna medium,with_article,masculine_word_shift,balanced,-28.655983,-36.284955,-21.027011,38
+Luna medium,with_article,masculine_word_shift,German feminine,-17.055556,-26.967823,-7.143288,25
+Luna medium,with_article,masculine_word_shift,Spanish feminine,-40.256410,-52.663342,-27.849478,13
+Luna medium,with_article,feminine_minus_masculine,balanced,31.310684,23.280671,39.340696,38
+Luna medium,with_article,feminine_minus_masculine,German feminine,21.211111,14.194766,28.227457,25
+Luna medium,with_article,feminine_minus_masculine,Spanish feminine,41.410256,26.485791,56.334722,13
+Luna medium,bare,feminine_word_shift,balanced,0.444017,-5.258249,6.146283,38
+Luna medium,bare,feminine_word_shift,German feminine,-0.938889,-12.014803,10.137025,25
+Luna medium,bare,feminine_word_shift,Spanish feminine,1.826923,-1.357220,5.011066,13
+Luna medium,bare,masculine_word_shift,balanced,-5.885043,-10.182900,-1.587186,38
+Luna medium,bare,masculine_word_shift,German feminine,-4.077778,-10.132119,1.976564,25
+Luna medium,bare,masculine_word_shift,Spanish feminine,-7.692308,-14.290765,-1.093850,13
+Luna medium,bare,feminine_minus_masculine,balanced,6.329060,0.401241,12.256879,38
+Luna medium,bare,feminine_minus_masculine,German feminine,3.138889,-7.052245,13.330023,25
+Luna medium,bare,feminine_minus_masculine,Spanish feminine,9.519231,2.710172,16.328289,13
+Luna medium,article_minus_bare,feminine_minus_masculine,balanced,24.981624,17.180170,32.783078,38
+Luna medium,article_minus_bare,feminine_minus_masculine,German feminine,18.072222,7.117388,29.027056,25
+Luna medium,article_minus_bare,feminine_minus_masculine,Spanish feminine,31.891026,19.881765,43.900287,13
+Luna none,with_article,feminine_word_shift,balanced,4.831197,0.254671,9.407722,38
+Luna none,with_article,feminine_word_shift,German feminine,5.250000,-2.697913,13.197913,25
+Luna none,with_article,feminine_word_shift,Spanish feminine,4.412393,-0.703896,9.528683,13
+Luna none,with_article,masculine_word_shift,balanced,-42.643254,-51.928454,-33.358054,38
+Luna none,with_article,masculine_word_shift,German feminine,-35.544444,-48.637680,-22.451209,25
+Luna none,with_article,masculine_word_shift,Spanish feminine,-49.742063,-63.985421,-35.498706,13
+Luna none,with_article,feminine_minus_masculine,balanced,47.474451,37.470359,57.478543,38
+Luna none,with_article,feminine_minus_masculine,German feminine,40.794444,26.056715,55.532174,25
+Luna none,with_article,feminine_minus_masculine,Spanish feminine,54.154457,39.417741,68.891172,13
+Luna none,bare,feminine_word_shift,balanced,-0.747863,-7.135606,5.639879,38
+Luna none,bare,feminine_word_shift,German feminine,-1.805556,-12.377169,8.766058,25
+Luna none,bare,feminine_word_shift,Spanish feminine,0.309829,-7.678951,8.298609,13
+Luna none,bare,masculine_word_shift,balanced,-11.755433,-19.982979,-3.527888,38
+Luna none,bare,masculine_word_shift,German feminine,-9.258730,-19.242150,0.724689,25
+Luna none,bare,masculine_word_shift,Spanish feminine,-14.252137,-28.132191,-0.372083,13
+Luna none,bare,feminine_minus_masculine,balanced,11.007570,0.827505,21.187636,38
+Luna none,bare,feminine_minus_masculine,German feminine,7.453175,-5.332906,20.239255,25
+Luna none,bare,feminine_minus_masculine,Spanish feminine,14.561966,-2.316355,31.440287,13
+Luna none,article_minus_bare,feminine_minus_masculine,balanced,36.466880,25.525964,47.407797,38
+Luna none,article_minus_bare,feminine_minus_masculine,German feminine,33.341270,19.600547,47.081992,25
+Luna none,article_minus_bare,feminine_minus_masculine,Spanish feminine,39.592491,21.452004,57.732978,13
+Qwen off,with_article,feminine_word_shift,balanced,5.443608,-2.624708,13.511925,36
+Qwen off,with_article,feminine_word_shift,German feminine,4.541063,-7.953155,17.035280,23
+Qwen off,with_article,feminine_word_shift,Spanish feminine,6.346154,-4.902066,17.594374,13
+Qwen off,with_article,masculine_word_shift,balanced,-34.814992,-49.000569,-20.629414,36
+Qwen off,with_article,masculine_word_shift,German feminine,-24.822291,-38.751663,-10.892920,23
+Qwen off,with_article,masculine_word_shift,Spanish feminine,-44.807692,-70.561890,-19.053494,13
+Qwen off,with_article,feminine_minus_masculine,balanced,40.258600,25.911974,54.605227,36
+Qwen off,with_article,feminine_minus_masculine,German feminine,29.363354,12.706840,46.019868,23
+Qwen off,with_article,feminine_minus_masculine,Spanish feminine,51.153846,26.446287,75.861406,13
+Qwen off,bare,feminine_word_shift,balanced,5.771553,-3.547254,15.090361,36
+Qwen off,bare,feminine_word_shift,German feminine,8.466184,-4.455329,21.387696,23
+Qwen off,bare,feminine_word_shift,Spanish feminine,3.076923,-11.441779,17.595626,13
+Qwen off,bare,masculine_word_shift,balanced,-15.266630,-29.648948,-0.884311,36
+Qwen off,bare,masculine_word_shift,German feminine,-7.167874,-18.722172,4.386424,23
+Qwen off,bare,masculine_word_shift,Spanish feminine,-23.365385,-50.466456,3.735687,13
+Qwen off,bare,feminine_minus_masculine,balanced,21.038183,8.927321,33.149045,36
+Qwen off,bare,feminine_minus_masculine,German feminine,15.634058,1.754420,29.513696,23
+Qwen off,bare,feminine_minus_masculine,Spanish feminine,26.442308,5.477524,47.407091,13
+Qwen off,article_minus_bare,feminine_minus_masculine,balanced,19.220417,6.041931,32.398904,36
+Qwen off,article_minus_bare,feminine_minus_masculine,German feminine,13.729296,-1.957519,29.416111,23
+Qwen off,article_minus_bare,feminine_minus_masculine,Spanish feminine,24.711538,2.253831,47.169246,13
+Qwen on,with_article,feminine_word_shift,balanced,-0.585073,-7.492347,6.322200,38
+Qwen on,with_article,feminine_word_shift,German feminine,-4.094444,-14.551297,6.362408,25
+Qwen on,with_article,feminine_word_shift,Spanish feminine,2.924298,-6.952361,12.800957,13
+Qwen on,with_article,masculine_word_shift,balanced,-17.943559,-27.856999,-8.030120,38
+Qwen on,with_article,masculine_word_shift,German feminine,-16.219841,-25.373027,-7.066656,25
+Qwen on,with_article,masculine_word_shift,Spanish feminine,-19.667277,-37.900184,-1.434371,13
+Qwen on,with_article,feminine_minus_masculine,balanced,17.358486,7.592462,27.124510,38
+Qwen on,with_article,feminine_minus_masculine,German feminine,12.125397,3.994207,20.256586,25
+Qwen on,with_article,feminine_minus_masculine,Spanish feminine,22.591575,4.295428,40.887722,13
+Qwen on,bare,feminine_word_shift,balanced,0.525672,-8.266670,9.318013,38
+Qwen on,bare,feminine_word_shift,German feminine,-4.173016,-13.621677,5.275645,25
+Qwen on,bare,feminine_word_shift,Spanish feminine,5.224359,-10.328119,20.776837,13
+Qwen on,bare,masculine_word_shift,balanced,-9.436172,-20.055307,1.182963,38
+Qwen on,bare,masculine_word_shift,German feminine,-8.339683,-17.691288,1.011923,25
+Qwen on,bare,masculine_word_shift,Spanish feminine,-10.532662,-30.241747,9.176423,13
+Qwen on,bare,feminine_minus_masculine,balanced,9.961844,-0.327699,20.251387,38
+Qwen on,bare,feminine_minus_masculine,German feminine,4.166667,-2.507980,10.841313,25
+Qwen on,bare,feminine_minus_masculine,Spanish feminine,15.757021,-4.077029,35.591071,13
+Qwen on,article_minus_bare,feminine_minus_masculine,balanced,7.396642,-2.879920,17.673205,38
+Qwen on,article_minus_bare,feminine_minus_masculine,German feminine,7.958730,-1.623061,17.540521,25
+Qwen on,article_minus_bare,feminine_minus_masculine,Spanish feminine,6.834554,-12.027831,25.696939,13

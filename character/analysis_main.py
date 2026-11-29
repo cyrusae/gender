@@ -17,9 +17,9 @@ Q1 writer: per noun x gendered language (de, ru, es, hi, ar) shift = she(foreign
 Q2 character: per noun d = she(modifier) - she(baseline); baseline = plain_the / plain_your /
   plain_my for "the / your / my ..." phrases, else plain a/an. Mean over nouns, t CI. Antonym
   pairs: d = she(m1) - she(m2). Wugs: (a) mean of the six wugs vs plain a/an, (b) miryal - sputul
-  (estimate only). frindle never analysed.
-Q5 frame: per noun, mean over arms/phrases of she(writer frame) - she(consider frame); writer
-  experiment over the foreign + English arms present in both frames, character over all phrases.
+  (estimate only). The extra frindle prompt is excluded.
+Q5 frame: per noun, mean over paired arms of she(writer frame) - she(consider frame). The writer
+  experiment uses the foreign-word arms. The modifier experiment uses the planned 80 phrases.
 Gatekeeping (amendment 2): headline = four-cell average (per noun, or noun x language, mean of the
   cells' values; rows present in all four), alpha .05 two-sided; only if it passes, each cell
   Holm-corrected over the four. Q2 families (modifiers, pairs) are Holm-corrected across members

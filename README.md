@@ -12,7 +12,7 @@ docs, results and status.
 | **1. Base-model study** | Does an LLM's grammatical-gender direction overlap with social gender? (Qwen3 0.6B–14B, EuroLLM) | **closed 2026-10-26**; write-up in progress | `docs/design/base/` (original design PDF, Phases 4–5, P29–P31) | `docs/writeups/`, explainers 00–07 | `src/gbleed/` | `results/phase*`, `results/p2*`–`p31*` |
 | **2. Follow-ups** | Controls and replications: confidence, German frequency lean, register, SAE, Gemma 3, rarity held-out, Russian | done; feed the base write-up | `docs/design/followups/` | explainers 07–09 | `src/gbleed/` | `results/<follow-up>/`, `results/gemma_slim/` |
 | **3. Instruct replication** | Do the base results hold in chat-tuned siblings and chat formats? | stage A pilot done (Gemma-3-4B-it); rest waits on PI | `docs/design/instruct/` | explainer 10 | `src/gbleed/chat_format.py` | `results/instruct_stageA/` |
-| **4. Character study** | What do chat models *say* when asked to turn a thing into a character? | prereg stage | `character/docs/` | explainers C0–C1 | `character/` (own CLAUDE.md; branch `character`) | `character/results/` |
+| **4. Character study** | What do chat models *say* when asked to turn a thing into a character? | main analyses complete | `character/docs/` | [C2 confirmatory results](docs/explainers/C2-character-confirmatory-results.md), [C3 exploratory follow-ups](docs/explainers/C3-character-exploratory.md) | `character/` (own CLAUDE.md; branch `character`) | `character/results/` |
 | **5. Embeddings study** | Does Zhou et al. (2019)'s removal of grammatical gender leave social-gender associations on inanimate nouns? | idea; reading | `embeddings/` | – | `embeddings/` | – |
 
 Shared across studies: `docs/decisions.md` (every choice, dated), `docs/glossary.md`,

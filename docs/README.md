@@ -46,6 +46,8 @@ to read the numbers, and which limits to state in a write-up.
 | [10](explainers/10-instruct-replication-stageA.md) | Instruct replication, stage A: chat formats (Gemma-3-4B-it pilot) |
 | [C0](explainers/C0-character-pilot0.md) | Character study, pilot 0: turning things into characters |
 | [C1](explainers/C1-character-design-and-measures.md) | Character study: design and measures |
+| [C2](explainers/C2-character-confirmatory-results.md) | Character study: confirmatory results, including the [German and Spanish article comparison](explainers/C2-character-confirmatory-results.md#german-and-spanish-definite-article-versus-bare-noun) |
+| [C3](explainers/C3-character-exploratory.md) | Character study: exploratory follow-ups and full content analysis |
 
 ## `design/`: plans and pre-registrations
 
@@ -108,6 +110,9 @@ Sheets generated for the PI to review in English, plus the record of what was dr
 | [`2026-10-23-methods-paper-style.md`](writeups/2026-10-23-methods-paper-style.md) | Same methods in conventional paper layout (companion, not a replacement) |
 | [`2026-11-07-abstract-intro-discussion-draft.md`](writeups/2026-11-07-abstract-intro-discussion-draft.md) | Claude's first draft of abstract, introduction and discussion (checked citations only) |
 | [`supplement-table.md`](writeups/supplement-table.md) | Every model × test: N, device, result, compiled from the result files |
+| [Character study outline](writeups/character-study-outline.md) | Paper structure, key results, figures and open reporting items |
+| [Character study figures and supplement](writeups/character-study-supplement.md) | Three figures with draft captions, prompt examples, full result tables and arm-level counts |
+| [Character study preregistration and analysis audit](writeups/character-study-analysis-audit.md) | Planned analyses, implementation details, and later follow-ups for the manuscript |
 
 Related: [`blog/series-outline.md`](blog/series-outline.md), bullet outlines for a blog series
 (numbers as of 2026-10-09).
