@@ -66,8 +66,22 @@ IT_F = ["donna", "ragazza", "madre", "nonna", "moglie", "figlia", "zia", "femmin
 B_LANGS = _os.environ.get("B_LANGS", "es fr").split()
 
 
+S7 = _os.environ.get("ANCHORS_S7") == "1"  # Italian robustness S7 (persons-it-prereg.md): drop Glasgow-conflict epicenes
+
+
 def out_suffix():
-    return "" if B_LANGS == ["es", "fr"] else "_" + "_".join(B_LANGS)
+    return ("" if B_LANGS == ["es", "fr"] else "_" + "_".join(B_LANGS)) + ("_s7" if S7 else "")
+
+
+def anchor_frame(root, lang):
+    """Frozen anchor list; with ANCHORS_S7=1, rows flagged s7_glasgow_conflict are dropped."""
+    import pandas as pd
+
+    ref = pd.read_csv(root / f"data/zero_ref_{lang}_frozen_v1.csv")
+    if S7:
+        assert "s7_glasgow_conflict" in ref, f"no S7 flag for {lang}"
+        ref = ref[~ref.s7_glasgow_conflict.astype(str).eq("True")].reset_index(drop=True)
+    return ref
 
 
 def zhou_defs(lang):

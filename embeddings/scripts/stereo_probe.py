@@ -24,7 +24,7 @@ import numpy as np
 import pandas as pd
 from c1_run import EN_F, EN_M
 from crime_probe import load
-from zhou_shift import B_LANGS, Z, attributes, out_suffix, zhou_defs, zhou_occ_lines
+from zhou_shift import B_LANGS, Z, anchor_frame, attributes, out_suffix, zhou_defs, zhou_occ_lines
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / ("results/stereo_probe" + out_suffix())
@@ -87,7 +87,7 @@ def main():
         am, af = attributes(lang, defs)
         occ = {w for line in zhou_occ_lines(lang)
                for w in line.rstrip("\n").split("\t")[:2]}  # fmt: skip
-        ref = pd.read_csv(ROOT / f"data/zero_ref_{lang}_frozen_v1.csv")
+        ref = anchor_frame(ROOT, lang)
         ref = ref[ref.lemma.map(lambda w: w2i.get(w, 10**9) < 50_000) & ~ref.lemma.isin(occ | set(am) | set(af))]
         epi = ref[(ref.set == "epicene") & (ref.tier == "strict")]
         ina = ref[ref.set == "inanimate"]

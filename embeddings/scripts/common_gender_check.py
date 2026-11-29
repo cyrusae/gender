@@ -23,7 +23,7 @@ import pandas as pd
 from c1_run import EN_F, EN_M
 from scipy.stats import pearsonr
 from wordpair_mechanism import glasgow
-from zhou_shift import B_LANGS, Z, attributes, load_vec, out_suffix, zhou_defs, zhou_occ_lines
+from zhou_shift import B_LANGS, Z, anchor_frame, attributes, load_vec, out_suffix, zhou_defs, zhou_occ_lines
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / ("results/common_gender_check" + out_suffix())
@@ -46,7 +46,7 @@ def main():
         am, af = attributes(lang, zhou_defs(lang))
         yard = {"native (corrected)": (np.array([E[w2i[w]] for w in am]), np.array([E[w2i[w]] for w in af])),
                 "english": (np.array([en[en_w2i[w]] for w in EN_M]), np.array([en[en_w2i[w]] for w in EN_F]))}  # fmt: skip
-        ref = pd.read_csv(ROOT / f"data/zero_ref_{lang}_frozen_v1.csv")
+        ref = anchor_frame(ROOT, lang)
         ref = ref[ref.lemma.isin(w2i) & ~ref.lemma.isin(set(am) | set(af))]
         epi = ref[(ref["set"] == "epicene") & (ref.tier == "strict")]
         com = ref[ref["set"] == "common"].copy()

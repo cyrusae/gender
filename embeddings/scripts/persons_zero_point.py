@@ -15,12 +15,12 @@ import pandas as pd
 from c1_run import EN_F, EN_M
 import json
 
-from zhou_shift import Z, attributes, load_vec, zhou_defs, zhou_occ_lines
+from zhou_shift import S7, Z, anchor_frame, attributes, load_vec, zhou_defs, zhou_occ_lines
 from zhou_zero_point import Setup, anchors
 
 ROOT = Path(__file__).resolve().parents[1]
 LANG = os.environ.get("PERSONS_LANG", "es")  # "fr" for the French replication (docs/persons-fr-prereg.md)
-OUT = ROOT / ("results/persons_zero_point" + ("" if LANG == "es" else f"_{LANG}"))
+OUT = ROOT / ("results/persons_zero_point" + ("" if LANG == "es" else f"_{LANG}") + ("_s7" if S7 else ""))
 N_BOOT, SEED, FLOOR = 10_000, 0, 30
 FLAGS = ["fem_also_noun", "masc_also_noun", "language_name", "masc_identical_en", "place_name"]
 
@@ -69,7 +69,7 @@ def main():
     zhou = [line.rstrip("\n").split("\t") for line in zhou_occ_lines(LANG)]
     zhou = [(m, f) for f, m, _ in zhou if m in w2i and f in w2i]
     AT_M, AT_F = attributes(LANG, zhou_defs(LANG))  # corrected lists
-    ref = pd.read_csv(ROOT / f"data/zero_ref_{LANG}_frozen_v1.csv")
+    ref = anchor_frame(ROOT, LANG)
     taken = set(nouns.masc) | set(nouns.fem) | {w for p in zhou for w in p} | set(AT_M) | set(AT_F)
     ref = ref[ref["lemma"].isin(w2i) & ~ref["lemma"].isin(taken)].reset_index(drop=True)
     yard = {"native": ([E[w2i[w]] for w in AT_M], [E[w2i[w]] for w in AT_F]),

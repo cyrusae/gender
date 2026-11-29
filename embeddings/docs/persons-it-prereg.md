@@ -87,7 +87,15 @@ Freeze: `scripts/it_freeze.py`, `scripts/stereo_misersky_freeze.py` (`STEREO_LAN
   flagged (S1). PI keeps *divinità*, *anima* (as *divinidad*, *âme*); drops *mani*, *supporto*. *mostro*:
   kept as Spanish *monstruo* (PI's note asked; flagged in `s6_pi_borderline` with *divinità*, *anima*).
   Crime nouns removed: *bandito, boss, delinquente, fuorilegge, gangster, sicario*. sha256
-  7e816a41aa26897a2100608fe41bbd0028684a4fd72199bbb2a4f39adae9dcad.
+  7e816a41aa26897a2100608fe41bbd0028684a4fd72199bbb2a4f39adae9dcad; re-saved with the S7 flag column
+  (below), sha256 3ae141d651261ebb1c7388e660bc329f7f57e781d9cc3b99b9815e372bf36a1a.
+- **Robustness S7 (PI, 2026-11-28, before any anchor-based score):** the 10 kept epicenes whose concept
+  Glasgow rates clearly gendered (all masculine nouns, male-rated: *guardia, boia, banchiere,
+  controllore, falegname, pugile, commendatore, carnefice, minatore, titano*) are flagged
+  `s7_glasgow_conflict`; every anchor-based analysis (MWEAT-0, common-gender check, stereotype probe,
+  crime probe) is rerun without them (`ANCHORS_S7=1`, outputs `*_s7`). Primary keeps them (strict rule
+  as Spanish/French, which is about usage, not stereotype). A verdict that changes is reported as
+  depending on stereotyped anchors. Spanish/French: same check later, exploratory.
 - **Stereotype probe** `data/stereo_misersky_it_frozen_v1.csv`: 60 primary (PI drops *reporter,
   runner, designer, fan*; *agricola, vice* not loans; *detective* kept, flagged); *presidente*
   alternate-form (has *presidentessa*). sha256
