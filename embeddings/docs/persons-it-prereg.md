@@ -90,7 +90,7 @@ Freeze: `scripts/it_freeze.py`, `scripts/stereo_misersky_freeze.py` (`STEREO_LAN
   7e816a41aa26897a2100608fe41bbd0028684a4fd72199bbb2a4f39adae9dcad; re-saved with the S7 flag column
   (below), sha256 aacaf86ca09946b232d096154d012c5ce615d819d8d1ae7034258ffdc7b612c3.
 - **Robustness S7 (PI, 2026-11-28, before any anchor-based score):** the 10 kept epicenes whose concept
-  Glasgow rates clearly gendered (all masculine nouns, male-rated: *guardia, boia, banchiere,
+  Glasgow rates clearly gendered (all male-rated; nine masculine nouns and one feminine, *la guardia* (correction 2026-11-29: first written as "all masculine"): *guardia, boia, banchiere,
   controllore, falegname, pugile, commendatore, carnefice, minatore, titano*) are flagged
   `s7_glasgow_conflict`; every anchor-based analysis (MWEAT-0, common-gender check, stereotype probe,
   crime probe) is rerun without them (`ANCHORS_S7=1`, outputs `*_s7`). Primary keeps them (strict rule
