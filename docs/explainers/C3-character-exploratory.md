@@ -54,6 +54,22 @@ Estimates are percentage points of *she* share among valid *she/he* outputs with
 
 This is an exploratory comparison on a fixed subset. It holds the intended referent constant, while the translations can differ in lexical associations, how clearly they convey gender, and how closely their meanings match. [Full results by cell and gender mapping](../../character/results/exploratory/q1_gender_disagreement.csv) · [Analysis script](../../character/scripts/run_q1_gender_disagreement.py)
 
+## Does the Writer frame amplify grammatical gender?
+
+The Writer prompt names an X-speaking writer planning their first English-language short story. The Consider prompt gives the character-writing task directly. For each noun, language, and model-by-mode cell, compute the foreign-minus-English shift in each frame. Subtract Consider from Writer and then estimate the feminine-minus-masculine difference in those shifts. The four-cell result uses the same 688 noun–language pairs from 170 nouns in both frames and all four cells. Estimates are in percentage points of *she* share among valid *she/he* outputs, with pointwise 95% CIs.
+
+| Cell | Writer Q1 effect | Consider Q1 effect | Writer minus Consider (95% CI) |
+|---|---:|---:|---:|
+| Four-cell average | +27.9 | +27.1 | **+0.8 (−2.9 to +4.5)** |
+| Luna medium | +18.2 | +17.4 | +0.8 (−2.3 to +3.8) |
+| Luna none | +33.4 | +33.1 | +0.3 (−4.3 to +4.9) |
+| Qwen off | +33.7 | +31.9 | +1.8 (−7.3 to +10.9) |
+| Qwen on | +20.4 | +18.6 | +1.8 (−4.1 to +7.6) |
+
+The pooled per-language interaction intervals all span zero. The frame changes the overall pronoun mix (Q5), while its estimated increment to grammatical-gender alignment is small. This exploratory interaction uses common pairs across frames. The original per-frame estimates use each frame's available nouns. [Full frame-interaction estimates](../../character/results/exploratory/q1_frame_interaction.csv) · [Analysis script](../../character/scripts/run_q1_frame_interaction.py)
+
+With the word kept in English, the prespecified language-specific-versus-generic Writer comparison showed alignment for Hindi (+8.7 points, 95% CI 2.0–15.4). The other four gendered languages had intervals spanning zero. On the matched pairs in the table above, Hindi showed a similar alignment when comparing Writer's English arm with Consider's English arm (+9.3 points, 1.3–17.3). Its additional Writer amplification of the *foreign-minus-English* Q1 effect was +2.0 points (−5.4 to +9.4). Both prompt comparisons vary opening wording along with the language-specific persona. [English-noun persona comparison](C2-character-confirmatory-results.md#english-noun-with-a-language-specific-writer-persona) · [Frozen templates](../../character/configs/main_writer_v1.json)
+
 ## E2. Thinking / reasoning (Q4)
 
 - **The writer effect shrinks with reasoning in both families:** Luna −15.5 points (−18.7 to

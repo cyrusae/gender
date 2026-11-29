@@ -1,0 +1,11 @@
+language_a,language_b,n_total,n_different_gender_labels,n_both_feminine_or_masculine,n_feminine_masculine_disagreements
+de,es,191,80,149,38
+de,ru,191,89,122,29
+de,hi,191,110,149,68
+de,ar,191,105,149,63
+es,ru,191,82,155,46
+es,hi,191,84,191,84
+es,ar,191,83,191,83
+ru,hi,191,97,155,61
+ru,ar,191,103,155,67
+hi,ar,191,85,191,85

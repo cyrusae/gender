@@ -114,6 +114,8 @@ The denominator sensitivity analysis reports the Q1 contrast for each pronoun sh
 
 The exploratory German–Spanish comparison holds the intended referent fixed for nouns whose translations have opposite genders. It reports paired foreign-minus-English shifts for both word forms and balances the two gender mappings. [Same-referent comparison](../explainers/C3-character-exploratory.md#nouns-with-opposite-genders-in-german-and-spanish) · [Full estimates](../../character/results/exploratory/q1_gender_disagreement.csv)
 
+The exploratory Q1 frame interaction estimates how much the grammatical-gender effect changes between Writer and Consider on the same complete noun–language pairs. [Frame interaction](../explainers/C3-character-exploratory.md#does-the-writer-frame-amplify-grammatical-gender) · [Full estimates](../../character/results/exploratory/q1_frame_interaction.csv)
+
 | Q1 contrast | Estimate [95% CI] | Nouns | Noun–language rows | Decision |
 | --- | --- | --- | --- | --- |
 | headline (4-cell avg) | +26.1 [22.9, 29.2] | 188 | 847 | effect (+) |

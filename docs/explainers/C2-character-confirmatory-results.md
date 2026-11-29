@@ -113,6 +113,8 @@ tables report point estimates and pointwise 95% intervals.
 - Writer experiment: *she* share is lower in the Writer frame (headline −9.4 points), with a larger difference in Qwen (about −16 in both modes). The contrast uses the ten foreign-word arms, across eight bare words and the German and Spanish citation forms. The opening wording differs across frames.
 - Modifier experiment: **+1.79 points** (95% CI 1.27–2.31) across the 80 planned phrases. *Frindle* was generated at a friend’s request and was outside the planned analysis. The original 81-phrase average accidentally included it and gave +1.83 points. The corrected 80-phrase estimate is primary. [Analysis audit](../writeups/character-study-analysis-audit.md#planned-and-implemented-analyses)
 
+The separate exploratory Q1 frame interaction compares the grammatical-gender effects within the two frames. On matched noun–language pairs the Writer increment was +0.8 points (95% CI −2.9 to +4.5). [Writer and grammatical gender](C3-character-exploratory.md#does-the-writer-frame-amplify-grammatical-gender)
+
 ## Limits worth stating
 
 - Two models; noun list fixed (191); precision is set by noun-to-noun spread (amendment 4).

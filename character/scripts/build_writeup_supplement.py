@@ -81,7 +81,9 @@ The Q1 effect is the feminine-minus-masculine difference in the paired foreign-m
 
 The denominator sensitivity analysis reports the Q1 contrast for each pronoun share among all valid outputs, exclusion rates by arm and grammatical gender, and the range of published-pair estimates under arbitrary assignments of excluded slots. [Denominator and exclusion checks](../explainers/C3-character-exploratory.md#q1-denominator-and-exclusion-checks)
 
-The exploratory German–Spanish comparison holds the intended referent fixed for nouns whose translations have opposite genders. It reports paired foreign-minus-English shifts for both word forms and balances the two gender mappings. [Same-referent comparison](../explainers/C3-character-exploratory.md#nouns-with-opposite-genders-in-german-and-spanish) · [Full estimates](../../character/results/exploratory/q1_gender_disagreement.csv)"""
+The exploratory German–Spanish comparison holds the intended referent fixed for nouns whose translations have opposite genders. It reports paired foreign-minus-English shifts for both word forms and balances the two gender mappings. [Same-referent comparison](../explainers/C3-character-exploratory.md#nouns-with-opposite-genders-in-german-and-spanish) · [Full estimates](../../character/results/exploratory/q1_gender_disagreement.csv)
+
+The exploratory Q1 frame interaction estimates how much the grammatical-gender effect changes between Writer and Consider on the same complete noun–language pairs. [Frame interaction](../explainers/C3-character-exploratory.md#does-the-writer-frame-amplify-grammatical-gender) · [Full estimates](../../character/results/exploratory/q1_frame_interaction.csv)"""
 
 Q2 = """## S4. Full modifier, nonce-word and frame results
 
