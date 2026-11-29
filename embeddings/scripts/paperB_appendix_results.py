@@ -97,6 +97,21 @@ def d5():
             + table(["Language", "Yardstick", "n", "r [95% CI]", "Reading"], rows2))  # fmt: skip
 
 
+PLURAL_LABEL = {
+    "Q1_gender_level_intrusion": "Q1 intrusion, either number counted",
+    "singular_intrusion": "Singular-only intrusion (reference)",
+    "Q2_gender_level_minus_singular": "Q2 either-number − singular-only",
+    "Q3_mpl_minus_fpl_under_fem": "Q3 masc. plural − fem. plural, feminine singular cues",
+    "Q3_mpl_minus_msg_under_fem": "Q3 masc. plural − masc. singular, feminine singular cues",
+    "Q4_plural_intrusion": "Q4 intrusion, plural cues",
+    "Q4_plural_minus_singular_intrusion": "Q4 plural − singular intrusion",
+    "sg|m|gender_error_share": "Q5 wrong-gender share, masculine singular cues",
+    "sg|f|gender_error_share": "Q5 wrong-gender share, feminine singular cues",
+    "sg|f|number_error_share": "Q5 wrong-number share, feminine singular cues",
+    "pl|f|gender_error_share": "Q5 wrong-gender share, feminine plural cues",
+}
+
+
 def d6():
     keep = {"Q1_gender_level_intrusion", "Q2_gender_level_minus_singular", "Q3_mpl_minus_fpl_under_fem",
             "Q3_mpl_minus_msg_under_fem", "Q4_plural_intrusion", "Q4_plural_minus_singular_intrusion",
@@ -109,7 +124,7 @@ def d6():
             continue
         for _, r in rd(f"{d}/summary.csv").iterrows():
             if r.measure in keep:
-                rows.append([LANG[r.lang], tag, r.measure, ci(r.value, r.lo, r.hi)])
+                rows.append([LANG[r.lang], tag, PLURAL_LABEL[r.measure], ci(r.value, r.lo, r.hi)])
     v = []
     for d, tag in (("wordpair_plurals", "200k"), ("wordpair_plurals_it", "200k"), ("wordpair_plurals_50k", "50k"),
                    ("wordpair_plurals_it_50k", "50k")):  # fmt: skip
