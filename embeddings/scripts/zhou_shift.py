@@ -79,7 +79,9 @@ def anchor_frame(root, lang):
 
     ref = pd.read_csv(root / f"data/zero_ref_{lang}_frozen_v1.csv")
     if S7:
-        assert "s7_glasgow_conflict" in ref, f"no S7 flag for {lang}"
+        if "s7_glasgow_conflict" not in ref:  # Spanish/French (exploratory, 2026-11-28): same rule, flags kept apart
+            f = pd.read_csv(root / f"data/s7_glasgow_conflict_{lang}_exploratory.csv")  # from the frozen lists
+            ref["s7_glasgow_conflict"] = (ref["set"] == "epicene") & ref.lemma.isin(f.lemma)
         ref = ref[~ref.s7_glasgow_conflict.astype(str).eq("True")].reset_index(drop=True)
     return ref
 
