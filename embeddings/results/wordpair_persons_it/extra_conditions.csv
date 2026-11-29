@@ -1,0 +1,25 @@
+set,condition,measure,gap_m_minus_f,lo,hi,n_nouns,n_cues
+all,"invariant cues (pre-registered, descriptive)",person,0.3035715910018565,0.181645236700773,0.42619622512557115,43,89
+all,"invariant cues (pre-registered, descriptive)",occupation,0.526723791109967,0.43343039694633323,0.6152863279112066,50,89
+all,"invariant cues (pre-registered, descriptive)",identity,0.02668206111511213,-0.05059016124066276,0.10519573240021543,53,89
+all,"invariant cues (pre-registered, descriptive)",person-occupation,-0.22315220010811054,-0.3736278868430685,-0.06879026637216003,43/50,89
+no flagged nouns,"invariant cues (pre-registered, descriptive)",person,0.26746379982064494,0.1144039761967022,0.41594266720970824,26,89
+no flagged nouns,"invariant cues (pre-registered, descriptive)",occupation,0.48379774210330356,0.3504882047037003,0.6106417339922511,22,89
+no flagged nouns,"invariant cues (pre-registered, descriptive)",identity,0.0012772744306953168,-0.08463302955228996,0.09171813280267552,44,89
+no flagged nouns,"invariant cues (pre-registered, descriptive)",person-occupation,-0.21633394228265862,-0.41424472100008264,-0.017196442739159008,26/22,89
+all,masculine cues (exploratory),person,0.4215153615913197,0.31103720489140985,0.5266436754416144,43,99
+all,masculine cues (exploratory),occupation,0.6153295865320034,0.5286026557482453,0.6983298154334882,50,99
+all,masculine cues (exploratory),identity,0.2834264709151187,0.21394779824810542,0.3519499813473149,53,99
+all,masculine cues (exploratory),person-occupation,-0.19381422494068373,-0.333954154635249,-0.06051037600123422,43/50,99
+no flagged nouns,masculine cues (exploratory),person,0.3880880206269971,0.2568768729548708,0.5250358610606835,26,99
+no flagged nouns,masculine cues (exploratory),occupation,0.5708846355191923,0.4438171667641089,0.691723363465952,22,99
+no flagged nouns,masculine cues (exploratory),identity,0.26777192934435917,0.19547797796782787,0.34042511094947453,44,99
+no flagged nouns,masculine cues (exploratory),person-occupation,-0.18279661489219523,-0.3608010204902007,0.0023042202098816416,26/22,99
+all,plain translation (exploratory),person,0.357762959023146,0.213665576164857,0.4915525621736469,43,1
+all,plain translation (exploratory),occupation,0.5990472411155868,0.5091802341229033,0.6864898913664971,50,1
+all,plain translation (exploratory),identity,0.15787110660496959,0.040318385203563956,0.27065240825047177,53,1
+all,plain translation (exploratory),person-occupation,-0.24128428209244085,-0.4094796042802918,-0.07802464947229859,43/50,1
+no flagged nouns,plain translation (exploratory),person,0.33930628611601743,0.17454155770934096,0.5058843955808497,26,1
+no flagged nouns,plain translation (exploratory),occupation,0.5719915298911835,0.4349236860463109,0.6939932235324419,22,1
+no flagged nouns,plain translation (exploratory),identity,0.1309096771118302,0.0061123724760088404,0.25660086532619425,44,1
+no flagged nouns,plain translation (exploratory),person-occupation,-0.23268524377516608,-0.4418443536942532,-0.020268090377000676,26/22,1

@@ -1,0 +1,19 @@
+lang,set,question,term,beta_std,lo,hi,n,verdict
+it,all,Q2 plain-translation gap,en_lean_fair,0.11382511122362604,-0.07109173894683539,0.3035326899174485,93,not shown
+it,all,Q2 plain-translation gap,log_rank_ratio,0.33474460816852475,0.17703916079852683,0.4928160331346975,93,
+it,all,Q2 plain-translation gap,occupation,0.45455671661527164,0.09330624084426767,0.7858082666125211,93,
+it,all,Q3 feminine-cue intrusion,occupation,0.521346241642673,0.20744638579499908,0.8389233105540915,93,occupation-specific beyond English lean
+it,all,Q3 feminine-cue intrusion,en_lean_fair,0.2521751766143535,0.08746360479444508,0.4053473417085073,93,
+it,all,Q3 feminine-cue intrusion,log_rank_ratio,0.4303230773247893,0.283829901840224,0.5729749913303344,93,
+it,no flagged nouns,Q2 plain-translation gap,en_lean_fair,0.006713572702511182,-0.3026706560801853,0.3146950429312927,48,not shown
+it,no flagged nouns,Q2 plain-translation gap,log_rank_ratio,0.42679332159197064,0.13998784020383406,0.6764461230253515,48,
+it,no flagged nouns,Q2 plain-translation gap,occupation,0.33781734989138,-0.23736152206247516,0.8950115557743638,48,
+it,no flagged nouns,Q3 feminine-cue intrusion,occupation,0.28707355865545225,-0.2915865858940866,0.7687119076464779,48,not shown
+it,no flagged nouns,Q3 feminine-cue intrusion,en_lean_fair,0.10810722538740156,-0.19352552918756719,0.3328035531258269,48,
+it,no flagged nouns,Q3 feminine-cue intrusion,log_rank_ratio,0.583610245854001,0.39509514169590415,0.8519355028515042,48,
+it,glosses_in (nouns dropped),Q2 plain-translation gap,en_lean_fair,0.0897994455587578,-0.09943885472647704,0.2812273144688444,91,not shown
+it,glosses_in (nouns dropped),Q2 plain-translation gap,log_rank_ratio,0.33789567114824,0.17832161652781478,0.4959550362202255,91,
+it,glosses_in (nouns dropped),Q2 plain-translation gap,occupation,0.4485500069047692,0.08053112700419263,0.7945351395361363,91,
+it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,occupation,0.5239220737983015,0.19250723740598008,0.8566523730123073,91,occupation-specific beyond English lean
+it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,en_lean_fair,0.24038880243920188,0.07250063237860829,0.39518564448742793,91,
+it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,log_rank_ratio,0.43285408126654507,0.2811610072354722,0.5801226039885702,91,

@@ -1,0 +1,33 @@
+{
+ "vocab": 200000,
+ "it": {
+  "n_occupations": 29,
+  "occupations_dropped": [
+   "ambasciatore",
+   "astrofisico",
+   "astronomo",
+   "compositore",
+   "conduttore",
+   "coreografo",
+   "cuoco",
+   "dottore",
+   "educatore",
+   "filosofo",
+   "fotografo",
+   "illustratore",
+   "organizzatore",
+   "presentatore",
+   "presidente",
+   "psicologo",
+   "ricercatore",
+   "scienziato",
+   "scultore",
+   "senatore",
+   "tattico"
+  ],
+  "n_gendered": 99,
+  "n_invariant": 89,
+  "n_gendered_plural": 95,
+  "n_invariant_plural": 79
+ }
+}

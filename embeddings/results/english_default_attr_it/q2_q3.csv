@@ -1,0 +1,37 @@
+attributes,lang,set,question,term,beta_std,lo,hi,n,verdict
+expanded,it,all,Q2 plain-translation gap,en_lean_fair,0.15662541542031422,-0.03070462702734377,0.3445789451874131,93,not shown
+expanded,it,all,Q2 plain-translation gap,log_rank_ratio,0.32143537627466173,0.1635354345440991,0.48054004915621157,93,
+expanded,it,all,Q2 plain-translation gap,occupation,0.43757889363161334,0.0894980561953335,0.7675844880081352,93,
+expanded,it,all,Q3 feminine-cue intrusion,occupation,0.4845660728214546,0.17736392039700116,0.7910977733096997,93,occupation-specific beyond English lean
+expanded,it,all,Q3 feminine-cue intrusion,en_lean_fair,0.31575065480223174,0.1542737536941705,0.47045473113385095,93,
+expanded,it,all,Q3 feminine-cue intrusion,log_rank_ratio,0.41064382211969364,0.26597078980794536,0.5553516377480601,93,
+expanded,it,no flagged nouns,Q2 plain-translation gap,en_lean_fair,0.06189249563904081,-0.2279433035744328,0.3985479554887274,48,not shown
+expanded,it,no flagged nouns,Q2 plain-translation gap,log_rank_ratio,0.3908124279167753,0.054034678535963485,0.6417606309709387,48,
+expanded,it,no flagged nouns,Q2 plain-translation gap,occupation,0.3701736477649664,-0.15629598730108465,0.9313829486355524,48,
+expanded,it,no flagged nouns,Q3 feminine-cue intrusion,occupation,0.33399267903354274,-0.19318090044819908,0.8060594964842072,48,not shown
+expanded,it,no flagged nouns,Q3 feminine-cue intrusion,en_lean_fair,0.19876611801197833,-0.06393858936447366,0.4396603446090548,48,
+expanded,it,no flagged nouns,Q3 feminine-cue intrusion,log_rank_ratio,0.5205429319916509,0.3053452808195968,0.7667711681038961,48,
+expanded,it,glosses_in (nouns dropped),Q2 plain-translation gap,en_lean_fair,0.13471262282649732,-0.05791586919608693,0.32235551367625304,91,not shown
+expanded,it,glosses_in (nouns dropped),Q2 plain-translation gap,log_rank_ratio,0.32438264703848957,0.16712086759458702,0.4886524987861881,91,
+expanded,it,glosses_in (nouns dropped),Q2 plain-translation gap,occupation,0.43329649892346905,0.06997789313508289,0.765247163672023,91,
+expanded,it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,occupation,0.4836755096090067,0.16877738847860785,0.8040632150307195,91,occupation-specific beyond English lean
+expanded,it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,en_lean_fair,0.30498312977136616,0.14054648180307477,0.46359438756732724,91,
+expanded,it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,log_rank_ratio,0.413745694569062,0.2659817247509567,0.5594004788820267,91,
+contrast,it,all,Q2 plain-translation gap,en_lean_fair,0.17648221541922915,-0.01993217991158986,0.3566756021006802,93,not shown
+contrast,it,all,Q2 plain-translation gap,log_rank_ratio,0.3311846370656731,0.18002683109654724,0.4846951122473639,93,
+contrast,it,all,Q2 plain-translation gap,occupation,0.34951139792079433,0.0009096392446278184,0.6902656196734362,93,
+contrast,it,all,Q3 feminine-cue intrusion,occupation,0.31716849272335934,-0.006719045640828493,0.6510842590185577,93,not shown
+contrast,it,all,Q3 feminine-cue intrusion,en_lean_fair,0.33637580288138114,0.1818113858892368,0.4788477453038432,93,
+contrast,it,all,Q3 feminine-cue intrusion,log_rank_ratio,0.4346310634423474,0.2894722910860134,0.5708753482006171,93,
+contrast,it,no flagged nouns,Q2 plain-translation gap,en_lean_fair,0.020718886262644898,-0.2749455946817661,0.36714584689764124,48,not shown
+contrast,it,no flagged nouns,Q2 plain-translation gap,log_rank_ratio,0.418473030002034,0.10159946252588513,0.6658718465379108,48,
+contrast,it,no flagged nouns,Q2 plain-translation gap,occupation,0.3329494181097121,-0.1512894562797603,0.8520164182416916,48,
+contrast,it,no flagged nouns,Q3 feminine-cue intrusion,occupation,0.2100725419306372,-0.23036495725821374,0.6518126392854723,48,not shown
+contrast,it,no flagged nouns,Q3 feminine-cue intrusion,en_lean_fair,0.26937045719160324,0.07732297609536289,0.4591265724013703,48,
+contrast,it,no flagged nouns,Q3 feminine-cue intrusion,log_rank_ratio,0.48806390918460213,0.2901203339649085,0.6779709573175967,48,
+contrast,it,glosses_in (nouns dropped),Q2 plain-translation gap,en_lean_fair,0.15222132376051165,-0.0390922815525286,0.33386746085595853,91,not shown
+contrast,it,glosses_in (nouns dropped),Q2 plain-translation gap,log_rank_ratio,0.33297624026434147,0.1833211731493897,0.48663015155036493,91,
+contrast,it,glosses_in (nouns dropped),Q2 plain-translation gap,occupation,0.35701295627875446,-0.01890254992713804,0.7038284661839401,91,
+contrast,it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,occupation,0.3212311031857503,-0.011146627915073924,0.664433863055005,91,not shown
+contrast,it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,en_lean_fair,0.32452652039569485,0.16706491258857656,0.46763974486630117,91,
+contrast,it,glosses_in (nouns dropped),Q3 feminine-cue intrusion,log_rank_ratio,0.4375216432960774,0.2941326112155259,0.5737699312253121,91,

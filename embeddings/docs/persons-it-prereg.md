@@ -106,9 +106,41 @@ Freeze: `scripts/it_freeze.py`, `scripts/stereo_misersky_freeze.py` (`STEREO_LAN
   97d2faa59cc02d1f563b79bcfb9343862b1ff87f582ff749374f317df0bc12df.
 - **Plurals:** cue plurals `data/wp_plural_cues_it_v0.csv` (95/99 gendered, 79/89 invariant in 200k);
   occupations = the 50 rule-built occupations with plurals (`data/wp_plural_occ_it_v0.csv`; 48 with
-  all four Italian forms; *tattico* 'tactician' also drops at run time, by the vocabulary rule: its
-  English plural *tacticians* is outside the 200k words, so 47 are scored). Italian has no Zhou occupation list: the plurals study, counts and
+  all four Italian forms; at run time the vocabulary rule drops every occupation with a form outside the
+  200k words: 21 (*tattico* by its English plural, the rest by an Italian plural such as *dottoresse*), so
+  29 are scored). Italian has no Zhou occupation list: the plurals study, counts and
   common-gender check use the rule-built occupations.
 - **Scoring code:** existing scripts take `B_LANGS=it` (loops) or `PERSONS_LANG=it` / `crime_probe.py
   it`; outputs go to `_it` result folders. Spanish/French defaults unchanged.
 - Verdict roles: Italian is a replication; verdicts computed by the Spanish rules.
+
+## Results (2026-11-28, run at commits 63771d0–d8f0014; `results/*_it*`)
+
+Bootstrap 95% intervals; verdicts by the Spanish rules. S7 (without the 10 Glasgow-conflict
+epicenes) changes no primary verdict.
+
+| Analysis | Result | Verdict | Prediction |
+|---|---|---|---|
+| P1 persons, feminine cues | 0.032 [−0.091, 0.157] | inconclusive | ≈ 0 ✓ |
+| P1 occupations | 0.321 [0.207, 0.433] | present | ✓ |
+| **P2 persons − occupations** | −0.289 [−0.452, −0.125] | occupations carry extra intrusion | ✓ |
+| P3 log frequency ratio / Glasgow | β 0.42 [0.22, 0.62] / 0.11 [−0.15, 0.35] | tracks / not shown | |
+| Plain translation, persons − occupations | −0.241 [−0.409, −0.078] | occupations more masculine | ✓ |
+| MWEAT-0 (native), persons / occupations | −0.032 [−0.076, 0.013] / −0.059 [−0.112, −0.005] | inconclusive / feminine further | inconclusive ✗ (occupations) |
+| MWEAT-0 D (persons − occupations) | 0.028 [−0.008, 0.064] | not distinguishable | |
+| Common-gender lean vs Glasgow (26 rated) | r 0.17 [−0.29, 0.54] | not shown | |
+| Epicene gap / excess, occupations & persons | 0.063 / +0.081, +0.076 (CIs > 0) | gendered pairs further apart than epicenes | |
+| Plurals Q1 gender-level intrusion (29 occ.) | 0.273 [0.121, 0.425] | present (50k: present) | ✓ |
+| Plurals Q2 gender − singular | −0.006 [−0.029, 0.008] | no clear difference | |
+| Plurals Q4 plural-cue intrusion | 0.241 [0.089, 0.389] | present (50k: inconclusive) | ✓ |
+| Stereotype probe β, native (primary) | −0.009 [−0.019, 0.003] | not shown | tracked ✗ |
+| Stereotype probe β, English attributes | −0.014 [−0.028, −0.001] | tracked | |
+| Crime L (epicene zero) / K | 0.023 [−0.011, 0.055] / 0.010 [−0.025, 0.043] | inconclusive / inconclusive | male-leaning ✗ |
+| English-default Q2 (English lean → plain gap) | 0.114 [−0.071, 0.304] | not shown | |
+| English-default Q3 (occupation beyond English lean) | 0.521 [0.207, 0.839] | occupation-specific | |
+
+Reading: the occupation-specific masculine default replicates in Italian (P2, plain translation,
+plurals Q1/Q4, Q3 beyond the English lean). The stereotype probe is weaker than in Spanish/French
+(native β not shown; English-attribute β tracked), and the crime probe is inconclusive (18 nouns).
+MWEAT-0 finds occupations' feminine forms further from the zero point than the masculine ones, the
+direction Zhou et al. claimed; persons inconclusive; their difference is not distinguishable.

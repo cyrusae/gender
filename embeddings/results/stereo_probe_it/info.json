@@ -1,0 +1,13 @@
+{
+ "it": {
+  "main": 60,
+  "held_out_only": 60,
+  "no_identical_en": 59,
+  "other_language_rating": 60,
+  "incl_separate_form": 61,
+  "epicene_by_gender": {
+   "m": 79,
+   "f": 17
+  }
+ }
+}
