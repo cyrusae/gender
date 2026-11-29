@@ -112,6 +112,7 @@ def main():
             occ = m[m.masc.isin(w2i) & m.fem.isin(w2i)]
         else:
             occ = m[m[["masc", "fem", "masc_pl", "fem_pl"]].isin(list(w2i)).all(axis=1)]  # DataFrame.isin(dict) would map columns
+            occ = occ[occ.en_pl.isin(en_w2i)]  # Italian (2026-11-28): English plural must be in the vocabulary too (ES/FR: no-op)
         occ = occ.reset_index(drop=True)
         cs = cues[(cues.lang == lang) & (cues.subset == "primary")]
         G = cs[cs.type == "gendered"].reset_index(drop=True)

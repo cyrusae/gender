@@ -106,7 +106,8 @@ Freeze: `scripts/it_freeze.py`, `scripts/stereo_misersky_freeze.py` (`STEREO_LAN
   97d2faa59cc02d1f563b79bcfb9343862b1ff87f582ff749374f317df0bc12df.
 - **Plurals:** cue plurals `data/wp_plural_cues_it_v0.csv` (95/99 gendered, 79/89 invariant in 200k);
   occupations = the 50 rule-built occupations with plurals (`data/wp_plural_occ_it_v0.csv`; 48 with
-  all four Italian forms). Italian has no Zhou occupation list: the plurals study, counts and
+  all four Italian forms; *tattico* 'tactician' also drops at run time, by the vocabulary rule: its
+  English plural *tacticians* is outside the 200k words, so 47 are scored). Italian has no Zhou occupation list: the plurals study, counts and
   common-gender check use the rule-built occupations.
 - **Scoring code:** existing scripts take `B_LANGS=it` (loops) or `PERSONS_LANG=it` / `crime_probe.py
   it`; outputs go to `_it` result folders. Spanish/French defaults unchanged.

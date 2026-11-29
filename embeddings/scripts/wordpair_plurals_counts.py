@@ -43,6 +43,7 @@ def main():
             m = m.merge(enp[enp.lang == lang][["masc", "en_pl"]], on="masc", how="left")
         m = m[m.en.isin(en_w2i)]
         occ = m[m[["masc", "fem", "masc_pl", "fem_pl"]].isin(list(w2i)).all(axis=1)].reset_index(drop=True)
+        occ = occ[occ.en_pl.isin(en_w2i)]  # Italian (2026-11-28): English plural must be in the vocabulary too (ES/FR: no-op)
         fidx = np.array([[w2i[r[c]] for c in ("masc", "masc_pl", "fem", "fem_pl")] for _, r in occ.iterrows()])
         cs = cues[(cues.lang == lang) & (cues.subset == "primary")]
         G = cs[cs.type == "gendered"].reset_index(drop=True)
