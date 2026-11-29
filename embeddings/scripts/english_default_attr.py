@@ -17,10 +17,10 @@ import numpy as np
 import pandas as pd
 from english_default import FLAGS, GLOSSES_IN, N_BOOT, NS, SEED, plain_gap, reg
 from scipy.stats import spearmanr
-from zhou_shift import Z, load_vec
+from zhou_shift import B_LANGS, Z, load_vec, out_suffix
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/english_default_attr"
+OUT = ROOT / ("results/english_default_attr" + out_suffix())
 
 
 def lists():
@@ -90,13 +90,13 @@ def main():
     q1.to_csv(OUT / "q1_shares.csv", index=False)
     pd.DataFrame(info).T.to_csv(OUT / "q1_info.csv")
     pd.DataFrame([choice]).to_csv(OUT / "attribute_choice.csv", index=False)
-    for lang in ("es", "fr"):
+    for lang in B_LANGS:
         T, w2i = load_vec(Z / f"data/wiki.multi.{lang}.vec.txt")
         i2w = {i: w for w, i in w2i.items()}
         nouns = pd.read_csv(ROOT / f"data/wp_persons_{lang}_frozen_v1.csv", keep_default_na=False, dtype=str)
         nouns = nouns[nouns.group.isin(["person", "occupation"]) & nouns.en.isin(en_w2i)
                       & nouns.masc.isin(w2i) & nouns.fem.isin(w2i)].reset_index(drop=True)  # fmt: skip
-        pn = pd.read_csv(ROOT / f"results/wordpair_persons{'' if lang == 'es' else '_fr'}/per_noun.csv", keep_default_na=False)
+        pn = pd.read_csv(ROOT / f"results/wordpair_persons{'' if lang == 'es' else '_' + lang}/per_noun.csv", keep_default_na=False)
         nouns = nouns.merge(pn[["masc", "intrusion"]], on="masc", how="left", validate="one_to_one")
         nouns["gap_plain"] = plain_gap(en, en_w2i, T, w2i, i2w, nouns)
         nouns["log_rank_ratio"] = np.log(nouns.rank_f.astype(float) + 1) - np.log(nouns.rank_m.astype(float) + 1)

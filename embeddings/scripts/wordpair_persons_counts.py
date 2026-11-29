@@ -18,18 +18,18 @@ import numpy as np
 import pandas as pd
 from wordpair_mechanism import rr_table
 from wordpair_persons_extra import plain
-from zhou_shift import Z, load_vec
+from zhou_shift import B_LANGS, Z, frozen_cues, load_vec, out_suffix
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/wordpair_persons_counts"
+OUT = ROOT / ("results/wordpair_persons_counts" + out_suffix())
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    cues = pd.read_csv(ROOT / "data/wp_cues_frozen_v1.csv", keep_default_na=False, dtype=str)
+    cues = frozen_cues(ROOT)
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)
     rows = []
-    for lang in ("es", "fr"):
+    for lang in B_LANGS:
         nouns = pd.read_csv(ROOT / f"data/wp_persons_{lang}_frozen_v1.csv", keep_default_na=False, dtype=str)
         T, w2i = load_vec(Z / f"data/wiki.multi.{lang}.vec.txt")
         i2w = {i: w for w, i in w2i.items()}

@@ -23,12 +23,12 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from zhou_shift import Z, load_vec
+from zhou_shift import B_LANGS, Z, frozen_cues, load_vec, out_suffix
 
 ROOT = Path(__file__).resolve().parents[1]
 NV = int(os.environ.get("PLURALS_VOCAB", "200000"))
 CHECK = os.environ.get("PLURALS_CHECK") == "1"
-OUT = ROOT / ("results/wordpair_plurals" + ("" if NV == 200000 else f"_{NV // 1000}k"))
+OUT = ROOT / ("results/wordpair_plurals" + out_suffix() + ("" if NV == 200000 else f"_{NV // 1000}k"))
 N_BOOT, SEED, TOP = 10_000, 0, 999
 FORMS = ("m_sg", "m_pl", "f_sg", "f_pl")
 
@@ -87,20 +87,26 @@ def main():
     global Tn_raw
     OUT.mkdir(parents=True, exist_ok=True)
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)
-    cues = pd.read_csv(ROOT / "data/wp_cues_frozen_v1.csv", keep_default_na=False, dtype=str)
+    cues = frozen_cues(ROOT)
     pcues = pd.read_csv(ROOT / "data/wp_plural_cues_v0.csv", keep_default_na=False, dtype=str)
+    itp = ROOT / "data/wp_plural_cues_it_v0.csv"
+    if itp.exists():
+        pcues = pd.concat([pcues, pd.read_csv(itp, keep_default_na=False, dtype=str)], ignore_index=True)
     gm = pd.read_csv(ROOT / "data/gm_pairs_frozen_v1.csv", keep_default_na=False, dtype=str)
     mp = pd.read_csv(ROOT / "data/occupation_mapping_v1.csv")
     enp = pd.read_csv(ROOT / "data/wp_plural_occ_en_v0.csv", keep_default_na=False, dtype=str)
     summary, info, verdicts = [], {"vocab": NV}, []
     rng = np.random.default_rng(SEED)
-    for lang in ("es", "fr"):
+    for lang in B_LANGS:
         T, w2i = load_vec(Z / f"data/wiki.multi.{lang}.vec.txt", nmax=NV)
         Tn_raw = T
         Tn = T / np.linalg.norm(T, axis=1, keepdims=True)
-        m = mp[(mp.lang == lang) & mp.clean_keep].merge(gm[gm.lang == lang][["masc", "fem", "masc_pl", "fem_pl"]],
-                                                         on=["masc", "fem"], how="left")  # fmt: skip
-        m = m.merge(enp[enp.lang == lang][["masc", "en_pl"]], on="masc", how="left")
+        if lang == "it":  # Italian arm: rule-built occupations with their plurals (it_plurals_build.py)
+            m = pd.read_csv(ROOT / "data/wp_plural_occ_it_v0.csv", keep_default_na=False, dtype=str)
+        else:
+            m = mp[(mp.lang == lang) & mp.clean_keep].merge(gm[gm.lang == lang][["masc", "fem", "masc_pl", "fem_pl"]],
+                                                             on=["masc", "fem"], how="left")  # fmt: skip
+            m = m.merge(enp[enp.lang == lang][["masc", "en_pl"]], on="masc", how="left")
         m = m[m.en.isin(en_w2i)]
         if CHECK:
             occ = m[m.masc.isin(w2i) & m.fem.isin(w2i)]
@@ -164,7 +170,7 @@ def main():
             return "present" if r["lo"] > 0 else "absent" if r["hi"] < 0 else "inconclusive"
 
         q2 = S["Q2_gender_level_minus_singular"]
-        verdicts.append({"lang": lang, "role": "primary" if lang == "es" else "descriptive",
+        verdicts.append({"lang": lang, "role": {"es": "primary", "it": "replication"}.get(lang, "descriptive"),
                          "Q1": pna("Q1_gender_level_intrusion"),
                          "Q2": "singular-only overstates" if q2["hi"] < 0 else "singular-only understates" if q2["lo"] > 0
                          else "no clear difference",

@@ -1,0 +1,21 @@
+set,kind,lemma,gender,concept_en,muse_rank,in_50k,sens_sex_coded
+act,act,genocidio,m,genocide,17549,True,False
+crime,common,criminale,multi,criminal,3222,True,False
+crime,common,complice,multi,accomplice,10210,True,False
+crime,common,terrorista,multi,terrorist,12838,True,False
+crime,common,gangster,multi,gangster,13044,True,True
+crime,common,fuorilegge,multi,outlaw,16779,True,False
+crime,common,omicida,multi,murderer,20590,True,False
+crime,common,latitante,multi,fugitive,32407,True,False
+crime,common,trafficante,multi,trafficker,34170,True,False
+crime,common,delinquente,multi,delinquent,34743,True,False
+crime,common,malvivente,multi,criminal,56262,False,False
+crime,common,fratricida,multi,fratricide,81002,False,False
+crime,common,tagliagole,multi,serial killer who slits the throats of their victims,131399,False,False
+crime,epicene_m,boss,m,boss,3606,True,True
+crime,epicene_m,pirata,m,pirate,9359,True,False
+crime,epicene_m,bandito,m,bandit,10337,True,False
+crime,epicene_m,reo,m,offender,22875,True,False
+crime,epicene_m,sicario,m,hitman,23563,True,False
+crime,epicene_m,contrabbandiere,m,smuggler,46927,True,False
+act,act,infanticidio,m,infanticide,91911,False,False

@@ -13,28 +13,34 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import wordpair_plurals as wp
-from zhou_shift import Z, load_vec
+from zhou_shift import B_LANGS, Z, frozen_cues, load_vec, out_suffix
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/wordpair_plurals_counts"
+OUT = ROOT / ("results/wordpair_plurals_counts" + out_suffix())
 FORMS = ("m_sg", "m_pl", "f_sg", "f_pl")
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)
-    cues = pd.read_csv(ROOT / "data/wp_cues_frozen_v1.csv", keep_default_na=False, dtype=str)
+    cues = frozen_cues(ROOT)
     pcues = pd.read_csv(ROOT / "data/wp_plural_cues_v0.csv", keep_default_na=False, dtype=str)
     gm = pd.read_csv(ROOT / "data/gm_pairs_frozen_v1.csv", keep_default_na=False, dtype=str)
     mp = pd.read_csv(ROOT / "data/occupation_mapping_v1.csv")
     enp = pd.read_csv(ROOT / "data/wp_plural_occ_en_v0.csv", keep_default_na=False, dtype=str)
     rows = []
-    for lang in ("es", "fr"):
+    itp = ROOT / "data/wp_plural_cues_it_v0.csv"
+    if itp.exists():
+        pcues = pd.concat([pcues, pd.read_csv(itp, keep_default_na=False, dtype=str)], ignore_index=True)
+    for lang in B_LANGS:
         T, w2i = load_vec(Z / f"data/wiki.multi.{lang}.vec.txt", nmax=200000)
         wp.Tn_raw = T
         Tn = T / np.linalg.norm(T, axis=1, keepdims=True)
-        m = mp[(mp.lang == lang) & mp.clean_keep].merge(gm[gm.lang == lang][["masc", "fem", "masc_pl", "fem_pl"]], on=["masc", "fem"], how="left")
-        m = m.merge(enp[enp.lang == lang][["masc", "en_pl"]], on="masc", how="left")
+        if lang == "it":  # rule-built occupations (it_plurals_build.py)
+            m = pd.read_csv(ROOT / "data/wp_plural_occ_it_v0.csv", keep_default_na=False, dtype=str)
+        else:
+            m = mp[(mp.lang == lang) & mp.clean_keep].merge(gm[gm.lang == lang][["masc", "fem", "masc_pl", "fem_pl"]], on=["masc", "fem"], how="left")
+            m = m.merge(enp[enp.lang == lang][["masc", "en_pl"]], on="masc", how="left")
         m = m[m.en.isin(en_w2i)]
         occ = m[m[["masc", "fem", "masc_pl", "fem_pl"]].isin(list(w2i)).all(axis=1)].reset_index(drop=True)
         fidx = np.array([[w2i[r[c]] for c in ("masc", "masc_pl", "fem", "fem_pl")] for _, r in occ.iterrows()])

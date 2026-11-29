@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from wordpair_mechanism import K, rr_table
-from zhou_shift import Z, load_vec
+from zhou_shift import Z, frozen_cues, load_vec
 
 ROOT = Path(__file__).resolve().parents[1]
 LANG = os.environ.get("PERSONS_LANG", "es")  # "fr" for the French replication (docs/persons-fr-prereg.md)
@@ -57,7 +57,7 @@ def summarise(G, grp, cond, sel, rng):
 
 def main():
     nouns = pd.read_csv(ROOT / f"data/wp_persons_{LANG}_frozen_v1.csv", keep_default_na=False, dtype=str)
-    cues = pd.read_csv(ROOT / "data/wp_cues_frozen_v1.csv", keep_default_na=False, dtype=str)
+    cues = frozen_cues(ROOT)
     es = cues[(cues.lang == LANG) & (cues.subset == "primary")]
     G, I = es[es.type == "gendered"], es[es.type == "invariant"]
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)

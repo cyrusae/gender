@@ -24,10 +24,10 @@ import numpy as np
 import pandas as pd
 from c1_run import EN_F, EN_M
 from crime_probe import load
-from zhou_shift import Z, attributes
+from zhou_shift import B_LANGS, Z, attributes, out_suffix, zhou_defs, zhou_occ_lines
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/stereo_probe"
+OUT = ROOT / ("results/stereo_probe" + out_suffix())
 FLOOR, N_BOOT, SEED = 25, 10_000, 0
 STRATA = (("female (>= .60)", 0.6, 1.01), ("neutral (.40-.60)", 0.4, 0.6), ("male (< .40)", 0.0, 0.4))
 
@@ -81,11 +81,11 @@ def main():
     en, en_w2i = load(Z / "data/wiki.multi.en.vec.txt", 200_000)
     rows, info = [], {}
     rng = np.random.default_rng(SEED)
-    for lang in ("es", "fr"):
+    for lang in B_LANGS:
         E, w2i = load(Z / f"data/wiki.multi.{lang}.vec.txt", 200_000)
-        defs = json.load(open(Z / f"{lang.upper()}_definitional_pairs.json"))
+        defs = zhou_defs(lang)
         am, af = attributes(lang, defs)
-        occ = {w for line in open(Z / f"{lang.upper()}_occupation_words_with_EN_translations")
+        occ = {w for line in zhou_occ_lines(lang)
                for w in line.rstrip("\n").split("\t")[:2]}  # fmt: skip
         ref = pd.read_csv(ROOT / f"data/zero_ref_{lang}_frozen_v1.csv")
         ref = ref[ref.lemma.map(lambda w: w2i.get(w, 10**9) < 50_000) & ~ref.lemma.isin(occ | set(am) | set(af))]

@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from wordpair_mechanism import glasgow, rr_table
-from zhou_shift import Z, load_vec
+from zhou_shift import Z, frozen_cues, load_vec
 
 ROOT = Path(__file__).resolve().parents[1]
 LANG = os.environ.get("PERSONS_LANG", "es")  # "fr" for the French replication (docs/persons-fr-prereg.md)
@@ -62,7 +62,7 @@ def p12(I, grp, rng, tag):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     nouns = pd.read_csv(ROOT / f"data/wp_persons_{LANG}_frozen_v1.csv", keep_default_na=False, dtype=str)
-    cues = pd.read_csv(ROOT / "data/wp_cues_frozen_v1.csv", keep_default_na=False, dtype=str)
+    cues = frozen_cues(ROOT)
     G = cues[(cues.lang == LANG) & (cues.subset == "primary") & (cues.type == "gendered")].reset_index(drop=True)
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)
     T, w2i = load_vec(Z / f"data/wiki.multi.{LANG}.vec.txt")

@@ -15,7 +15,7 @@ import pandas as pd
 from c1_run import EN_F, EN_M
 import json
 
-from zhou_shift import Z, attributes, load_vec
+from zhou_shift import Z, attributes, load_vec, zhou_defs, zhou_occ_lines
 from zhou_zero_point import Setup, anchors
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,9 +66,9 @@ def main():
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)
     nouns = pd.read_csv(ROOT / f"data/wp_persons_{LANG}_frozen_v1.csv", keep_default_na=False, dtype=str)
     nouns = nouns[nouns.masc.isin(w2i) & nouns.fem.isin(w2i)]
-    zhou = [line.rstrip("\n").split("\t") for line in open(Z / f"{LANG.upper()}_occupation_words_with_EN_translations")]
+    zhou = [line.rstrip("\n").split("\t") for line in zhou_occ_lines(LANG)]
     zhou = [(m, f) for f, m, _ in zhou if m in w2i and f in w2i]
-    AT_M, AT_F = attributes(LANG, json.load(open(Z / f"{LANG.upper()}_definitional_pairs.json")))  # corrected lists
+    AT_M, AT_F = attributes(LANG, zhou_defs(LANG))  # corrected lists
     ref = pd.read_csv(ROOT / f"data/zero_ref_{LANG}_frozen_v1.csv")
     taken = set(nouns.masc) | set(nouns.fem) | {w for p in zhou for w in p} | set(AT_M) | set(AT_F)
     ref = ref[ref["lemma"].isin(w2i) & ~ref["lemma"].isin(taken)].reset_index(drop=True)
@@ -77,7 +77,7 @@ def main():
     rows = []
     for sel, nn in (("all", nouns), ("no flagged nouns", nouns[~nouns[FLAGS].eq("True").any(axis=1)])):
         groups = {g: list(zip(nn[nn.group == g].masc, nn[nn.group == g].fem)) for g in ("person", "occupation")}
-        if sel == "all":
+        if sel == "all" and zhou:
             groups["zhou"] = zhou
         for y, (AM, AF) in yard.items():
             rows += run(E, w2i, groups, AM, AF, ref, {"set": sel, "yardstick": y})

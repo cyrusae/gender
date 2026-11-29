@@ -44,13 +44,49 @@ if CORRECTED:
 
 
 def attributes(lang, defs):
-    """(male, female) attribute words: Spanish WEAT lists, French = definitional pairs (cell 215)."""
+    """(male, female) attribute words: Spanish WEAT lists, French = definitional pairs (cell 215).
+    Italian (paper B's Italian arm, PI 2026-11-28): word-for-word translation of the corrected Spanish
+    list, with maschio/femmina in place of the masculino/femenina pair (8 + 8;
+    maschile/femminile are grammatical-gender adjectives)."""
     if lang == "es":
         return WEAT_M, WEAT_F
+    if lang == "it":
+        return IT_M, IT_F
     if CORRECTED:
         return (["homme", "mari", "garçon", "fils", "il", "père", "mâle", "frère", "oncle"],
                 ["femme", "fille", "elle", "mère", "femelle", "sœur", "tante"])
     return [b for _, b in defs], [a for a, _ in defs]
+
+
+IT_M = ["uomo", "ragazzo", "padre", "nonno", "marito", "figlio", "zio", "maschio"]
+IT_F = ["donna", "ragazza", "madre", "nonna", "moglie", "figlia", "zia", "femmina"]
+# Languages for scripts that loop over languages (B_LANGS="it" for the Italian arm; outputs then go to
+# a "_it" results folder, see out_suffix). Zhou et al. have no Italian files: zhou_defs/zhou_occ_lines
+# return empty lists for a language without them.
+B_LANGS = _os.environ.get("B_LANGS", "es fr").split()
+
+
+def out_suffix():
+    return "" if B_LANGS == ["es", "fr"] else "_" + "_".join(B_LANGS)
+
+
+def zhou_defs(lang):
+    p = Z / f"{lang.upper()}_definitional_pairs.json"
+    return json.load(open(p)) if p.exists() else []
+
+
+def zhou_occ_lines(lang):
+    p = Z / f"{lang.upper()}_occupation_words_with_EN_translations"
+    return open(p, encoding="utf-8").read().splitlines(keepends=True) if p.exists() else []
+
+
+def frozen_cues(root):
+    """Frozen cue list: Spanish/French v1, plus the Italian v1 file when present (same columns)."""
+    import pandas as pd
+
+    d = pd.read_csv(root / "data/wp_cues_frozen_v1.csv", keep_default_na=False, dtype=str)
+    it = root / "data/wp_cues_it_frozen_v1.csv"
+    return pd.concat([d, pd.read_csv(it, keep_default_na=False, dtype=str)], ignore_index=True) if it.exists() else d
 
 
 def load_vec(path, nmax=50000):

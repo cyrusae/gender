@@ -24,9 +24,9 @@ from zhou_shift import Z
 
 ROOT = Path(__file__).resolve().parents[1]
 KK = Path("/Volumes/Lexar/gbleed/shared/kaikki")
-DUMP = {"es": "Spanish", "fr": "French"}
-PI_DROP = {"es": {"courier", "guarda"}, "fr": set()}
-PI_ALT = {"es": {"bedel", "modista"}, "fr": set()}
+DUMP = {"es": "Spanish", "fr": "French", "it": "Italian"}
+PI_DROP = {"es": {"courier", "guarda"}, "fr": set(), "it": set()}
+PI_ALT = {"es": {"bedel", "modista"}, "fr": set(), "it": set()}
 
 
 def reviewed(lang):
@@ -69,8 +69,10 @@ def vocab(lang, n=200_000):
 
 
 def main():
-    for lang in ("es", "fr"):
+    for lang in __import__("os").environ.get("STEREO_LANGS", "es fr").split():  # it: 2026-11-28
         d = reviewed(lang)
+        if "identical_en" not in d:  # Italian candidates: computed here, same rule as ES/FR
+            d["identical_en"] = d.lemma.str.lower() == d.concept_en.astype(str).str.lower()
         pk = d.pi_keep.fillna("").astype(str).str.strip().str.lower()
         drop = pk.str.startswith("drop") | d.lemma.isin(PI_DROP[lang])
         alt = alt_forms(lang, set(d.lemma))

@@ -23,10 +23,10 @@ import pandas as pd
 from c1_run import EN_F, EN_M
 from scipy.stats import pearsonr
 from wordpair_mechanism import glasgow
-from zhou_shift import Z, attributes, load_vec
+from zhou_shift import B_LANGS, Z, attributes, load_vec, out_suffix, zhou_defs, zhou_occ_lines
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/common_gender_check"
+OUT = ROOT / ("results/common_gender_check" + out_suffix())
 N, SEED = 10_000, 0
 
 
@@ -40,10 +40,10 @@ def main():
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)
     gl = glasgow()
     gap_rows, cg_rows = [], []
-    for lang in ("es", "fr"):
+    for lang in B_LANGS:
         E, w2i = load_vec(Z / f"data/wiki.multi.{lang}.vec.txt")
         import json
-        am, af = attributes(lang, json.load(open(Z / f"{lang.upper()}_definitional_pairs.json")))
+        am, af = attributes(lang, zhou_defs(lang))
         yard = {"native (corrected)": (np.array([E[w2i[w]] for w in am]), np.array([E[w2i[w]] for w in af])),
                 "english": (np.array([en[en_w2i[w]] for w in EN_M]), np.array([en[en_w2i[w]] for w in EN_F]))}  # fmt: skip
         ref = pd.read_csv(ROOT / f"data/zero_ref_{lang}_frozen_v1.csv")
@@ -53,11 +53,12 @@ def main():
         com["gend"] = com.concept_en.str.lower().map(lambda e: gl.get(e))
         com = com.dropna(subset=["gend"]).reset_index(drop=True)
         groups = {"epicenes (grammar only)": (list(epi[epi.gender == "m"].lemma), list(epi[epi.gender == "f"].lemma))}
-        if lang == "es":
-            occ = [line.rstrip("\n").split("\t") for line in open(Z / "ES_occupation_words_with_EN_translations")]
+        if lang in ("es", "it"):  # Italian (2026-11-28): rule-built groups only (no Zhou list)
+            occ = [line.rstrip("\n").split("\t") for line in zhou_occ_lines(lang)]
             occ = [(m, f) for f, m, _ in occ if m in w2i and f in w2i]
-            groups["Zhou occupations"] = ([m for m, _ in occ], [f for _, f in occ])
-            pn = pd.read_csv(ROOT / "data/wp_persons_es_frozen_v1.csv", keep_default_na=False, dtype=str)
+            if occ:
+                groups["Zhou occupations"] = ([m for m, _ in occ], [f for _, f in occ])
+            pn = pd.read_csv(ROOT / f"data/wp_persons_{lang}_frozen_v1.csv", keep_default_na=False, dtype=str)
             pn = pn[pn.masc.isin(w2i) & pn.fem.isin(w2i)]
             for g in ("occupation", "person"):
                 s = pn[pn.group == g]

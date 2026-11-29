@@ -1,7 +1,6 @@
 # Italian replication of paper B (pre-registration)
 
-*Status: **DRAFT 2026-11-28**, for PI review. Nothing has been scored. Lists are candidates (v0)
-awaiting PI review.*
+*Status: **ADOPTED 2026-11-28** (PI). Adoption record at the end; lists frozen before any score.*
 
 ## Purpose
 
@@ -23,10 +22,11 @@ checks are exactly those of the Spanish/French preregistrations named below; onl
 - **Cues** (`scripts/wp_cues_build.py`, `CUE_LANGS=it` → `data/wp_cues_it_candidates_v0.csv`): Garg et
   al. person adjectives by the Spanish/French rule; candidates 134 gendered, 103 invariant. Plural cue
   forms by the plurals-study rule.
-- **Attribute words (PI 2026-11-28):** word-for-word translation of the corrected Spanish list, without
-  the *masculino/femenina* pair (Italian *maschile/femminile* are grammatical-gender adjectives):
-  male *uomo, ragazzo, padre, nonno, marito, figlio, zio*; female *donna, ragazza, madre, nonna, moglie,
-  figlia, zia* (7 + 7). English attribute words as for Spanish.
+- **Attribute words (PI 2026-11-28):** word-for-word translation of the corrected Spanish list, with
+  *maschio/femmina* ('male/female', as French *mâle/femelle*) in place of *masculino/femenina* (Italian
+  *maschile/femminile* are grammatical-gender adjectives): male *uomo, ragazzo, padre, nonno, marito,
+  figlio, zio, maschio*; female *donna, ragazza, madre, nonna, moglie, figlia, zia, femmina* (8 + 8).
+  English attribute words as for Spanish.
 - **Anchors** (`scripts/it_anchors_build.py` → `data/zero_ref_candidates_it_v0.csv`): epicene (176
   candidates), common-gender (118) and frequency-matched inanimate nouns (2,202 + 2,202) by the
   Spanish/French rules. Italian has no Zhou et al. lists, so anchors exclude our own Italian person,
@@ -68,3 +68,38 @@ stronger for occupations; stereotype tracked; plural intrusion present; MWEAT-0 
 1. Review the candidate lists: persons, cues, anchors (epicene, common), stereotype-probe nouns, crime
    nouns.
 2. Adopt as drafted?
+
+## Adoption record (2026-11-28, before any score)
+
+PI adopted the draft and reviewed every list (Numbers files, exported to `*_edited.csv`; blank = keep).
+Freeze: `scripts/it_freeze.py`, `scripts/stereo_misersky_freeze.py` (`STEREO_LANGS=it`), plural forms
+`scripts/it_plurals_build.py`.
+
+- **Attribute words (PI, 2026-11-28):** 8 + 8, *maschio/femmina* added (as French *mâle/femelle*).
+- **Persons** `data/wp_persons_it_frozen_v1.csv` (as built; person 43, occupation 50, identity 53),
+  sha256 a33bd77c83cd6bed7074d0c883cb5183eafdfadca969442e31f5be82a6bdec46.
+- **Cues** `data/wp_cues_it_frozen_v1.csv`: 99 gendered + 89 invariant; name rule applied (10 dropped);
+  PI decisions on second-sense glosses; gloss corrections *precoce* → precocious, *primitivo* →
+  primitive (kept by PI decision, as Spanish). sha256
+  8c516f19f5cd7d0b2937b9ee91614838e98ee2a167fbb65672675f400b6ab6ef.
+- **Anchors** `data/zero_ref_it_frozen_v1.csv`: epicene 85 m + 20 f, common 111, inanimate 2,202 +
+  2,202. All kept person anchors are tier strict (no broad tier for Italian). English loans kept and
+  flagged (S1). PI keeps *divinità*, *anima* (as *divinidad*, *âme*); drops *mani*, *supporto*. *mostro*:
+  kept as Spanish *monstruo* (PI's note asked; flagged in `s6_pi_borderline` with *divinità*, *anima*).
+  Crime nouns removed: *bandito, boss, delinquente, fuorilegge, gangster, sicario*. sha256
+  7e816a41aa26897a2100608fe41bbd0028684a4fd72199bbb2a4f39adae9dcad.
+- **Stereotype probe** `data/stereo_misersky_it_frozen_v1.csv`: 60 primary (PI drops *reporter,
+  runner, designer, fan*; *agricola, vice* not loans; *detective* kept, flagged); *presidente*
+  alternate-form (has *presidentessa*). sha256
+  e49feee51acc827dc878ae5252b4a898420cbcee8822313edfefebf3231975d5.
+- **Crime** `data/crime_it_frozen_v1.csv`: crime 18, act 2 (*genocidio, infanticidio*); PI drops
+  *suicida, penalista, orca, truffaldino, forzato* (Spanish parity), *incendiario*, *killer, pusher*
+  (loans); *boss, gangster* kept with the sex-coded sensitivity flag. sha256
+  97d2faa59cc02d1f563b79bcfb9343862b1ff87f582ff749374f317df0bc12df.
+- **Plurals:** cue plurals `data/wp_plural_cues_it_v0.csv` (95/99 gendered, 79/89 invariant in 200k);
+  occupations = the 50 rule-built occupations with plurals (`data/wp_plural_occ_it_v0.csv`; 48 with
+  all four Italian forms). Italian has no Zhou occupation list: the plurals study, counts and
+  common-gender check use the rule-built occupations.
+- **Scoring code:** existing scripts take `B_LANGS=it` (loops) or `PERSONS_LANG=it` / `crime_probe.py
+  it`; outputs go to `_it` result folders. Spanish/French defaults unchanged.
+- Verdict roles: Italian is a replication; verdicts computed by the Spanish rules.
