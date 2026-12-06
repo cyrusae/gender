@@ -134,8 +134,10 @@ not for these studies. Scripts `character/scripts/content_main.py`, `content_ana
 - **Glasgow word average** (human ratings, no model) and **five embedders** (bge-m3, e5-instruct,
   LaBSE, Qwen3-Embedding-0.6B, EmbeddingGemma) were used to score masked descriptions. The main
   batch contains 476,242 valid outputs out of 488,960 coded slots. Glasgow analyses require at least
-  10 rated words. Pronouns, names, gendered person words, the noun and (modifier task) the modifier
-  are masked. Plural *they* stays in *he/she* paragraphs under the prespecified rule.
+  10 rated words. Both methods mask pronouns, names, gendered person words, and the noun.
+  Glasgow also masks the modifier in the Character experiment. The transformer scorer leaves
+  modifier words in the paragraph. Plural *they* stays in *he/she* paragraphs in the primary
+  transformer scores under the prespecified rule.
 - Embedders ran on Kaggle using two T4 GPUs in fp32, one scorer per card, over three sessions
   totaling about 17 GPU-hours. The bge-m3 T4 versus Mac CPU check on 300 paragraphs found a maximum
   difference of 0.00001. Kaggle's EmbeddingGemma model files matched the Hugging Face copy byte for

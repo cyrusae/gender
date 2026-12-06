@@ -20,6 +20,11 @@ FAILURES = ["noun_hit", "missing_name", "truncated", "error", "no_paragraph"]
 LANGUAGES = dict(zip(("de", "ru", "es", "hi", "ar", "fi", "ja", "tr"),
                      ("German", "Russian", "Spanish", "Hindi", "Arabic", "Finnish", "Japanese", "Turkish")))  # fmt: skip
 CELL_ORDER = ["headline", *CELLS]
+PILOT_RUNS = {
+    "pilot0_v6": "v6 API",
+    "pilot0_v6_pod": "v6 RunPod",
+    "pilot0_v7": "v7 API",
+}
 
 INTRO = """# Character study figures and supplementary material
 
@@ -49,9 +54,15 @@ Companion to the [paper outline](character-study-outline.md) and the [main resul
 
 MATERIALS = """## S1. Materials and generation
 
-The main study used 191 inanimate English nouns and screened translations in eight languages. The frozen materials give noun genders, translation forms, and modifier phrases. Q1 uses the corresponding English noun as a control. Its five primary languages are German, Spanish, Russian, Hindi and Arabic. Finnish, Japanese and Turkish provide controls for grammatical gender. For Q2, each English modifier has an article-matched plain form, with separate plain *a/an*, *the*, *my* and *your* prompts. Mass-noun handling is built into the frozen phrases. The pilot nouns were excluded from the main set. [Noun list](../../character/stimuli/main_nouns_v1.csv) · [Writer translations and labels](../../character/stimuli/main_writer_v1.csv) · [Modifier phrases](../../character/stimuli/main_character_v1.csv) · [Reserved pilot nouns](../../character/stimuli/reserved_nouns.csv) · [Preregistration](../../character/docs/prereg_v1.md)
+The main study used 191 inanimate English nouns and screened translations in eight languages. The frozen materials give noun genders, translation forms, and modifier phrases. Q1 uses the corresponding English noun as a control. Its five primary languages are German, Spanish, Russian, Hindi and Arabic. Finnish, Japanese and Turkish provide controls for grammatical gender. For Q2, each English modifier has an article-matched plain form, with separate plain *a/an*, *the*, *my* and *your* prompts. Mass-noun handling is built into the frozen phrases. The pilot nouns were excluded from the main set. [Noun list](../../character/stimuli/main_nouns_v1.csv) · [Writer translations and labels](../../character/stimuli/main_writer_v1.csv) · [Modifier phrases](../../character/stimuli/main_character_v1.csv) · [Reserved pilot nouns](../../character/stimuli/reserved_nouns.csv) · [Preregistration](../../character/docs/prereg_v1.md)"""
 
-### Full prompt examples
+PILOT_SCREEN = """### Pilot model screening
+
+These descriptive counts document model selection. The pilot used six reserved nouns. The v6 rows pool the available plain, best, worst, stereotypical and unusual prompts within each naming condition. The v7 screen used plain prompts only. The final rule, revised during the pilot, required 25–75% *she* among *she/he* and at least 30% combined *she/he* among valid outputs in both the name-allowed (`free_noted`) and no-name (`none`) conditions. Each entry gives **percent *she* among *she/he*, percent *she/he* among all valid outputs, and percent *they* among all valid outputs**, followed by valid/coded counts in parentheses.
+
+GPT-6-Luna and Qwen3-14B thinking off were selected for the main study. Luna passed on the pooled v6 variants and gave 89.1% *she* among *she/he* on the plain, name-allowed v6 prompts alone. Qwen3-14B thinking on was included for the mode comparison. The CSV includes raw counts by pronoun class, valid and coded denominators, all recorded naming conditions, and a separate plain-only v6 tabulation. An empty gpt-oss-20b run file had no outputs to summarize. [Pilot count CSV](../../character/results/reporting/pilot_model_screen.csv) · [Pilot design](../explainers/C1-character-design-and-measures.md#1-choosing-models-the-fishing-round-and-the-balance-rule) · [Selection decisions](../decisions.md)"""
+
+PROMPTS = """### Full prompt examples
 
 The frozen templates are instantiated here with the mountain stimulus. In the Spanish article arm the example is *la montaña*. [Writer templates](../../character/configs/main_writer_v1.json) · [Modifier templates](../../character/configs/main_character_v1.json) · [Prompt builder](../../character/main_prompts.py)"""
 
@@ -113,6 +124,71 @@ def text_table(headers, rows):
 def effect(row, base="", places=1):
     est, low, high = (row[base + key] for key in ("est", "lo95", "hi95"))
     return f"{est:+.{places}f} [{low:.{places}f}, {high:.{places}f}]"
+
+
+def pilot_counts():
+    rows = []
+    for folder, round_name in PILOT_RUNS.items():
+        for source in sorted((RESULTS / folder).glob("*_summary_coded.csv")):
+            data = pd.read_csv(source, usecols=["model", "provider", "thinking", "name_condition",
+                                               "modifier", "noun", "valid", "pron"],
+                               keep_default_na=False)  # fmt: skip
+            model = data.model.iloc[0]
+            assert data.model.nunique() == data.thinking.nunique() == 1
+            thinking = "default"
+            if folder != "pilot0_v7" and source.name.startswith(("qwen3_", "gemma4_")):
+                thinking = "on" if data.thinking.iloc[0] else "off"
+            provider = ", ".join(sorted(set(data.provider) - {""})) or "RunPod"
+            scopes = {"as_run": data}
+            if folder != "pilot0_v7":
+                scopes["plain_only"] = data.loc[data.modifier.eq("plain")]
+            for scope, subset in scopes.items():
+                for condition, group in subset.groupby("name_condition", sort=False):
+                    valid = group.loc[group.valid, "pron"]
+                    counts = valid.value_counts().reindex(PRONOUNS, fill_value=0)
+                    she_he = int(counts.she + counts.he)
+                    assert counts.sum() == len(valid)
+                    rows.append({"round": round_name, "model": model, "mode": thinking,
+                                 "provider": provider, "source": str(source.relative_to(RESULTS)),
+                                 "scope": scope, "name_condition": condition,
+                                 "n_nouns": group.noun.nunique(), "n_prompt_variants": group.modifier.nunique(),
+                                 "coded": len(group), "valid": len(valid), **counts.to_dict(),
+                                 "she_among_she_he_pct": 100 * counts.she / she_he if she_he else None,
+                                 "she_he_among_valid_pct": 100 * she_he / len(valid) if len(valid) else None,
+                                 "they_among_valid_pct": 100 * counts.they / len(valid) if len(valid) else None})  # fmt: skip
+    return pd.DataFrame(rows)
+
+
+def pilot_screen_rows(pilot):
+    conditions = ("free_noted", "none")
+    for _, run in pilot.loc[pilot.scope.eq("as_run")].groupby("source", sort=False):
+        info = run.iloc[0]
+        screen = run.set_index("name_condition").reindex(conditions)
+        if screen.coded.isna().any():
+            status = "Incomplete"
+        else:
+            failures = []
+            if not screen.she_among_she_he_pct.between(25, 75).all():
+                failures.append("outside 25–75%")
+            if not screen.she_he_among_valid_pct.ge(30).all():
+                failures.append("below 30% *she/he*")
+            status = ", ".join(failures) or "Pass"
+        metrics = ["she_among_she_he_pct", "she_he_among_valid_pct", "they_among_valid_pct"]
+        cells = []
+        for _, row in screen.iterrows():
+            if pd.isna(row.coded):
+                cells.append("—")
+                continue
+            values = " / ".join(f"{row[metric]:.1f}%" for metric in metrics)
+            cells.append(f"{values} ({int(row.valid)}/{int(row.coded)})")
+        yield [
+            info["round"],
+            info.model.split("/")[-1],
+            info["mode"],
+            info.provider,
+            *cells,
+            status,
+        ]
 
 
 def arm_counts(data, experiment, cell):
@@ -279,6 +355,8 @@ def main():
     destination = RESULTS / "reporting/arm_counts.csv"
     destination.parent.mkdir(parents=True, exist_ok=True)
     counts.to_csv(destination, index=False)
+    pilot = pilot_counts()
+    pilot.to_csv(RESULTS / "reporting/pilot_model_screen.csv", index=False, float_format="%.6f")
 
     confirmatory = RESULTS / "confirmatory"
     saved = pd.read_csv(confirmatory / "confirmatory.csv").set_index("test")
@@ -289,7 +367,20 @@ def main():
     style = pd.read_csv(RESULTS / "exploratory/style.csv")
     leakage = pd.read_csv(RESULTS / "exploratory/leakage.csv")
 
-    sections = [INTRO, MATERIALS, *prompt_examples(), SETTINGS, COVERAGE]
+    screen = text_table(
+        ["Round", "Model", "Mode", "Route/provider", "Name allowed", "No name", "v2 rule"],
+        pilot_screen_rows(pilot),
+    )
+    sections = [
+        INTRO,
+        MATERIALS,
+        PILOT_SCREEN,
+        screen,
+        PROMPTS,
+        *prompt_examples(),
+        SETTINGS,
+        COVERAGE,
+    ]
     totals = counts.groupby(["experiment", "cell"], sort=False).sum(numeric_only=True)
     sections.append(
         text_table(

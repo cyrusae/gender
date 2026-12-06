@@ -10,6 +10,8 @@ Q2c character (Glasgow only, modifier words masked): each modifier's content shi
 Usage: content_analysis.py SCORE_SOURCE   (glasgow | emb_<name>)
 """
 
+import argparse
+import json
 import os
 import sys
 from pathlib import Path
@@ -35,28 +37,63 @@ EMB_CELL = {
 K = ["noun", "modifier", "thinking", "sample"]
 
 
-def merged(kind: str, cell: str, src: str) -> pd.DataFrame:
-    f, th = CELLS[cell]
-    d = pd.read_csv(
-        R / f"{kind}_{f}_summary_coded.csv", keep_default_na=False, usecols=K + ["valid", "pron"]
+def replication_scores(kind, run, folder, src):
+    job_path = run / "kaggle/dataset/gptoss-content-job.json"
+    job = json.loads(job_path.read_text())
+    stem = f"{kind}_gpt-oss-120b"
+    tables = []
+    for mode in ("all", "kept"):
+        n = job["inputs"][stem][mode]
+        prefix = f"{src}_{stem}_{mode}_"
+        paths = {p.name: p for p in folder.rglob(f"{prefix}*.csv")}
+        expected = [
+            f"{prefix}{i:03d}.csv" for i in range((n + job["chunk_size"] - 1) // job["chunk_size"])
+        ]
+        if set(paths) != set(expected):
+            raise ValueError(
+                f"{prefix} chunk mismatch. Missing: {sorted(set(expected) - paths.keys())}"
+            )
+        col = f"emb_{src}"
+        table = (
+            pd.concat([pd.read_csv(paths[name]) for name in expected], ignore_index=True)
+            if expected
+            else pd.DataFrame(columns=["model", *K, "pron", col])
+        )
+        if len(table) != n or table.duplicated(K).any():
+            raise ValueError(f"{prefix} row count or key mismatch")
+        if n and set(table.model) != {"openai/gpt-oss-120b"}:
+            raise ValueError(f"{prefix} unexpected model")
+        tables.append(table)
+    return tables
+
+
+def merged(kind: str, cell: str, src: str, run=None, folder=None) -> pd.DataFrame:
+    f, th = ("gpt-oss-120b", True) if run else CELLS[cell]
+    coded = (
+        run / f"analysis/{kind}_summary_coded.csv" if run else R / f"{kind}_{f}_summary_coded.csv"
     )
+    d = pd.read_csv(coded, keep_default_na=False, usecols=K + ["valid", "pron"])
     d = d[(d.thinking.astype(str) == str(th)) & (d.valid.astype(str) == "True")]
     if src == "glasgow":
-        g = pd.read_csv(C / f"glasgow_{kind}_{f}.csv")
+        g = pd.read_csv(
+            run / f"analysis/glasgow_{kind}.csv" if run else C / f"glasgow_{kind}_{f}.csv"
+        )
         g = g[(g.thinking.astype(str) == str(th)) & (g.glasgow_n_rated >= 10)]
         s = g.assign(score=g.glasgow_gend_mean)[K + ["score"]]
     else:  # embedder: primary = character-only masking (kept for he/she)
         # CONTENT_EMB_DIR set = full run (results/content/full_emb, per experiment); else the sample
-        full = os.environ.get("CONTENT_EMB_DIR")
-        E = Path(full) if full else C
-        tag = f"emb_{src}_{kind}" if full else f"emb_{src}"
-        if not (E / f"{tag}.csv").exists():
-            return pd.DataFrame()
-        a = pd.read_csv(E / f"{tag}.csv")
-        b = pd.read_csv(E / f"{tag}_kept.csv")
-        # filter by MODEL too: Luna medium / Qwen on (and Luna none / Qwen off) share the thinking
-        # flag; the first sample analysis (2026-11-19) merged them together (bug, fixed 2026-11-21)
-        a, b = a[a.model == MODEL[f]], b[b.model == MODEL[f]]
+        if run:
+            a, b = replication_scores(kind, run, folder, src)
+        else:
+            full = os.environ.get("CONTENT_EMB_DIR")
+            E = Path(full) if full else C
+            tag = f"emb_{src}_{kind}" if full else f"emb_{src}"
+            if not (E / f"{tag}.csv").exists():
+                return pd.DataFrame()
+            a = pd.read_csv(E / f"{tag}.csv")
+            b = pd.read_csv(E / f"{tag}_kept.csv")
+            # The thinking flag alone mixes Luna and Qwen.
+            a, b = a[a.model == MODEL[f]], b[b.model == MODEL[f]]
         col = f"emb_{src}"
         m = a.merge(b[K + [col]], on=K, how="left", suffixes=("", "_k"))
         m["score"] = np.where(
@@ -92,13 +129,23 @@ def q1c(d: pd.DataFrame, gend: dict, prons=None) -> str:
 
 
 def main() -> None:
-    src = sys.argv[1] if len(sys.argv) > 1 else "glasgow"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", nargs="?", default="glasgow")
+    parser.add_argument("--replication-dir", type=Path)
+    parser.add_argument("--kaggle-output", type=Path)
+    args = parser.parse_args()
+    src = args.source
+    run = args.replication_dir
+    if run and src != "glasgow" and not args.kaggle_output:
+        parser.error("Kaggle embedder scores require --kaggle-output")
     G = pd.read_csv(HERE / "stimuli/main_writer_v1.csv", keep_default_na=False)
     gend = {(r.en, r.lang): r.gender for r in G.itertuples() if r.lang in am.GLANGS}
-    conf = pd.read_csv(HERE / "results/confirmatory/confirmatory.csv")
+    conf = pd.read_csv(
+        run / "analysis/replication.csv" if run else HERE / "results/confirmatory/confirmatory.csv"
+    )
     print(f"SOURCE {src}  (Glasgow: lower = more feminine; embedders: higher = more feminine)")
-    for cell in CELLS:
-        d = merged("writer", cell, src)
+    for cell in ("gpt-oss medium",) if run else CELLS:
+        d = merged("writer", cell, src, run, args.kaggle_output)
         # within noun, arms pooled (the embedder sample has one draw per noun x arm, so a
         # noun x arm cell never holds both a she and a he paragraph)
         t = d[d.pron.isin(["she", "he"])].groupby(["noun", "pron"]).score.mean().unstack()
@@ -107,14 +154,15 @@ def main() -> None:
         print(
             f"{cell:12s} V she-he {cl_mean(v)} | Q1c all {q1c(d, gend)} | she-only {q1c(d, gend, ['she'])} | he-only {q1c(d, gend, ['he'])}"
         )
-        c = merged("character", cell, src)
+        c = merged("character", cell, src, run, args.kaggle_output)
         if len(c):
             ss = c.groupby(["noun", "modifier"]).score.mean()
             pts = []
+            suffix = "" if run else f" {cell}"
             for k in conf.test[
-                conf.test.str.startswith("Q2 mod") & conf.test.str.endswith(f" {cell}")
+                conf.test.str.startswith("Q2 mod ") & conf.test.str.endswith(suffix)
             ]:
-                p = k[len("Q2 mod ") : -len(cell) - 1]
+                p = k.removeprefix("Q2 mod ").removesuffix(suffix)
                 mod, base = p.split(" vs ")
                 diff = am.noun_diffs(ss, mod, base)
                 pron = conf.loc[conf.test == k, "est"].iloc[0]

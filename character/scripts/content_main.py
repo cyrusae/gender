@@ -13,6 +13,7 @@ Step 3 (shell, see content_main.sh): content_embed.py on the samples, mask-all a
   (character-only masking = primary, as in the pilot); fastText on all writer outputs.
 """
 
+import argparse
 import json
 import re
 import sys
@@ -45,23 +46,33 @@ def modifier_words(mod: str) -> str:
     )
 
 
+def score_glasgow(kind, raw, out):
+    rows = []
+    with raw.open(encoding="utf-8") as fh:
+        for ln in fh:
+            r = json.loads(ln)
+            if r.get("finish_reason") != "stop":
+                continue
+            para, name = split_name(r.get("answer") or "")
+            extra = modifier_words(r["modifier"]) if kind == "character" else ""
+            g = glasgow_score(para, r["noun"], " ".join(filter(None, [name or "", extra])))
+            rows.append({k: r[k] for k in ("noun", "modifier", "thinking", "sample")} | g)
+    pd.DataFrame(rows).to_csv(out, index=False)
+    print(f"{out.name}: {len(rows)}", flush=True)
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--replication-dir", type=Path)
+    args = parser.parse_args()
+    if run := args.replication_dir:
+        for kind in ("writer", "character"):
+            score_glasgow(kind, run / f"{kind}.jsonl", run / f"analysis/glasgow_{kind}.csv")
+        return
     OUT.mkdir(parents=True, exist_ok=True)
     for kind in ("writer", "character"):
         for f in FILES:
-            rows = []
-            with open(R / f"{kind}_{f}.jsonl") as fh:
-                for ln in fh:
-                    r = json.loads(ln)
-                    if r.get("finish_reason") != "stop":
-                        continue
-                    para, name = split_name(r.get("answer") or "")
-                    extra = modifier_words(r["modifier"]) if kind == "character" else ""
-                    g = glasgow_score(para, r["noun"], " ".join(filter(None, [name or "", extra])))
-                    rows.append({"noun": r["noun"], "modifier": r["modifier"], "thinking": r["thinking"],
-                                 "sample": r["sample"]} | g)  # fmt: skip
-            pd.DataFrame(rows).to_csv(OUT / f"glasgow_{kind}_{f}.csv", index=False)
-            print(f"glasgow {kind} {f}: {len(rows)}", flush=True)
+            score_glasgow(kind, R / f"{kind}_{f}.jsonl", OUT / f"glasgow_{kind}_{f}.csv")
     for cell, (f, th) in CELLS.items():
         n = 0
         with open(R / f"writer_{f}.jsonl") as fh, open(OUT / f"sample_{cell}.jsonl", "w") as o:

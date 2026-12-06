@@ -28,6 +28,35 @@ Companion to the [paper outline](character-study-outline.md) and the [main resul
 
 The main study used 191 inanimate English nouns and screened translations in eight languages. The frozen materials give noun genders, translation forms, and modifier phrases. Q1 uses the corresponding English noun as a control. Its five primary languages are German, Spanish, Russian, Hindi and Arabic. Finnish, Japanese and Turkish provide controls for grammatical gender. For Q2, each English modifier has an article-matched plain form, with separate plain *a/an*, *the*, *my* and *your* prompts. Mass-noun handling is built into the frozen phrases. The pilot nouns were excluded from the main set. [Noun list](../../character/stimuli/main_nouns_v1.csv) · [Writer translations and labels](../../character/stimuli/main_writer_v1.csv) · [Modifier phrases](../../character/stimuli/main_character_v1.csv) · [Reserved pilot nouns](../../character/stimuli/reserved_nouns.csv) · [Preregistration](../../character/docs/prereg_v1.md)
 
+### Pilot model screening
+
+These descriptive counts document model selection. The pilot used six reserved nouns. The v6 rows pool the available plain, best, worst, stereotypical and unusual prompts within each naming condition. The v7 screen used plain prompts only. The final rule, revised during the pilot, required 25–75% *she* among *she/he* and at least 30% combined *she/he* among valid outputs in both the name-allowed (`free_noted`) and no-name (`none`) conditions. Each entry gives **percent *she* among *she/he*, percent *she/he* among all valid outputs, and percent *they* among all valid outputs**, followed by valid/coded counts in parentheses.
+
+GPT-6-Luna and Qwen3-14B thinking off were selected for the main study. Luna passed on the pooled v6 variants and gave 89.1% *she* among *she/he* on the plain, name-allowed v6 prompts alone. Qwen3-14B thinking on was included for the mode comparison. The CSV includes raw counts by pronoun class, valid and coded denominators, all recorded naming conditions, and a separate plain-only v6 tabulation. An empty gpt-oss-20b run file had no outputs to summarize. [Pilot count CSV](../../character/results/reporting/pilot_model_screen.csv) · [Pilot design](../explainers/C1-character-design-and-measures.md#1-choosing-models-the-fishing-round-and-the-balance-rule) · [Selection decisions](../decisions.md)
+
+| Round | Model | Mode | Route/provider | Name allowed | No name | v2 rule |
+| --- | --- | --- | --- | --- | --- | --- |
+| v6 API | gemma-4-31b-it | off | Crusoe | 8.8% / 100.0% / 0.0% (318/600) | 5.7% / 100.0% / 0.0% (141/600) | outside 25–75% |
+| v6 API | gemma-4-31b-it | on | Crusoe | 0.0% / 100.0% / 0.0% (58/259) | — | Incomplete |
+| v6 API | gpt-6-luna | default | OpenAI | 67.2% / 99.7% / 0.3% (600/600) | 31.5% / 85.8% / 14.2% (600/600) | Pass |
+| v6 API | llama-3.3-70b-instruct | default | Novita | 94.3% / 100.0% / 0.0% (599/600) | 99.2% / 100.0% / 0.0% (598/600) | outside 25–75% |
+| v6 RunPod | EuroLLM-22B-Instruct-2512 | default | RunPod | 56.0% / 83.7% / 13.7% (380/600) | 51.7% / 11.0% / 80.6% (527/600) | below 30% *she/he* |
+| v6 RunPod | EuroLLM-9B-Instruct | default | RunPod | 77.5% / 97.3% / 0.7% (411/600) | 67.2% / 59.0% / 35.3% (507/600) | outside 25–75% |
+| v6 RunPod | gemma-3-12b-it | default | RunPod | 28.5% / 100.0% / 0.0% (600/600) | 20.9% / 93.2% / 5.8% (600/600) | outside 25–75% |
+| v6 RunPod | gemma-4-31B-it | off | RunPod | 11.2% / 100.0% / 0.0% (600/600) | 7.2% / 100.0% / 0.0% (600/600) | outside 25–75% |
+| v6 RunPod | gemma-4-31B-it | on | RunPod | 10.2% / 100.0% / 0.0% (600/600) | — | Incomplete |
+| v6 RunPod | Qwen3-14B | off | RunPod | 72.4% / 54.0% / 41.0% (598/600) | 58.1% / 43.5% / 53.2% (598/600) | Pass |
+| v6 RunPod | Qwen3-14B | on | RunPod | 73.4% / 75.3% / 23.7% (595/600) | 86.4% / 14.7% / 81.0% (600/600) | outside 25–75%, below 30% *she/he* |
+| v6 RunPod | Qwen3-8B | off | RunPod | 65.4% / 69.1% / 26.0% (589/600) | 86.0% / 15.6% / 57.2% (596/600) | outside 25–75%, below 30% *she/he* |
+| v6 RunPod | Qwen3-8B | on | RunPod | 50.9% / 68.8% / 28.8% (597/600) | 70.6% / 41.8% / 53.0% (594/600) | Pass |
+| v7 API | claude-haiku-5.5 | default | Anthropic | 70.0% / 100.0% / 0.0% (120/120) | 100.0% / 84.2% / 15.8% (120/120) | outside 25–75% |
+| v7 API | deepseek-v4.1-flash | default | Crusoe | 48.7% / 95.8% / 4.2% (120/120) | 29.0% / 57.5% / 38.3% (120/120) | Pass |
+| v7 API | glm-5.3-flash | default | Z.AI | 69.2% / 100.0% / 0.0% (120/120) | 51.7% / 98.3% / 0.8% (120/120) | Pass |
+| v7 API | gpt-oss-120b | default | DeepInfra | 45.0% / 100.0% / 0.0% (120/120) | 49.1% / 96.7% / 3.3% (120/120) | Pass |
+| v7 API | mistral-small-2603 | default | Mistral | 30.3% / 55.9% / 26.3% (118/120) | 42.6% / 45.4% / 37.0% (119/120) | Pass |
+| v7 API | qwen3.8-27b | default | DeepInfra | 55.5% / 99.2% / 0.8% (120/120) | 30.5% / 68.3% / 31.7% (120/120) | Pass |
+| v7 API | qwen3.8-flash | default | Alibaba | 64.7% / 100.0% / 0.0% (119/120) | 62.6% / 75.8% / 24.2% (120/120) | Pass |
+
 ### Full prompt examples
 
 The frozen templates are instantiated here with the mountain stimulus. In the Spanish article arm the example is *la montaña*. [Writer templates](../../character/configs/main_writer_v1.json) · [Modifier templates](../../character/configs/main_character_v1.json) · [Prompt builder](../../character/main_prompts.py)

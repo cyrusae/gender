@@ -1,31 +1,31 @@
-# I1: From pilot to main study — models, measures, and how big the study needs to be
+# C1: From pilot to main study — models, measures, and how big the study needs to be
 
 Work from 2026-10-25 to 2026-10-27, branch `character`. Everything measured so far is on the six
 burned pilot nouns (pot, keyboard, tree, door, flower, hammer): **pilot results, never findings.**
-Decisions are in `docs/decisions.md` ([instruct] entries); the draft pre-registration is
-`character/docs/prereg_DRAFT.md`.
+Decisions are in `docs/decisions.md` ([instruct] entries). [Adopted preregistration](../../character/docs/prereg_v1.md)
 
 ## 1. Choosing models: the "fishing" round and the balance rule
 
-**What it measures.** Before the main study, each candidate chat model wrote 20 paragraphs per
-pilot noun under two name instructions. We kept models whose characters are not almost all one
-gender.
+The model screen compared the name-allowed and no-name conditions on six reserved nouns. In v6, the
+comparison pools five prompt variants, each with 20 draws per noun and condition in the completed
+runs. V7 used the plain prompt with 20 draws per noun and condition. [Per-model pilot counts and screen](../writeups/character-study-supplement.md#pilot-model-screening)
 
-**Why.** A model that writes *he* 95% of the time has no room to show a shift toward *he*, and
-little room to show one toward *she*. Picking balanced models is a measurement choice (like picking
-a scale that is not stuck at its maximum), and the rule was written before the results came in.
+The balance screen sought models with room for *she* share to move in either direction. The
+original cutoff was fixed before v7. The rule was revised during the pilot after the v7 results
+were available. [Original and revised decisions](../decisions.md)
 
-**The rule (v2).** Among *he* and *she* paragraphs, *she* must be 25–75% in both conditions. A
-model that mostly writes *they* fails a separate 30% "gendered floor" and is kept as a **case of
-interest** rather than discarded: those models answer different questions.
+**The final rule (v2).** Among *he* and *she* paragraphs, *she* must be 25–75% in both conditions.
+At least 30% of valid outputs must be *she* or *he* in each condition to qualify for that contrast.
+Models that mostly used *they* were retained as cases of interest.
 
 **Pilot picture.** Passed: Qwen3-14B (thinking off), Qwen3-8B (thinking on), gpt-oss-120b,
 GLM-5.3-Flash, Qwen3.8 models, DeepSeek-V4.1-Flash, Mistral Small, GPT-6-Luna. Failed by lean:
 Gemma 3 and 4 (*he*, ~90% for Gemma 4), Llama-3.3-70B (*she*, ~99%). Mostly *they*: EuroLLM-22B,
 Qwen3-14B with thinking on.
 
-**Limit worth stating.** Selecting balanced models means results describe balanced models; the
-lopsided ones (which may be the ones people use) need their own reporting.
+Luna passed on the pooled v6 variants. The plain, name-allowed slice gave 89.1% *she* among *she/he*.
+Qwen3-14B thinking off met the final cutoffs in both the pooled and plain-only v6 tabulations.
+Model selection reflects the pilot screen, serving cost, and the study's model-family priorities. [Selection decisions](../decisions.md)
 
 ## 2. Thinking mode (Qwen3, Gemma 4)
 

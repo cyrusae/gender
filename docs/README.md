@@ -113,6 +113,7 @@ Sheets generated for the PI to review in English, plus the record of what was dr
 | [Character study outline](writeups/character-study-outline.md) | Paper structure, key results, figures and open reporting items |
 | [Character study figures and supplement](writeups/character-study-supplement.md) | Three figures with draft captions, prompt examples, full result tables and arm-level counts |
 | [Character study preregistration and analysis audit](writeups/character-study-analysis-audit.md) | Planned analyses, implementation details, and later follow-ups for the manuscript |
+| [gpt-oss-120b replication protocol](../character/docs/gptoss_replication_v1.md) | Frozen design, Batch launch commands, and analysis outputs |
 
 Related: [`blog/series-outline.md`](blog/series-outline.md), bullet outlines for a blog series
 (numbers as of 2026-10-09).
