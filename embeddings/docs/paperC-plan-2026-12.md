@@ -7,6 +7,8 @@ symmetry analysis; papers B and C each get their own released repository.*
 
 ## Where to start (in order)
 
+0. Also queued for after finals: paper B's workforce-composition test, `docs/paperB-labour-plan-2026-12.md`.
+
 1. Read this page and answer the **decisions** at the end (≈10 minutes).
 2. Review the Italian inanimate noun list (step A1), the one list that needs your eyes.
 3. Adopt the two preregs (A and S); Claude runs everything (minutes, on the Mac).
