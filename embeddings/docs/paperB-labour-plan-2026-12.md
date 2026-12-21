@@ -47,3 +47,16 @@ not say intrusion "correlates with real-world gender demographics" without quali
 3. Pooled vs per-language: under discussion (Claude's recommendation: per-language with Spanish
    primary, as every paper B prereg; pooled as a pre-registered summary with language fixed effects
    and a bootstrap clustered by English gloss).
+
+## Source check (2026-12-21)
+
+| Country | Best public source at occupation level | Detail | Access |
+|---|---|---|---|
+| US (all three, pooled) | BLS CPS Table 11, 2025 | ~560 detailed occupations, % women | already in the store |
+| France | INSEE census RP 2021, *individus localisés à la région* detail file: `PROF` (PCS 2003, 486 postes, employed only) × `SEXE`, weight `IPONDI` | detailed, comparable to BLS | public download (Parquet 592 MB); variable list checked in `varmod_indreg_2021.csv` |
+| Spain | INE Censo 2021 public microdata (10% of households): occupation at **2 digits** of CNO-11 (~60 subgroups); EPA public microdata and tables only 1 digit; 3-digit EPA by request only | coarse (like EU-27 2-digit, which was null) | public download; census output tables at 3 digits may exist (unchecked) |
+| Italy | ISTAT labour force survey: 3-digit occupation only in the MFR research file, 4-digit only in the Sistan file | not publicly available | MFR needs an approved research institution (likely not available to an independent researcher, as with Eurostat) |
+
+Implication: France can be tested against its own workforce at a detail similar to BLS; Spain only at
+2 digits (a sensitivity, not the primary, given the null 2-digit EU-27 result); Italy BLS only.
+BLS stays the common predictor for the per-language analyses and the pooled summary.
