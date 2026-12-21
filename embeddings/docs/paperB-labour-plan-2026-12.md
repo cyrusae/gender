@@ -44,7 +44,7 @@ not say intrusion "correlates with real-world gender demographics" without quali
 1. Local sources: try all three (ISTAT, INE/EPA, INSEE) and report what is available at the
    occupation level.
 2. Occupations only (no labour share exists for non-occupation person nouns).
-3. Pooled vs per-language: under discussion (Claude's recommendation: per-language with Spanish
+3. Pooled vs per-language: agreed (PI, 2026-12-21) as Claude recommended: per-language with Spanish
    primary, as every paper B prereg; pooled as a pre-registered summary with language fixed effects
    and a bootstrap clustered by English gloss).
 
