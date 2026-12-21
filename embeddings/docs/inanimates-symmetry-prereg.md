@@ -1,0 +1,53 @@
+# Paper C: do masculine and feminine objects sit symmetrically around neutral? (pre-registration)
+
+*Status: **DRAFT 2026-12-21**, for PI review. Nothing scored. Plan: `docs/paperC-plan-2026-12.md`
+(PI 2026-12-06: do the symmetry analysis).*
+
+## Question
+
+Measured from the fair zero point $c$ of MWEAT-0 (the mean lean of the strict epicene person anchors),
+are grammatically masculine and feminine inanimate nouns equally far from neutral, or is one gender
+further? This is the inanimate counterpart of Zhou et al.'s asymmetry claim and a test of grammatical
+markedness in the vectors: if feminine is the marked gender, feminine nouns should sit further out.
+
+## Materials
+
+- **Nouns:** the frozen C1 lists (`data/c1_nouns_{es,fr}_v1.csv`) and the Italian list
+  (`inanimates-it-prereg.md`), first 50k words (primary). A check asserts no test noun is an epicene or
+  common-gender anchor.
+- **Zero point:** strict epicene anchors from `data/zero_ref_{es,fr,it}_frozen_v1.csv`, computed within
+  each bootstrap draw (as the zero-point study).
+- **Lean:** dot product with the attribute axis (male minus female attribute means); native attribute
+  words (primary) and English attribute words (secondary).
+
+## Measure
+
+$A = \overline{|lean(f) - c|} - \overline{|lean(m) - c|}$ over feminine and masculine nouns, after
+frequency matching (masculine and feminine nouns paired by nearest Zipf, without replacement).
+Negative = feminine further from neutral (the sign convention of MWEAT-0).
+Joint bootstrap (10,000, seed 0) over nouns and epicene anchors within gender.
+
+## Readings (fixed before data)
+
+- **Feminine further / masculine further:** the interval excludes 0.
+- **Symmetric:** the interval lies within $\pm m$, with $m$ = 10% of the masculine–feminine gap
+  $\Delta = \overline{lean(m)} - \overline{lean(f)}$ in the same draw (proposed; PI decides).
+- Otherwise **inconclusive**.
+Per language; Spanish primary, French and Italian replications.
+
+## Robustness and description
+
+Inanimate anchors as the zero point (Italian: test nouns removed from the anchor set first, since the
+two were drawn from one pool); the Italian S7 anchor drop; 200k vocabulary; without loans. Mitigated
+spaces (Spanish/French Shift and Hybrid; Omrani erasure for all three): descriptive only (proposed).
+
+## Caveat
+
+$c$ is a *person* neutral. Whether it is the right neutral for objects is part of what this measures, so
+the result describes the space, not speakers.
+
+## Open for the PI
+
+1. Equivalence margin $m$: 10% of $\Delta$ (proposed)?
+2. Mitigated spaces descriptive only (proposed)?
+3. Adopt.
