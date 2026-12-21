@@ -38,3 +38,12 @@ not say intrusion "correlates with real-world gender demographics" without quali
 1. Which local sources to try (all three, or BLS only)?
 2. Pooled analysis primary, or per-language primary with pooling as a summary?
 3. Map persons too (non-occupation person nouns have no labour share; proposal: occupations only)?
+
+## PI decisions (2026-12-21)
+
+1. Local sources: try all three (ISTAT, INE/EPA, INSEE) and report what is available at the
+   occupation level.
+2. Occupations only (no labour share exists for non-occupation person nouns).
+3. Pooled vs per-language: under discussion (Claude's recommendation: per-language with Spanish
+   primary, as every paper B prereg; pooled as a pre-registered summary with language fixed effects
+   and a bootstrap clustered by English gloss).
