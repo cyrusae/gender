@@ -60,3 +60,5 @@ not say intrusion "correlates with real-world gender demographics" without quali
 Implication: France can be tested against its own workforce at a detail similar to BLS; Spain only at
 2 digits (a sensitivity, not the primary, given the null 2-digit EU-27 result); Italy BLS only.
 BLS stays the common predictor for the per-language analyses and the pooled summary.
+
+Follow-up (2026-12-21): a quick search found no published Censo 2021 table at 3 digits (only EPA 1-digit tables 65134/65136/65160). Next: browse INEbase Censos 2021 → Resultados by hand, or ask INE; else Spain stays at 2 digits (census microdata).
