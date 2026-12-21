@@ -66,3 +66,5 @@ Follow-up (2026-12-21): a quick search found no published Censo 2021 table at 3 
 Checked (2026-12-21): the Censo 2021 public persons file's record design (`dr_CensoPersonas_2021.xlsx`) has occupation only as `OCU63`, 'Código de ocupación a 2 dígitos' (with `SEXO`). A search snippet claiming a 3-digit national file did not hold. Left unchecked: INE's census table query tool ("Ocupados de 16 y más años"), whose occupation detail is not documented; INE custom tabulation by request. Decision unless the PI wants a request: Spain = BLS primary, 2-digit census as robustness.
 
 PI (2026-12-21): Spain = BLS primary; no INE custom request.
+
+INSEE download (2026-12-21): the national Parquet (592 MB) cut off three times (57–213 MB) at ~120 kB/s; not retried. If the French own-workforce test is chosen, fetch the five regional CSV zips (114–166 MB each) instead.
