@@ -269,7 +269,7 @@ def d9():
 
 
 def d10():
-    rows = [[r.set, lab(r.group), lab(r.measure), ci(r.value, r.lo, r.hi), r.n_pairs] for _, r in rd("persons_genmasc/results.csv").iterrows()]
+    rows = [[r.set, lab(r.group), lab(r.measure), ci(r.value, r.lo, r.hi), r.n_pairs] for _, r in rd("persons_genmasc_fix/results.csv").iterrows()]
     rows2 = [[LANG.get(r.lang, r.lang), lab(r.list), lab(r.measure), ci(r.value, r.lo, r.hi)] for _, r in rd("generic_masculine/results.csv").iterrows()]
     rows3 = [[LANG.get(r.lang, r.lang), lab(r.list), lab(r.space), lab(r.measure), ci(r.value, r.lo, r.hi), r.verdict]
              for _, r in rd("wordpair_mechanism/part_a.csv").iterrows()]  # fmt: skip
@@ -278,7 +278,7 @@ def d10():
              for _, r in rd("wordpair_mechanism/part_b_ablation.csv").iterrows()]  # fmt: skip
     rows4 = [[LANG.get(r.lang, r.lang), lab_model(r.model), MECH_D if r.term == "D" else lab(r.term), ci(r.beta, r.lo, r.hi), r.n] for _, r in rd("wordpair_mechanism/part_b_regression.csv").iterrows()]
     return (["#### D.10 Generic masculine and occupation mechanism (pre-registered; Spanish and French only)", "",
-             "Person-noun generic masculine (Spanish; French rows in `results/persons_genmasc_fr/`):", ""]
+             "Person-noun generic masculine (Spanish, *jefas/secretarias* corrected, deviation D3; original and pairs-dropped runs in `results/persons_genmasc/`, `results/persons_genmasc_excl/`; French rows in `results/persons_genmasc_fr/`):", ""]
             + table(["Nouns", "Group", "Measure", "Value [95% CI]", "n pairs"], rows)
             + ["Generic masculine on Zhou et al.'s occupation list:", ""]
             + table(["Language", "List", "Measure", "Value [95% CI]"], rows2)
