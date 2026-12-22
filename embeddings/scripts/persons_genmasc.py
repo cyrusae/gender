@@ -21,8 +21,11 @@ ROOT = Path(__file__).resolve().parents[1]
 LANG = os.environ.get("PERSONS_LANG", "es")  # "fr" for the French replication (docs/persons-fr-prereg.md)
 # Correction (2026-12-21): ES jefe/secretario have F_p = masculine plural in the frozen plural list;
 # GENMASC_EXCLUDE=jefe,secretario reruns without them, to results/persons_genmasc_excl.
+# GENMASC_FIX=1 instead keeps them with the feminine headword's own plural (jefas, secretarias), the
+# frozen rule correctly applied, to results/persons_genmasc_fix.
 EXCL = [w for w in os.environ.get("GENMASC_EXCLUDE", "").split(",") if w]
-OUT = ROOT / ("results/persons_genmasc" + ("" if LANG == "es" else f"_{LANG}") + ("_excl" if EXCL else ""))
+FIX = {"jefe": "jefas", "secretario": "secretarias"} if os.environ.get("GENMASC_FIX") == "1" else {}
+OUT = ROOT / ("results/persons_genmasc" + ("" if LANG == "es" else f"_{LANG}") + ("_excl" if EXCL else "") + ("_fix" if FIX else ""))
 N_BOOT, SEED, FLOOR = 10_000, 0, 25
 FLAGS = ["fem_also_noun", "masc_also_noun", "language_name", "masc_identical_en", "place_name"]
 
@@ -36,6 +39,9 @@ def main():
         pl = pl.merge(fz[["masc"] + FLAGS], on="masc", validate="one_to_one")
     else:  # plurals are columns of the French list
         pl = fz
+    for m_, fp in FIX.items():
+        assert (pl.loc[pl.masc == m_, "fem_pl"] == pl.loc[pl.masc == m_, "masc_pl"]).all()
+        pl.loc[pl.masc == m_, "fem_pl"] = fp
     cols = ["masc", "fem", "masc_pl", "fem_pl"]
     pl = pl[pl[cols].apply(lambda r: all(w in w2i for w in r), axis=1) & ~pl.masc.isin(EXCL)]
     if LANG == "es":
