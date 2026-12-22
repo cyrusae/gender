@@ -291,11 +291,33 @@ def d10():
             + table(["Language", "Refit", "Mean $I$, dictionary as is", "Mean $I$, refit", "Change [95% CI]", "Verdict"], rows5))  # fmt: skip
 
 
+def d11():
+    pl = {"Q1_gender_level_intrusion": "PQ1 intrusion, either number counted", "Q4_plural_intrusion": "PQ2 intrusion, plural cues",
+          "S_sum_intrusion": "Sum version of PQ1 (sensitivity)", "singular_intrusion": "Singular-only intrusion (reference)",
+          "Q2_gender_level_minus_singular": "Either-number − singular-only"}  # fmt: skip
+    grp = {"person": "persons", "occupation": "occupations", "identity": "identity (descriptive)",
+           "person-occupation": "persons − occupations"}  # fmt: skip
+    t = rd("wordpair_persons_plurals/summary.csv")
+    rows = []
+    for _, r in t.iterrows():
+        g, m = r.measure.split("|", 1)
+        if m in pl and g in grp:
+            rows.append([LANG[r.lang], r.set, grp[g], pl[m], ci(r.value, r.lo, r.hi)])
+    v = [[LANG[r.lang], r.set, r.role, f"{r.n_person}/{r.n_occupation}", "yes" if str(r.floor_met) == "True" else "no",
+          r.PQ1_person, r.PQ2_person, r.PP2a, r.PP2b] for _, r in rd("wordpair_persons_plurals/verdicts.csv").iterrows()]  # fmt: skip
+    return (["#### D.11 Plural intrusion for person nouns (pre-registered addendum)", "",
+             "As D.6, for the person-noun list (persons, occupations and identity nouns with all four forms and the English "
+             "plural in the 200k vocabulary). PP2a/PP2b = persons − occupations on the PQ1/PQ2 measure, shared cue draws. "
+             "Floor 20 nouns per group; rows below it are descriptive.", ""]
+            + table(["Language", "Nouns", "Role", "n persons/occupations", "Floor met", "PQ1 persons", "PQ2 persons", "PP2a", "PP2b"], v)
+            + table(["Language", "Nouns", "Group", "Measure", "Value [95% CI]"], rows))  # fmt: skip
+
+
 def main():
     parts = [["### Appendix D: Full results", "",
               "Every pre-registered measure and robustness check, generated from the result files "
               "(`scripts/paperB_appendix_results.py`). Bootstrap intervals are 95%, 10,000 draws, seed 0, unless the "
-              "pre-registration says otherwise.", "", NOTATION, ""]] + [f() for f in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10)]
+              "pre-registration says otherwise.", "", NOTATION, ""]] + [f() for f in (d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11)]
     md = "\n".join(x for p in parts for x in p) + "\n"
     out = ROOT / "drafts/paperB-appendix-D.md"
     out.write_text(md)
