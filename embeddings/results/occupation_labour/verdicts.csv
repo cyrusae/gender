@@ -1,0 +1,5 @@
+lang,source,role,n,beta_S,lo,hi,verdict,loo_flips
+es,bls,primary,94,0.15712819553468718,-0.040071552291773165,0.3395325423777551,not shown,0
+fr,bls,replication,34,0.5083019919113214,0.16999304219124745,0.7685116055828094,tracks workforce composition,0
+fr,insee,secondary,28,0.347943255029611,-0.039143400282542914,0.6477092494937493,"not shown (not robust: flips without director, lawyer, swimmer)",3
+it,bls,replication,41,0.05865870262347529,-0.21300931907909404,0.3314884120933324,not shown,0

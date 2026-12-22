@@ -87,3 +87,32 @@ mean intrusion near 0, as in the mechanism study.
   *ouvrier* and *employé* → the whole French workforce (48.4%), as for BLS. Mapped 28 of 41.
   Shares from `data/insee_prof_sex_2021.csv` (sha256 a02d84e098bd9710…).
 - Scoring script to be committed before any score.
+
+## Results (2026-12-21; `results/occupation_labour/`, script 1023ab5, reporting fix 2nd commit)
+
+Standardised β (95% bootstrap interval), $I \sim R + H + S$:
+
+| | n | $S$ (share of men) | $R$ (frequency ratio) | $H$ | Verdict |
+|---|---|---|---|---|---|
+| **Spanish, BLS (primary)** | 94 | 0.157 [−0.040, 0.339] | 0.432 [0.240, 0.589] | 0.057 [−0.147, 0.255] | **not shown** |
+| French, BLS (replication) | 34 | 0.508 [0.169, 0.768] | 0.389 [0.048, 0.700] | −0.087 [−0.346, 0.187] | tracks workforce composition |
+| Italian, BLS (replication) | 41 | 0.058 [−0.213, 0.331] | 0.564 [0.378, 0.743] | 0.284 [0.014, 0.563] | not shown |
+| French, INSEE (secondary) | 28 | 0.347 [−0.039, 0.647] | 0.409 [−0.032, 0.764] | −0.010 [−0.406, 0.370] | not shown (dropping *director*, *lawyer* or *swimmer* would make it "tracks") |
+| Pooled summary (gloss clusters) | 169 | 0.212 [0.031, 0.371] | 0.496 [0.326, 0.632] | 0.079 [−0.085, 0.244] | (no verdict) |
+
+**Reading.** The primary Spanish test does not show that intrusion tracks the US workforce share
+(same sign as before, smaller: 0.16 vs ≈ 0.30 on Zhou's 54 occupations). French does; Italian does not.
+The pooled estimate is positive (0.21) with an interval just above 0, which the prereg says to report
+alongside the Spanish verdict since they disagree. In every language the frequency ratio $R$ (how much
+rarer the feminine form is) is the strongest predictor. Robustness: without parent-group shares, Spanish
+0.128 [−0.094, 0.328], French BLS 0.612 [0.276, 0.898]; adding Glasgow GEND (rated subsets, 16–48
+occupations) leaves neither term clear. Female-dominated occupations (≥ 60% women) still show intrusion
+in Spanish, 0.270 [0.093, 0.440] (18 occupations), against the prediction of "near 0"; Italian 0.231
+[−0.042, 0.484] (9), French −0.059 (8).
+
+Predictions: Spanish β ≈ 0.3 with interval above 0 — **wrong**; French/Italian same sign — held (both
+positive); female-dominated near 0 — wrong for Spanish.
+
+Reporting fix after the first run: the "without parent-group shares" robustness was also applied to
+the INSEE analysis, where the flag (a BLS property) does not apply; restricted to BLS and rerun (no
+other number changed).

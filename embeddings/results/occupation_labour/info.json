@@ -1,0 +1,76 @@
+{
+ "es_bls": {
+  "occupations": 115,
+  "mapped": 94,
+  "unmapped": [
+   "administrador",
+   "animador",
+   "autónomo",
+   "casero",
+   "concesionario",
+   "coordinador",
+   "diplomático",
+   "diputado",
+   "embajador",
+   "explorador",
+   "filósofo",
+   "funcionario",
+   "gobernador",
+   "lector",
+   "lógico",
+   "maestro",
+   "organizador",
+   "pintor",
+   "presentador",
+   "teórico",
+   "táctico"
+  ]
+ },
+ "fr_bls": {
+  "occupations": 41,
+  "mapped": 34,
+  "unmapped": [
+   "administrateur",
+   "ambassadeur",
+   "animateur",
+   "dessinateur",
+   "député",
+   "maître",
+   "organisateur"
+  ]
+ },
+ "fr_insee": {
+  "occupations": 41,
+  "mapped": 28,
+  "unmapped": [
+   "administrateur",
+   "ambassadeur",
+   "dessinateur",
+   "directeur",
+   "historien",
+   "joueur",
+   "mathématicien",
+   "maître",
+   "narrateur",
+   "organisateur",
+   "présentateur",
+   "président",
+   "servant"
+  ]
+ },
+ "it_bls": {
+  "occupations": 50,
+  "mapped": 41,
+  "unmapped": [
+   "ambasciatore",
+   "deputato",
+   "diplomatico",
+   "filosofo",
+   "organizzatore",
+   "padrone",
+   "pittore",
+   "presentatore",
+   "tattico"
+  ]
+ }
+}
