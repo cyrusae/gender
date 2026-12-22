@@ -60,3 +60,17 @@ the result describes the space, not speakers.
   for Spanish and French, so the replication structure would not hold).
 - Italian nouns: `data/inanimates_it_frozen_v1.csv` (sha256 7a289d3d62fe1500…).
 - Scoring script to be committed before any score.
+
+## Implementation notes (2026-12-21, before any score; `scripts/inanimates_symmetry.py`)
+
+1. **Sign.** The formula above has its two terms swapped relative to the stated convention (negative =
+   feminine further, as MWEAT-0). The convention is followed: $A = \overline{|lean(m) - c|} -
+   \overline{|lean(f) - c|}$. Verdicts do not depend on this (labels follow the sign).
+2. **Symmetric** = the 97.5th percentile of $A - |m|$ below 0 and the 2.5th percentile of $A + |m|$ above
+   0, $m$ from the same draw (the rule used for G ± M_s/2 in the generic-masculine study).
+3. **Inanimate-anchor robustness.** In every language the inanimate anchors were sampled from the test
+   lists (ES 1,000 + 999, FR 2,904, IT 4,404), so removing test nouns from the anchors leaves none. The
+   check removes the anchors from the test nouns instead (zero point from the anchors; test = the rest).
+4. **Lean** as MWEAT-0: raw dot products (`zhou_zero_point.Setup`). Frequency matching: greedy nearest
+   Zipf without replacement, the smaller gender in descending Zipf order.
+5. **Mitigated spaces (descriptive)** are not in this script; to follow.
