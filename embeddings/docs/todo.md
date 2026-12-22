@@ -97,6 +97,12 @@ PI revises. Ask: "check the draft-text list".
 - [x] (2026-12-22) Add to Zotero: Beattie et al. 2023 (W089, "Evaluation Framework for Understanding Sensitive Attribute
       Association Bias in Latent Factor…", ACM TORS, 10.1145/3777548) and Friðriksdóttir & Einarsson 2024 (W109,
       LREC, 10.63317/2qudr7em2fho); cited as "[not in Zotero]" in B9 and B5.
+- [ ] Beattie et al.: switch B9 to the published version (`@beattie.etal-understanding-2026`, ACM TORS 5(2),
+      10.1145/3777548) after checking the passage. Preprint v1 (`citation-audit/fulltext/W089.txt`): "We draw
+      inspiration for this technique from past NLP research that trained SVC models to predict grammatical gender
+      in word embeddings [45, 66]" ([66] = Zhou et al.). ACM blocks automated download (403); arXiv has only v1.
+      **PI to download the published PDF** (browser) onto Zotero item LJSNN3NZ; then Claude compares and switches
+      the citation (or reports the difference).
 - [x] **Table 1 corrected Spanish, *femenino*: Original 1.92 → Shift Ori 2.11 (+10%: Shift does not reduce it)**;
       was 2.25 → 1.82 (−19%) with *femenina*. B8's "on its own this changes how the mitigation claim reads"
       sentence needs the new numbers and possibly a stronger reading (PI's prose). `results/attrfix_femenino/README.md`.
