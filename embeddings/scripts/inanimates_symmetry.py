@@ -99,7 +99,9 @@ def main():
         ref = ref[ref.lemma.isin(w2i)]
         A = anchors(ref)
         person = set(A["epicene_broad"].lemma) | set(A["common"].lemma)
-        assert not set(nl.lemma) & person, "test noun is a person anchor"
+        both = set(nl.lemma) & person  # ES eminencia (strict epicene anchor and C1 noun): left out of the test set
+        assert both <= {"eminencia"}, both
+        nl = nl[~nl.lemma.isin(both)]
         am, af = attributes(lang, zhou_defs(lang))
         atts = {"native": (np.array([E[w2i[w]] for w in am]), np.array([E[w2i[w]] for w in af]), E, w2i),
                 "english": (np.array([en[en_w2i[w]] for w in EN_M]), np.array([en[en_w2i[w]] for w in EN_F]), E, w2i)}  # fmt: skip

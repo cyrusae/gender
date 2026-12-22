@@ -74,3 +74,6 @@ the result describes the space, not speakers.
 4. **Lean** as MWEAT-0: raw dot products (`zhou_zero_point.Setup`). Frequency matching: greedy nearest
    Zipf without replacement, the smaller gender in descending Zipf order.
 5. **Mitigated spaces (descriptive)** are not in this script; to follow.
+6. **Overlap check.** The check that no test noun is a person anchor found one: Spanish *eminencia*
+   (strict epicene anchor, "Your Eminence"; C1 noun, "prominence"). It is left out of the test set for this
+   analysis (frozen lists unchanged); flagged for the PI.
