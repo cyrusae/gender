@@ -10,7 +10,7 @@ Newest additions at the bottom of each section.
       `results/femenina_sensitivity/` (`compare_fem.py` in the session scratchpad; recreate if gone) →
       record the changes as a deviation in each paper (paper B: D4 in vault `Paper-B-Appendices.md` A.2,
       regenerate Appendices C and D; paper C preregs; paper A: list changed numbers, see below).
-- [ ] Italian Omrani erasure (`scripts/it_gg.py 19 30`) → `gvalnorm_omrani.py it 19 30`, held-out JSONs →
+- [x] (2026-12-22, a5a4175) Italian Omrani erasure (`scripts/it_gg.py 19 30`) → `gvalnorm_omrani.py it 19 30`, held-out JSONs →
       Results section in `inanimates-it-prereg.md`.
 - [ ] Omrani Spanish attribute variants (`scripts/gg_attrfix.py 14 28`; as released, *tío*, *femenino*,
       both, pair dropped) → README in `results/gg_attrfix_es/`; update O19 and `citation-audit/TODO.md`
@@ -105,5 +105,5 @@ PI revises. Ask: "check the draft-text list".
 ## Paper C
 
 - [ ] Symmetry: mitigated spaces not run (PI); post hoc bound (~⅓ of Δ) labelled descriptive.
-- [ ] Italian ValNorm done; Omrani arm pending (above).
+- [x] Italian ValNorm and Omrani arm done (a5a4175). Paper C: O19 and O20 (notebook 8 + 8 vs paper 6 + 6 Italian attributes) go in as O-numbered issues.
 - [ ] O19 (Omrani lists) goes in paper C as an O-numbered issue.
