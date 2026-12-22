@@ -104,7 +104,7 @@ def main():
             verdicts.append({"lang": lang, "source": src, "role": role, "n": len(d), "beta_S": b, "lo": lo, "hi": hi,
                              "verdict": v if not flips else f"{v} (not robust: flips without {', '.join(flips)})",
                              "loo_flips": len(flips)})  # fmt: skip
-            if "parent_share" in d and d.parent_share.any():
+            if src == "bls" and d.parent_share.any():  # fixed after the first run: the flag is BLS-only
                 dd = d[~d.parent_share].reset_index(drop=True)
                 add(lang, "without parent-group shares", src, dd, boot(dd, ["R", "H", "S"]), len(dd))
             dg = d[d.GEND.notna()].reset_index(drop=True)
