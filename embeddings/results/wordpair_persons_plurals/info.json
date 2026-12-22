@@ -1,0 +1,50 @@
+{
+ "es": {
+  "n_gendered": 87,
+  "n_invariant": 67,
+  "n_gendered_plural": 87,
+  "n_invariant_plural": 67,
+  "all": {
+   "person": 98,
+   "occupation": 90,
+   "identity": 89
+  },
+  "no flagged nouns": {
+   "person": 68,
+   "occupation": 49,
+   "identity": 63
+  }
+ },
+ "fr": {
+  "n_gendered": 86,
+  "n_invariant": 60,
+  "n_gendered_plural": 86,
+  "n_invariant_plural": 58,
+  "all": {
+   "person": 36,
+   "occupation": 29,
+   "identity": 7
+  },
+  "no flagged nouns": {
+   "person": 22,
+   "occupation": 13,
+   "identity": 6
+  }
+ },
+ "it": {
+  "n_gendered": 99,
+  "n_invariant": 89,
+  "n_gendered_plural": 95,
+  "n_invariant_plural": 79,
+  "all": {
+   "person": 40,
+   "occupation": 29,
+   "identity": 50
+  },
+  "no flagged nouns": {
+   "person": 23,
+   "occupation": 10,
+   "identity": 41
+  }
+ }
+}

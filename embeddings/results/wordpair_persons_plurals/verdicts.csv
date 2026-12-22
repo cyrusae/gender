@@ -1,0 +1,7 @@
+lang,set,role,n_person,n_occupation,floor_met,PQ1_person,PQ2_person,PQ1_occupation,PQ2_occupation,PP2a,PP2b
+es,all,primary,98,90,True,inconclusive,present,present,present,occupations intrude more,occupations intrude more
+es,no flagged nouns,primary,68,49,True,inconclusive,present,present,present,occupations intrude more,occupations intrude more
+fr,all,replication,36,29,True,inconclusive,inconclusive,present,present,no clear difference,no clear difference
+fr,no flagged nouns,replication,22,13,False,inconclusive,inconclusive,present,inconclusive,no clear difference,no clear difference
+it,all,replication,40,29,True,inconclusive,present,present,present,occupations intrude more,no clear difference
+it,no flagged nouns,replication,23,10,False,inconclusive,present,inconclusive,present,no clear difference,no clear difference

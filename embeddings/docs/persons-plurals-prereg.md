@@ -98,3 +98,28 @@ before any score.
   *bruta*, *curiosa*, *sospechosa*) by the cue's own rank, whereas the cue is removed from the ranking.
   Fixed in the new script (such a target gets RR 0, as in the singular study). The adopted plurals
   study is unaffected (no occupation equals a cue form: it reproduced the cue study exactly).
+
+## Results (2026-12-21; `results/wordpair_persons_plurals/`)
+
+| | PQ1 person (either number) | PQ2 person (plural cues) | PP2a (PQ1 measure, persons − occ.) | PP2b (PQ2 measure, persons − occ.) |
+|---|---|---|---|---|
+| Spanish (98 / 90) | 0.042 [−0.033, 0.117] inconclusive | **0.178 [0.098, 0.258] present** | −0.262 [−0.362, −0.159] **occupations intrude more** | −0.178 [−0.284, −0.070] **occupations intrude more** |
+| French (36 / 29) | 0.110 [−0.031, 0.250] inconclusive | 0.132 [−0.023, 0.280] inconclusive | −0.200 [−0.419, 0.026] no clear difference | −0.088 [−0.316, 0.143] no clear difference |
+| Italian (40 / 29) | 0.065 [−0.046, 0.180] inconclusive | **0.214 [0.092, 0.337] present** | −0.208 [−0.396, −0.019] **occupations intrude more** | −0.027 [−0.218, 0.168] no clear difference |
+
+Occupations (same run): PQ1 present and PQ2 present in all three languages (ES 0.304 / 0.356; FR
+0.310 / 0.220; IT 0.273 / 0.241).
+
+**Reading by the pre-stated rules.** Spanish: both contrasts *occupations intrude more*, so the
+occupation-specific claim extends to plurals. French replicates neither contrast (same sign, wide
+intervals); Italian replicates PP2a but not PP2b. All four Spanish predictions held. The new finding
+is PQ2: under plural cues, ordinary person nouns *do* show masculine intrusion (Spanish, Italian),
+which the singular test did not (P1 inconclusive). That is the generic masculine plural surfacing in
+retrieval; occupations still carry more in Spanish, but in Italian (and French) the plural-cue gap
+between persons and occupations is not distinguishable from zero.
+
+Sensitivities: the sum version gives the same Spanish verdicts (PP2a −0.257 [−0.372, −0.139]); without
+flagged nouns Spanish is unchanged (PP2a −0.315, PP2b −0.264, both intervals below 0), and the French
+and Italian flagged-free occupation sets fall below the floor (13, 10). Q2 for persons (gender-level −
+singular) is small and positive in all three languages (ES 0.043 [0.022, 0.069]): counting plurals adds
+a little masculine intrusion for persons, almost none for occupations (0.003).
