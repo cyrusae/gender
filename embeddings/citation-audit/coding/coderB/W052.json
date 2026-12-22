@@ -1,0 +1,45 @@
+{
+ "work_id": "W052",
+ "title_as_in_file": "Sociolinguistically Driven Approaches for Just Natural Language Processing",
+ "version_coded": "thesis (PhD dissertation, University of Massachusetts Amherst, 2021; repository copy with a cover sheet as PDF page 1)",
+ "language": "en",
+ "reference_entry": "[605] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, and KaiWei Chang. Examining gender bias in languages with grammatical genders. In Proceedings of Empirical Methods in Natural Language Processing (EMNLP), pages 5279–5287, Hong Kong, China, 2019.",
+ "n_intext_citations": 3,
+ "codes": [
+  {
+   "code": "critique",
+   "page": 90,
+   "section": "5.2.2.1 Motivations (Chapter 5, Measuring bias: a survey of bias in NLP; paragraph headed \"Papers’ motivations conflate allocational and representational harms.\")",
+   "passage": "Many of these papers use the imagined downstream effects to justify focusing on particular system behaviors, even when the downstream effects are not measured. Papers on bias in embedding spaces are especially likely to do this because embeddings are often used as input to other systems: However, none of these papers [on embeddings] have recognized how blatantly sexist the embeddings are and hence risk introducing biases of various types into real-world systems. [Bolukbasi et al., 2016] It is essential to quantify and mitigate gender bias in these embeddings to avoid them from affecting downstream applications. [Zhou et al., 2019]",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "Criticism of the paper's stated motivation (quoted as an example of justifying work by downstream effects that are not measured), not of its methods or numbers."
+  },
+  {
+   "code": "finding",
+   "page": 150,
+   "section": "8.3.2.1 Evaluating subspace projection as a measurement model (paragraph \"Construct validity\")",
+   "passage": "We further observe that this metric was designed for an English embedding space, and relies on the fact that the English language lacks grammatical gender.3 In many languages with grammatical gender, nouns are gendered and dependent adjectives, articles, or verbs must agree with the noun’s gender. As Zhou et al. [2019] and Zmigrod et al. [2019] point out, occupation words in such languages4 therefore automatically carry gender information; the subspace metric applied in such embedding spaces would therefore fail to separate undesirable gendered associations from obligatory morphological agreement.5 For these languages, discriminant validity is therefore threatened.",
+   "passage_translation": "",
+   "appendix_a_claim": "No Appendix A row matches: what is repeated is the paper's qualitative starting point (occupation words in grammatical-gender languages carry gender information, so grammatical and semantic gender must be told apart), not a reported number; the nearest row is cos(semantic, grammatical direction), ES (§2.1).",
+   "appendix_b_issue": "none directly; B13 is the nearest (the grammatical-gender direction is partly an agreement direction)",
+   "depends": "no",
+   "depends_reason": "The thesis uses the point only to argue that Bolukbasi et al.'s subspace projection metric has a discriminant-validity problem in such languages; it runs no experiment with the paper's metric, lists or mitigations, and the point does not rest on any of the paper's reported numbers."
+  },
+  {
+   "code": "mention",
+   "page": 201,
+   "section": "Appendix A.5 A survey of bias in NLP, Table A.3 (row \"Embeddings\")",
+   "passage": "Sweeney and Najafian [2019], Swinger et al. [2019], Tan and Celis [2019], Zhao et al. [2019], Zhou et al. [2019], Babaeianjelodar et al. [2020],",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "Listed among surveyed papers on bias in embeddings; no content taken from it."
+  }
+ ],
+ "file_problem": "",
+ "notes": "Long work (551 kB): searched whole file for the listed terms and read in part: 5.2.2.1 Motivations (PDF pp. 88-90), 8.3.2.1 and the start of 8.3.3 (pp. 149-151), Appendix A.5/Table A.3 (pp. 200-201) and the reference entry (p. 258); no MWEAT, word lists or mitigations are used. The p. 150 citation could also be read as background-only `mention` since it restates a premise rather than a numeric result; coded `finding` under ruling 1."
+}

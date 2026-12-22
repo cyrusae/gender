@@ -1,0 +1,23 @@
+{
+  "work_id": "W041",
+  "title_as_in_file": "Gendering algorithms in social media",
+  "version_coded": "full article text; the file carries no venue or preprint marking",
+  "language": "en",
+  "reference_entry": "[66] Zhou, P., Zhao, J., Huang, K.-H. and Shi, W. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5279-5287, 2019.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "5.1 Misgendering in social media is discriminatory",
+      "passage": "The same gender biases have been shown in natural language processing [55, 66], another method used to support gender classifiers [11].",
+      "passage_translation": "",
+      "appendix_a_claim": "No specific number; generic restatement of the original-embedding bias result (Table 1 ES/FR MWEAT, Original)",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The work's conclusions come from its own survey of 109 Twitter users about gender inference; this sentence is supporting context in the discussion."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The reference entry lists four of the seven authors in a different order and gives pages 5279-5287. Single in-text citation, shared with a literature review [55]."
+}

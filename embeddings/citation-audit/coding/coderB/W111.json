@@ -1,0 +1,34 @@
+{
+  "work_id": "W111",
+  "title_as_in_file": "MITIGATING GENDER BIAS AT THE LANGUAGE REPRESENTATION LEVEL THROUGH LATENT STRUCTURE UNDERSTANDING AND BEYOND",
+  "version_coded": "thesis (PhD dissertation, University of Delaware, Fall 2024)",
+  "language": "en",
+  "reference_entry": "[226] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. In Kentaro Inui, Jing Jiang, Vincent Ng, and Xiaojun Wan, editors, Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China, November 2019. Association for Computational Linguistics.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 50,
+      "section": "Chapter 4 MITIGATING GENDER BIAS IN HINDI TO ENGLISH NEURAL MACHINE TRANSLATION VIA DE-BIASED WORD EMBEDDING (chapter introduction, before 4.1)",
+      "passage": "Efforts to understand gender bias in NMT [172] have been reviewed by [189], although their focus primarily revolves around monolingual applications, potentially limiting applicability to languages beyond English and cross-lingual settings [226, 220, 192].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background-only citation, grouped with two other references, for the existence of work beyond English and in cross-lingual settings; no result, metric, list or mitigation of the paper is taken up."
+    },
+    {
+      "code": "mention",
+      "page": 82,
+      "section": "6.1 Using Latent Variable for Automated De-biasing in Word Embeddings",
+      "passage": "1. Intuition: Think of the latent space as a multidimensional “concept map” of word meanings [3, 226].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background-only citation attached to a general description of the thesis's own VAE latent space; nothing specific to the paper's method, metric, lists or mitigations is used."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Body and appendix read in full (file is 234 kB); the bibliography (PDF pages 100–135) was keyword-searched rather than read linearly. The thesis uses English WEAT [86] and English seed-word lists attributed to [224], [91] and [21] (Appendix A.3), not MWEAT, the paper's Spanish/French lists or its mitigations; the second citation supports a statement the cited paper does not obviously address."
+}

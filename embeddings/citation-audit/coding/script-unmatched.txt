@@ -1,0 +1,38 @@
+A W003 critique p 1 NOT-FOUND | The common approach to calculate words associations for bias measurement is by adopting wo
+A W005 mention p 3 NOT-FOUND | This word embedding work has even extended to multilingual work on gender-marking (Gonen e
+A W009 mention p 2 ok-spans-pages | The second direction is to address biases in monolingual embeddings of languages other tha
+A W019 finding p 2 NOT-FOUND | For example, statistical gender biases are rampant in word embeddings (Jurgens et al., 201
+A W035 mention p 1 NOT-FOUND | Various measures have been proposed to quantify such biases in word embeddings (Ethayarajh
+A W042 finding p 4 NOT-FOUND | Only McCurdy and Serbetçi (2017); Zhou et al. (2019) examine the bias in word embeddings o
+A W042 mention p 5 NOT-FOUND | However, our results, together with those of (Sheng et al., 2019; Kurita et al., 2019; Zho
+A W043 mention p 9 NOT-FOUND | Work on fairness in NLP has expanded to different applications and domains including coref
+A W086 critique p 4 NOT-FOUND | Zhou et al. (2019) and Gonen et al. (2019) develop 2 different detection and mitigation te
+A W093 mention p 2 NOT-FOUND | For instance, research by (Bolukbasi et al., 2016; Zhao et al., 2018; Zhou et al., 2019) f
+A W097 mention p 301 NOT-FOUND | For instance, research by (Bolukbasi et al., 2016; Zhao et al., 2018; Zhou et al., 2019) f
+A W100 finding p 133 NOT-FOUND | Having said that, we know that social biases based on gender, race, etc, transcend societi
+A W106 mention p 2 NOT-FOUND | Zmigrod et al. (2019) and Zhou et al. (2019) focus on the mitigation of stereotypes in gen
+A W110 mention p 2 NOT-FOUND | In many languages, including English and Spanish, gender bias is introduced when the mascu
+A W115 mention p 24 NOT-FOUND | Zhou et al. (2019) FR, ES MWEAT Male form vs female form of occupations Male vs. female te
+A W115 mention p 32 NOT-FOUND | Zhou et al. (2019) ES, FR - Both gender forms of occupations Only for mitigation
+A W115 mention p 46 NOT-FOUND | Zhou et al. (2019) ES Various FastText N/A Gender
+A W118 mention p 1 NOT-FOUND | Additional challenges arise when adapting existing bias metrics to gendered languages (Zho
+A W119 finding p 2 NOT-FOUND | However, gender bias is still present in Arabic word embeddings where, when projecting the
+A W121 mention p 2 ok-spans-pages | For instance, Zhou et al. (2019) investigated bias in bilingual embeddings and proposed an
+B W003 mention p 1 NOT-FOUND | The common approach to calculate words associations for bias measurement is by adopting wo
+B W005 mention p 3 NOT-FOUND | This word embedding work has even extended to multilingual work on gender-marking (Gonen e
+B W019 finding p 2 NOT-FOUND | For example, statistical gender biases are rampant in word embeddings (Jurgens et al., 201
+B W035 mention p 1 NOT-FOUND | Various measures have been proposed to quantify such biases in word embeddings (Ethayarajh
+B W042 finding p 4 NOT-FOUND | Only McCurdy and Serbetçi (2017); Zhou et al. (2019) examine the bias in word embeddings o
+B W042 mention p 5 NOT-FOUND | However, our results, together with those of (Sheng et al., 2019; Kurita et al., 2019; Zho
+B W043 mention p 9 NOT-FOUND | Work on fairness in NLP has expanded to different applications and domains including coref
+B W060 finding p 2 NOT-FOUND | Embeddings of gendered languages such as Spanish and French contain gender bias. Zhou et a
+B W086 critique p 3 NOT-FOUND | Zhou et al. (2019) and Gonen et al. (2019) develop 2 different detection and mitigation te
+B W093 mention p 2 NOT-FOUND | For instance, research by (Bolukbasi et al., 2016; Zhao et al., 2018; Zhou et al., 2019) f
+B W097 mention p 301 NOT-FOUND | For instance, research by (Bolukbasi et al., 2016; Zhao et al., 2018; Zhou et al., 2019) f
+B W100 finding p 133 NOT-FOUND | Having said that, we know that social biases based on gender, race, etc, transcend societi
+B W101 mention p 3 NOT-FOUND | Few recent works have explored the issue of social bias in languages such as Arabic, Itali
+B W106 mention p 2 NOT-FOUND | Zmigrod et al. (2019) and Zhou et al. (2019) focus on the mitigation of stereotypes in gen
+B W110 mention p 2 NOT-FOUND | In many languages, including English and Spanish, gender bias is introduced when the mascu
+B W118 mention p 1 NOT-FOUND | Additional challenges arise when adapting existing bias metrics to gendered languages (Zho
+B W119 finding p 2 NOT-FOUND | However, gender bias is still present in Arabic word embeddings where, when projecting the
+B W121 mention p 2 ok-spans-pages | For instance, Zhou et al. (2019) investigated bias in bilingual embeddings and proposed an

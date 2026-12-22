@@ -1,0 +1,23 @@
+{
+  "work_id": "W128",
+  "title_as_in_file": "Родна пристрасност у рачунарској обради језика: српски језик у контексту развоја великих модела за обраду светских језика",
+  "version_coded": "published",
+  "language": "sr",
+  "reference_entry": "Zhou, Pei, et al., „Examining gender bias in languages with grammatical gender”, in Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing, eds. S. Padó and R. Huang, Hong Kong: ACL, 2019, pp. 5276–5284. doi: 10.18653/v1/D19-1531.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 7,
+      "section": "3. Ублажавање рачунарске пристрасности",
+      "passage": "У језицима с морфолошки израженим родом реч неретко носи информације о роду референта, те истраживања родне пристрасности у енглеском језику нису директно применљива на ове језике (Zhou i dr. 2019: 5276).",
+      "passage_translation": "[In languages with morphologically expressed gender, a word not infrequently carries information about the gender of the referent, so research on gender bias in English is not directly applicable to these languages (Zhou et al. 2019: 5276).]",
+      "appendix_a_claim": "No single Appendix A row; the paper's general claim that methods for English do not transfer directly to languages with grammatical gender (cited to its first page)",
+      "appendix_b_issue": "§3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The point frames the call for a typologically adapted approach, but the work's own observations come from prompting YugoGPT in Serbian and use no embedding measure or number from the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The sentences after the citation (feminine occupation nouns grouping with female words should not count as bias; bias still exists but shows differently) carry no citation and are close to the paper's argument. The claim repeated is the paper's motivating premise rather than an experimental result, so `mention` is the alternative reading."
+}

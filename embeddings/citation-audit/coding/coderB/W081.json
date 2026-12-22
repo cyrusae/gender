@@ -1,0 +1,23 @@
+{
+  "work_id": "W081",
+  "title_as_in_file": "Undesirable Biases in NLP: Addressing Challenges of Measurement",
+  "version_coded": "preprint v4 (arXiv:2211.13709v4, 14 Jan 2024; carries the JAIR 79 (2024) 1-40 header)",
+  "language": "en",
+  "reference_entry": "",
+  "n_intext_citations": 0,
+  "codes": [
+    {
+      "code": "false_hit",
+      "page": 37,
+      "section": "References",
+      "passage": "No reference-list entry for Zhou et al. 2019 and no in-text citation. 'Zhou' occurs once in the file, as co-author 'Zhou, D.' in the Longpre et al. (2023) Flan collection entry (PDF p. 37); there is no occurrence of 'MWEAT', '1909.02224', 'D19-1531' or the title 'Examining gender bias in languages with grammatical gender'. The passages on grammatical gender (Section 4.2 Divergent Validity and Figure 2) cite Limisiewicz & Mareček (2022), not Zhou et al.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The candidate list gives a different title ('Undesirable biases in NLP: Averting a crisis of measurement', 2022) for the same arXiv ID, so the false hit applies to v4 only; an earlier version may cite the paper and was not available here."
+}

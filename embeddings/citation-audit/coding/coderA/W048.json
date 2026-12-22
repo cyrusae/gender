@@ -1,0 +1,23 @@
+{
+  "work_id": "W048",
+  "title_as_in_file": "Pretty Princess vs. Successful Leader: Gender Roles in Greeting Card Messages",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "[61] P. Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In EMNLP/IJCNLP.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "2 Related Work (Quantify Gender Bias)",
+      "passage": "Researchers [19, 61] have been widely using Word Embedding Association Test (WEAT) scores [5] to quantify gender bias.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Cited as an example of work using WEAT; the WEAT the paper itself runs is attributed to Caliskan et al. [5]."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Uses ordinary WEAT on English GloVe embeddings with attribute words credited to Caliskan et al. [5]; no use of MWEAT, the word lists or the mitigations."
+}

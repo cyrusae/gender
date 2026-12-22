@@ -1,0 +1,23 @@
+{
+  "work_id": "W093",
+  "title_as_in_file": "Layered Bias: Interpreting Bias in Pretrained Large Language Models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2.1 Bias in Natural Language Processing",
+      "passage": "For instance, research by (Bolukbasi et al., 2016; Zhao et al., 2018; Zhou et al., 2019) focuses on gender-occupation biases.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The flow text interleaves two columns at this passage; words from the neighbouring column were left out when joining lines. The work evaluates English LLMs with StereoSet, CrowS-Pairs and occupational prompts and uses nothing from Zhou et al."
+}

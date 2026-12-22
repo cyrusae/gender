@@ -1,0 +1,23 @@
+{
+  "work_id": "W098",
+  "title_as_in_file": "Sesgos de género en la Inteligencia Artificial: El Estado de derecho frente a la discriminación algorítmica por razón de sexo",
+  "version_coded": "published",
+  "language": "es",
+  "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K., Chen, M., Cotterell, R., Chang, K-W. (2019). “Examining Gender Bias in Languages with Grammatical Gender”, en Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Hong Kong, China. Association for Computational Linguistics. (pp. 5276–5284). https://aclanthology.org/D19-1531/. Fecha de consulta: 08/09/2023.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 6,
+      "section": "2. Sesgos algorítmicos de género: qué son y por qué se producen",
+      "passage": "Este sesgo opera también para otras profesiones, así, por ejemplo, al traducir del inglés la palabra lawyer, esta tiende a identificarse antes con el sustantivo masculino abogado que con abogada (Zhou et al., 2019).",
+      "passage_translation": "[This bias also operates for other professions; thus, for example, when translating the word lawyer from English, it tends to be identified with the masculine noun abogado sooner than with abogada (Zhou et al., 2019).]",
+      "appendix_a_claim": "No exact row; closest are the Table 2 word pair, Original ES values (F-MRR / M-MRR), i.e. English occupation words lie closer to the masculine Spanish form.",
+      "appendix_b_issue": "B6",
+      "depends": "no",
+      "depends_reason": "The lawyer/abogado result is one illustration alongside the article's own ChatGPT nurse/doctor example; its conclusions are legal and regulatory and do not rest on the size or test of this result."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The article presents the result as a translation outcome; the citation supports a single example, and no metric, list or mitigation is used."
+}

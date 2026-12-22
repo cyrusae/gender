@@ -1,0 +1,67 @@
+{
+  "work_id": "W090",
+  "title_as_in_file": "Fairness in Language Models Beyond English: Gaps and Challenges",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "3.1 Grammatically Gendered Languages",
+      "passage": "Zhou et al. (2019) examines bias from the view of grammatically gendered languages by decomposing the gendered information of words in the embedding space into two components; i) semantic and ii) syntactic.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "3.1 Grammatically Gendered Languages",
+      "passage": "The proximity of female occupation words to the feminine side and male occupation words to the masculine side of the semantic gender direction suggests the presence of bias in these Spanish embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "Figure 1 word coordinates (10 words)",
+      "appendix_b_issue": "B7; B9; B13; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The work is a literature survey that reports this result in a summary paragraph and runs no experiment that uses it."
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "3.1 Grammatically Gendered Languages",
+      "passage": "Zhou et al. (2019) also demonstrates via experiments on bilingual embeddings that, post-alignment, masculinegendered words are closer to the English equivalent of the occupation words than feminine-gendered ones.",
+      "passage_translation": "",
+      "appendix_a_claim": "No Appendix A row; this is the target paper's Figure 2 / bilingual-embedding result (draft §2.1, §3.4)",
+      "appendix_b_issue": "B16",
+      "depends": "no",
+      "depends_reason": "The survey reports the result as one item in its overview of gendered languages; its recommendations do not rest on it."
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "3.1 Grammatically Gendered Languages",
+      "passage": "The paper also proposes bias mitigation methods and demonstrates that the quality of the embeddings is preserved via word-translation experiments.",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 2 translation P@1/P@5, Original; Table 2 translation, Shift Ori EN→ES / EN→FR",
+      "appendix_b_issue": "B15; B17",
+      "depends": "no",
+      "depends_reason": "The survey repeats only that quality is preserved, not that it improves, and immediately asks for downstream verification rather than building on it."
+    },
+    {
+      "code": "critique",
+      "page": 4,
+      "section": "3.1 Grammatically Gendered Languages",
+      "passage": "Nevertheless, the validity of these mitigation measures would need to be verified by testing them on downstream tasks.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Survey paper; all use of the target paper is in one paragraph of Section 3.1. 'masculinegendered' is as it appears in the text file (line-break hyphen lost in extraction)."
+}

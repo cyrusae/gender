@@ -1,0 +1,34 @@
+{
+  "work_id": "W099",
+  "title_as_in_file": "Sociodemographic Bias in Language Models: A Survey and Forward Path",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284. Association for Computational Linguistics.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 27,
+      "section": "Appendix A.2 List of papers surveyed (Gender Bias)",
+      "passage": "Gender Bias : (Sharma et al., 2022; Kaneko et al., 2022a; Stahl et al., 2022; Kaneko et al., 2023; Toro Isaza et al., 2023; Hada et al., 2023; Attanasio et al., 2023; Goldfarb-Tarrant et al., 2023; Lee et al., 2023; Gaut et al., 2020; Sun et al., 2019; Hamidi et al., 2018; Zhou et al., 2019; Savoldi et al., 2021; Sahlgren and Olsson, 2019; Ahn et al., 2022; Tal et al., 2022; Kaneko et al., 2022b; Field and Tsvetkov, 2020; Garimella et al., 2019; Escudé Font and Costa-jussà, 2019; Bhaskaran and Bhallamudi, 2019; McCurdy and Serbetci, 2020; Kaneko and Bollegala, 2019; Larson, 2017; Du et al., 2021; Bartl et al., 2020; Webster et al., 2021; Tan and Celis, 2019; Bolukbasi et al., 2016; Maudslay et al., 2019; Zhao et al., 2019; Rudinger et al., 2018; Lu et al., 2020)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 27,
+      "section": "Appendix A.2 List of papers surveyed (Distance based metrics (Q1))",
+      "passage": "Distance based metrics(Q1) : (Caliskan et al., 2017; Dev and Phillips, 2019; Zhao et al., 2017; Basta et al., 2019; Shen et al., 2018; Brunet et al., 2019b; May et al., 2019; Dev et al., 2021; Zhou et al., 2019; Pujari et al., 2020; Sutton et al., 2018;",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Both citations are entries in appendix lists of surveyed papers; the second files the paper under distance-based metrics without describing MWEAT, and the second passage is cut mid-list. The main text cites only Zhou et al. 2023a and 2023b, which are different papers."
+}

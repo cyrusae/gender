@@ -1,0 +1,34 @@
+{
+  "work_id": "W078",
+  "title_as_in_file": "Theories of “Gender” in NLP Bias Research",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "[55] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In EMNLP-IJCNLP 2019 - 2019 Conference on Empirical Methods in Natural Language Processing and 9th International Joint Conference on Natural Language Processing, Proceedings of the Conference. Association for Computational Linguistics, Hong Kong, 5276–5284. arXiv:1909.02224 http://arxiv.org/abs/1909.02224",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 7,
+      "section": "4.1 Cisnormativity",
+      "passage": "The assumption of binarity becomes a standard: some authors explain that “for gender in semantics, we follow the literature and address only binary gender” [55]. This culture of internal citation, discussed in [2], reinforces the lack of engagement with the theory of gender even in research that is about gender.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 26,
+      "section": "Appendix A, Full Bibliography of Surveyed Papers",
+      "passage": "[174] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In EMNLP-IJCNLP 2019 - 2019 Conference on Empirical Methods in Natural Language Processing and 9th International Joint Conference on Natural Language Processing, Proceedings of the Conference. Association for Computational Linguistics, Hong Kong, 5276–5284. arXiv:1909.02224 http://arxiv.org/abs/1909.02224",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The critique concerns the paper's binary-gender framing, not its metric or results. The paper is also one of the 176 surveyed works, listed as [174] in the separately numbered Appendix A bibliography (coded mention; not counted as an in-text citation); section 4.2 describes 'developing methods to calculate gender bias in languages with grammatical gender' without a citation marker."
+}

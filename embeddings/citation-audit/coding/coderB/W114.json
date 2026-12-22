@@ -1,0 +1,23 @@
+{
+ "work_id": "W114",
+ "title_as_in_file": "Violencias de género digitales. Una propuesta desde la arquitectura de los entornos digitales y la lingüística forense",
+ "version_coded": "published",
+ "language": "es (with full English version in the same PDF)",
+ "reference_entry": "Zhou, Pei; Shi, Weijia; Zhao, Jieyu; Huang, KuanHao; Chen, Muhao; Cotterell, Ryan y Chang, Kai-Wei (2019). «Examining Gender Bias in Languages with Grammatical Gender». En: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Hong Kong: Association for Computational Linguistics. doi: 10.48550/arXiv.1909.02224",
+ "n_intext_citations": 0,
+ "codes": [
+  {
+   "code": "mention",
+   "page": 18,
+   "section": "Bibliografía",
+   "passage": "Zhou, Pei; Shi, Weijia; Zhao, Jieyu; Huang, KuanHao; Chen, Muhao; Cotterell, Ryan y Chang, Kai-Wei (2019). «Examining Gender Bias in Languages with Grammatical Gender». En: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Hong Kong: Association for Computational Linguistics. doi: 10.48550/arXiv.1909.02224",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": ""
+  }
+ ],
+ "file_problem": "",
+ "notes": "Borderline for the code scheme: the work does list the paper in its bibliography, but there is no in-text passage, so 'mention' could not be supported. The author may prefer to count it as 'reference list only' rather than as a false hit. Ruling 2026-12-21 (Cyrus): a work that lists the paper in its bibliography but never cites it in the text is coded `mention` and flagged BIBLIOGRAPHY ONLY. This coder's original code was `false_hit`. Original false_hit explanation: Reference-list entry only, never cited in the text. 'Zhou' occurs exactly twice in the file: in the Spanish bibliography (PDF p. 18) and in the English bibliography (PDF p. 35). Both language versions of the body were read; there is no in-text citation of Zhou et al., and no mention of MWEAT, word embeddings, grammatical gender, the word lists or the mitigations."
+}

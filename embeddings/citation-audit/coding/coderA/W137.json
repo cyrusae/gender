@@ -1,0 +1,45 @@
+{
+  "work_id": "W137",
+  "title_as_in_file": "Gender Bias in Greek Pronoun Resolution: Evaluating Multilingual and Language-Specific LLMs",
+  "version_coded": "LNCS-format manuscript without publisher footer or DOI (probably author version)",
+  "language": "en",
+  "reference_entry": "21. Zhou, P., Shi, W., Zhao, J., Huang, K.H., Chen, M., Cotterell, R., Chang, K.W.: Examining gender bias in languages with grammatical gender. In: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP). pp. 5276–5284. Association for Computational Linguistics, Hong Kong, China (Nov 2019). https://doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work (Morphologically Rich Languages)",
+      "passage": "Critical methodological advances for grammatical gender languages come from Zhou et al. [21], who distinguished semantic gender direction (social bias) from grammatical gender direction (linguistic feature) for Spanish and French.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "6 Discussion (Why the Trade-off ?)",
+      "passage": "This finding aligns with observations from morphologically-rich languages: Bartl et al. [2] showed that language-specific models can amplify cultural biases encoded in agreement patterns, while Zhou et al. [21] demonstrated that grammatical gender systems interact complexly with social stereotypes.",
+      "passage_translation": "",
+      "appendix_a_claim": "No single row matches this general restatement; nearest are cos(semantic, grammatical direction), ES (§2.1) and Table 1 ES/FR MWEAT, Original",
+      "appendix_b_issue": "B9; B13; B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The citation is offered as agreement with the work's own result; its conclusions rest on its own LLM responses to 906 Greek sentence pairs, not on any number or method from Zhou et al."
+    },
+    {
+      "code": "mention",
+      "page": 10,
+      "section": "7 Conclusion",
+      "passage": "Our epicene noun dataset provides a replicable methodology for morphologically-rich languages [21,2].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The semantic/grammatical direction separation is described but not used; the work measures pronoun-resolution answers from LLMs. No use of MWEAT, the paper's lists or its mitigations was found."
+}

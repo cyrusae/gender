@@ -1,0 +1,23 @@
+{
+  "work_id": "W050",
+  "title_as_in_file": "SWEAT: Scoring Polarization of Topics across Different Corpora",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "7 Related Work",
+      "passage": "Indeed recently, Zhou et al. (2019) extended WEAT to have specific support for gendered languages (where different terms can have male and female counterparts).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "SWEAT is a separate extension of Caliskan et al.'s WEAT (one topic wordset, two aligned corpora), not an adaptation of MWEAT. No use of MWEAT, the paper's lists or its mitigations was found."
+}

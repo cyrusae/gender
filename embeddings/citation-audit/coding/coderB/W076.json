@@ -1,0 +1,23 @@
+{
+  "work_id": "W076",
+  "title_as_in_file": "Survey: Bias in NLP",
+  "version_coded": "survey manuscript; the file carries no venue marking",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and KaiWei Chang. 2019. Examining gender bias in languages with grammatical gender. CoRR, abs/1909.02224.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "7 Multilingual Bias Detection",
+      "passage": "Few recent works have explored the issue of social bias in languages such as Arabic, Italian, Spanish, French, and Korean ((Lauscher et al., 2020; Sanguinetti et al., 2020; Zhou et al., 2019; Kurpicz-Briki, 2020; Moon et al., 2020)).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Single in-text citation, in a group of five, stating that the topic has been explored without reporting a result. WEAT is described from Caliskan et al. (2017); MWEAT is not mentioned."
+}

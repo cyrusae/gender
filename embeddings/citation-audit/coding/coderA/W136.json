@@ -1,0 +1,45 @@
+{
+  "work_id": "W136",
+  "title_as_in_file": "GENDER MASALALARI KOMPYUTER LINGVISTIKASIDA: O‘ZBEK TILI UCHUN MUAMMOLAR VA YONDASHUVLAR",
+  "version_coded": "published",
+  "language": "uz",
+  "reference_entry": "9. Zhou P., Shi W., Zhao J., Huang K.-H., Chen M., Cotterell R., Chang K.-W. Examining Gender Bias in Languages with Grammatical Gender // Proceedings of EMNLPIJCNLP 2019. – P. 5276–5284.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "KIRISH (Introduction)",
+      "passage": "Mavzuning dolzarbligi shundaki, mazkur tadqiqotlarning aksariyati ingliz tiliga, qisman grammatik gender mavjud tillarga bag‘ishlangan [8; 9].",
+      "passage_translation": "[The relevance of the topic is that most of these studies are devoted to English, and partly to languages that have grammatical gender [8; 9].]",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background statement about which languages have been studied."
+    },
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "ADABIYOTLAR TAHLILI VA METODOLOGIYA (Literature review and methodology)",
+      "passage": "Grammatik gender mavjud tillarda tarafkashlikning o‘ziga xosligi P. Zhou va hammualliflar ishida tahlil qilingan [9].",
+      "passage_translation": "[The specific character of bias in languages that have grammatical gender is analysed in the work of P. Zhou and co-authors [9].]",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "States the topic of the paper without repeating a result."
+    },
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "TADQIQOT NATIJALARI VA ULARNING MUHOKAMASI (Results and discussion), O‘zbek tili uchun o‘ziga xos muammolar",
+      "passage": "Rus tilida moslashuv shakllari qo‘shimcha signal berib, modelga genderni aniqlashga yordam bersa [9], o‘zbek tilida bunday signal kamroq, shu sababli koreferensiyani aniqlash va gender haqida xulosa chiqarish uchun kengroq kontekst zarur bo‘ladi.",
+      "passage_translation": "[Whereas in Russian agreement forms give an additional signal and help the model determine gender [9], in Uzbek there is less such signal, and therefore a wider context is needed for coreference resolution and for drawing conclusions about gender.]",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "The cited statement concerns Russian agreement forms, which is not a result of the target paper (Spanish and French), so it is not coded finding."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The third citation attaches [9] to a claim about Russian agreement forms that matches no Appendix A claim. The proposed evaluation is template-based (Winogender/WinoBias style) and does not use MWEAT, the lists or the mitigations."
+}

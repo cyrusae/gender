@@ -1,0 +1,23 @@
+{
+  "work_id": "W024e",
+  "title_as_in_file": "Towards Controllable Biases in Language Generation",
+  "version_coded": "preprint v1 (arXiv:2005.00268v1)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5279–5287.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "As such, there is an increasing repository of work dedicated to fairness in natural language processing (NLP) (e.g., debiasing static embeddings (Bolukbasi et al., 2016; Zhao et al., 2018b), debiasing contextualized embeddings (Zhao et al., 2019; Kurita et al., 2019), extending bias analyses to multiple demographic groups (Manzini et al., 2019), and debiasing across languages (Zhou et al., 2019; Zmigrod et al., 2019)).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background citation in a list of fairness work; no result, metric, list or mitigation is used."
+    }
+  ],
+  "file_problem": "",
+  "notes": ""
+}

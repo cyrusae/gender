@@ -1,0 +1,23 @@
+{
+  "work_id": "W059",
+  "title_as_in_file": "Analyzing Gender Representation in Multilingual Models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work (Gender Representation in Multilingual Models)",
+      "passage": "Some work has been done on identifying and mitigating gender bias in languages other than English (Zhou et al., 2019; Bartl et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Gender subspaces are learned with INLP on mBERT biography representations, not from the paper's directions, lists or mitigations."
+}

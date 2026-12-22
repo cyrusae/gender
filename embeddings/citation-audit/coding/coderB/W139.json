@@ -1,0 +1,67 @@
+{
+  "work_id": "W139",
+  "title_as_in_file": "Is She Even Relevant? When BERT Ignores Explicit Gender Cues",
+  "version_coded": "preprint v1 (arXiv:2605.07622v1, 8 May 2026)",
+  "language": "en",
+  "reference_entry": "Zhou, Pei, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang (2019), Examining gender bias in languages with grammatical gender, in Inui, Kentaro, Jing Jiang, Vincent Ng, and Xiaojun Wan, editors, Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), Association for Computational Linguistics, Hong Kong, China, pp. 5276–5284. https://aclanthology.org/D19-1531/.",
+  "n_intext_citations": 6,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "2. Related Work (Multilingual Bias and Grammatical Gender)",
+      "passage": "Several studies have noted that gender bias research in NLP is heavily skewed toward English (Zhou et al. 2019, Gonen et al. 2019, Savoldi et al. 2025).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "2. Related Work (Multilingual Bias and Grammatical Gender)",
+      "passage": "Zhou et al. (2019) tried to tackle these challenges by separating semantic gender from grammatical gender through the construction of two gender directions in the embedding space; a semantic and a grammatical gender direction. They determined grammatical gender by a collection of (grammatically) male and female nouns (such as water and table), and semantic gender by a collection of gender definition words (such as man and woman).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 5,
+      "section": "2. Related Work (Multilingual Bias and Grammatical Gender)",
+      "passage": "Zhou et al. (2019) conclude that asymmetric projections of occupation terms on the semantic gender direction occur, whereas symmetric projections on the grammatical gender direction are symmetric with regard to the origin point. Female occupation words lean more towards the female side than male occupation words do towards the male side along the semantic gender direction, which demonstrates how the embeddings include different information for the two genders.",
+      "passage_translation": "",
+      "appendix_a_claim": "Figure 1 word coordinates (10 words): the feminine-further asymmetry on the semantic direction (no number repeated)",
+      "appendix_b_issue": "§3.1 zero point; B7; B13",
+      "depends": "no",
+      "depends_reason": "The result is summarised as related work; this study's own conclusions come from SVM projections of a Dutch BERT model it trained itself."
+    },
+    {
+      "code": "critique",
+      "page": 20,
+      "section": "Limitations",
+      "passage": "Zhou et al. (2019) address this by constructing two orthogonal subspaces: one encoding grammatical gender and the other semantic gender. This separation enables more precise analysis of what kind of gender signal is present in each embedding. However, their approach is not directly transferable to Dutch. Unlike languages such as Spanish or French, Dutch does not apply systematic gender marking to inanimate nouns. Zhou et al. (2019) specifically use these inanimate nouns to create the grammatical gender subspace, since these are different only in their gendered marking and not structurally in other semantics.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B13",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 21,
+      "section": "Limitations",
+      "passage": "Such a decomposition would offer an alternative, or complement, to the dual-subspace approach of Zhou et al. (2019), and would be particularly valuable for a language like Dutch, where morphological and semantic gender are difficult to isolate.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The critique is a limit on transfer to Dutch, not an objection to the results, and its passage holds two of the six citations. A grammatical gender axis built from nonce words is proposed only as future work (PDF page 21), so no method code was given."
+}

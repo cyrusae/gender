@@ -1,0 +1,23 @@
+{
+  "work_id": "W026",
+  "title_as_in_file": "Unmasking Contextual Stereotypes: Measuring and Mitigating BERT’s Gender Bias",
+  "version_coded": "published (arXiv copy with the GeBNLP 2020 proceedings footer)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. arXiv preprint arXiv:1909.02224.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 1,
+      "section": "1 Introduction (Research Questions)",
+      "passage": "whether a method that we successfully apply to assess gender bias in English is portable to a language with rich morphology and gender marking such as German, since such languages have proven challenging to existing methods (Gonen et al., 2019; Zmigrod et al., 2019; Zhou et al., 2019) (RQ4).",
+      "passage_translation": "",
+      "appendix_a_claim": "no Appendix A row; general claim that existing bias methods meet difficulty in gender-marking languages",
+      "appendix_b_issue": "none identified",
+      "depends": "no",
+      "depends_reason": "The citation motivates RQ4, but the answer to RQ4 comes from the work's own masked-language-model association scores on German BERT."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The finding code is borderline with mention: the clause states a general premise, not a numbered result. On page 3 a sentence begins \"(2019) propose to use CDA\" with the author name missing; the context (CDA for gender-marking languages) points to Zmigrod et al., so it is not counted as a citation of Zhou et al."
+}

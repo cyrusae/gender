@@ -1,0 +1,45 @@
+{
+  "work_id": "W018",
+  "title_as_in_file": "Language (Technology) is Power: A Critical Survey of “Bias” in NLP",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical genders. In Proceedings of Empirical Methods in Natural Language Processing (EMNLP), pages 5279–5287, Hong Kong, China.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 4,
+      "section": "3.1 Motivations",
+      "passage": "“It is essential to quantify and mitigate gender bias in these embeddings to avoid them from affecting downstream applications.” —Zhou et al. (2019) “[I]f the systems show discriminatory behaviors in the interactions, the user experience will be adversely affected.” —Liu et al. (2019) These examples leave unstated what “problematic biases” or non-ideal user experiences might look like, how the system behaviors might result in these things, and who the relevant stakeholders or users might be.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "critique",
+      "page": 22,
+      "section": "A.2 Full categorization: Motivations (Vague/unstated)",
+      "passage": "Vague/unstated Rudinger et al. (2018); Webster et al. (2018); Dinan et al. (2019); Florez (2019); Jumelet et al. (2019); Lauscher et al. (2019); Liang et al. (2019); Maudslay et al. (2019); May et al. (2019); Prates et al. (2019); Prost et al. (2019); Qian et al. (2019); Swinger et al. (2019); Zhao et al. (2019); Zhou et al. (2019);",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 23,
+      "section": "B Full categorization: Techniques (Stereotyping)",
+      "passage": "Sedoc and Ungar (2019); Stanovsky et al. (2019); Tan and Celis (2019); Zhao et al. (2019); Zhou et al. (2019);",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Both critique entries concern the paper's stated motivation (quoted as an example, then categorised as 'Vague/unstated'), not its methods or results. The survey's general criticisms of all 146 papers (e.g. techniques poorly matched to motivations) also cover it as a member of the set but do not name it, so they are not coded."
+}

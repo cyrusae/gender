@@ -1,0 +1,23 @@
+{
+ "work_id": "W114",
+ "title_as_in_file": "Violencias de género digitales. Una propuesta desde la arquitectura de los entornos digitales y la lingüística forense / Digital Gender Violence. A Proposal from the Architecture of Digital Environments and Forensic Linguistics",
+ "version_coded": "published",
+ "language": "es (file also contains the full English version)",
+ "reference_entry": "Zhou, Pei; Shi, Weijia; Zhao, Jieyu; Huang, KuanHao; Chen, Muhao; Cotterell, Ryan y Chang, Kai-Wei (2019). «Examining Gender Bias in Languages with Grammatical Gender». En: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Hong Kong: Association for Computational Linguistics. doi: 10.48550/arXiv.1909.02224",
+ "n_intext_citations": 0,
+ "codes": [
+  {
+   "code": "mention",
+   "page": 18,
+   "section": "Bibliografía (Spanish version); repeated in Bibliography, PDF page 35 (English version)",
+   "passage": "Zhou, Pei; Shi, Weijia; Zhao, Jieyu; Huang, KuanHao; Chen, Muhao; Cotterell, Ryan y Chang, Kai-Wei (2019). «Examining Gender Bias in Languages with Grammatical Gender». En: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Hong Kong: Association for Computational Linguistics. doi: 10.48550/arXiv.1909.02224",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "The paper is listed in the bibliography but nothing in the text refers to it."
+  }
+ ],
+ "file_problem": "",
+ "notes": "Borderline for the codebook: the bibliography does list Zhou et al. (2019), so the index record is accurate, but the text never cites it; coded false_hit because no in-text passage exists to support mention. Ruling 2026-12-21 (Cyrus): a work that lists the paper in its bibliography but never cites it in the text is coded `mention` and flagged BIBLIOGRAPHY ONLY. This coder's original code was `false_hit`. Original false_hit explanation: Reference-list entry only, with no in-text citation. Checked: both language versions of the article were read in full (body, footnotes, figure); 'Zhou' occurs only in the two bibliography entries (PDF pages 18 and 35) in both text extractions; no occurrence of MWEAT, WEAT, word embeddings, debiasing or grammatical gender outside those entries."
+}

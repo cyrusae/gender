@@ -1,0 +1,23 @@
+{
+  "work_id": "W135",
+  "title_as_in_file": "From Large Language Models to Multimodal Intelligence: Bridging AI and Cognitive Science",
+  "version_coded": "preprint v1 (Research Square, rs-8922724/v1)",
+  "language": "en",
+  "reference_entry": "Zhou P, Shi W, Zhao J, et al (2019) Examining gender bias in languages with grammatical gender. In: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Association for Computational Linguistics, Hong Kong, China, pp 5276–5284, https://doi.org/10.18653/v1/D19-1531, URL https://aclanthology.org/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "2.1.1 Modal Isomorphism",
+      "passage": "Cross-modal alignment has also been observed in speech and written language (Chung et al. 2018), color perceptual encoding (Abdou et al. 2021), and grammatical gender biases (Charlesworth et al. 2021; Zhou et al. 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "No matching Appendix A row; the sentence credits the paper with observing cross-modal alignment in grammatical gender biases, which is not among its listed claims (its alignment is between text embeddings of two languages).",
+      "appendix_b_issue": "none directly; B3 is the nearest (what cross-lingual alignment does and does not change)",
+      "depends": "no",
+      "depends_reason": "The citation is one of several examples offered for the review's argument that language representations are near-isomorphic to the world; that argument rests mainly on Søgaard (2023), Abdou et al. (2021) and Gurnee and Tegmark (2024), and no number or method from the paper is used."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Whole text read; no use of MWEAT, the word lists or the mitigations. The result attributed to the paper (cross-modal alignment) does not correspond to anything in the draft's summary of it, so the author may want to look at this wording."
+}

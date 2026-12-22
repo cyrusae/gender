@@ -1,0 +1,34 @@
+{
+  "work_id": "W091",
+  "title_as_in_file": "Formalisation of the word-formation meaning in language data resources",
+  "version_coded": "thesis proposal",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "4.2 Features of word-formation meanings",
+      "passage": "As such, these models may suffer from biases inherited from the training corpora, e.g., Zhou et al. (2019) find out gender bias in distributional models of English and Spanish.",
+      "passage_translation": "",
+      "appendix_a_claim": "general claim that the embeddings show gender bias (closest row: Table 1 ES MWEAT, Original)",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "It is a one-sentence caveat about distributional semantics; the proposal's own experiments do not measure or correct gender bias in embeddings."
+    },
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "4.2 Features of word-formation meanings",
+      "passage": "However, at the same time, they got an interesting observation that word embeddings of lexemes conveying female social gender in English (e.g., nurse) are closer to the female social gender (e.g., enfemera ‘nurse’) than to the male counterpart (e.g., enfemero ‘male nurse’) in Spanish.",
+      "passage_translation": "",
+      "appendix_a_claim": "no Appendix A row; cross-lingual comparison of the two gender forms with the English translation (draft Section 2.1, original Figure 2)",
+      "appendix_b_issue": "none identified",
+      "depends": "no",
+      "depends_reason": "The observation is reported as an aside; the proposal's cross-lingual work uses machine translation and dictionaries, not English-Spanish embedding distances."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Second finding: the draft summarises the original as finding masculine forms closer to the English word, and its Section 3.4 reports this for 54 of 58 pairs, so this work's wording for \"nurse\" is worth checking against the original text. The spellings \"enfemera\" and \"enfemero\" are as printed."
+}

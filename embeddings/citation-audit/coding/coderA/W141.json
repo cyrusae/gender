@@ -1,0 +1,23 @@
+{
+  "work_id": "W141",
+  "title_as_in_file": "Unbiasing Greek: In-Context Learning Strategies for Gender Bias Identification and Mitigation for Legal Documents and Job Ads",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "3. Zhou, P.; Shi, W.; Zhao, J.; Huang, K.-H.; Chen, M.; Cotterell, R.; Chang, K.-W. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP); Association for Computational Linguistics: Stroudsburg, PA, USA, 2019; pp. 5275–5283. [CrossRef]",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "1. Introduction",
+      "passage": "In recent decades, a growing body of scholarship in linguistics, sociology, and computational social science has documented how androcentric language pervades institutional writing: job advertisements that implicitly address male candidates, legal documents that grammatically render women invisible, and administrative texts that treat masculinity as the unmarked default of the human [1–3].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Group citation [1–3] for a general background statement about institutional writing, which is not a specific result of the target paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Cited only inside the range [1–3]; the surrounding claim is about job advertisements, legal and administrative texts, which the target paper does not study. The later discussion of grammatical versus social gender in Greek (PDF page 26) carries no citation and concerns LLM error analysis, not embedding directions, so it is not coded method."
+}

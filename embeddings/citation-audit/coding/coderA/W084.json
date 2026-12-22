@@ -1,0 +1,23 @@
+{
+  "work_id": "W084",
+  "title_as_in_file": "A Rewriting Approach for Gender Inclusivity in Portuguese",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. arXiv preprint arXiv:1909.02224.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Although the lack of gender inclusion in NLP datasets is a multilingual problem (Zhou et al., 2019), most efforts being made towards the processing of gender-neutral language are focused on Germanic languages (Vanmassenhove et al., 2021; Sun et al., 2021; Amrhein et al., 2023).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Coded mention rather than finding because the supported statement is about gender inclusion in datasets, which the target paper does not measure (it measures bias in embeddings)."
+}

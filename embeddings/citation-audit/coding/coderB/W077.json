@@ -1,0 +1,23 @@
+{
+  "work_id": "W077",
+  "title_as_in_file": "The SAME score: Improved cosine based bias score for word embeddings",
+  "version_coded": "preprint v3 (arXiv:2203.14603v3, 12 Sep 2024)",
+  "language": "en",
+  "reference_entry": "",
+  "n_intext_citations": 0,
+  "codes": [
+    {
+      "code": "false_hit",
+      "page": 11,
+      "section": "References (whole document checked)",
+      "passage": "No reference-list entry: the 21 numbered references on PDF page 11 do not include Zhou et al. 2019. No occurrence of 'Zhou', 'MWEAT', 'Cotterell', '1909.02224', 'grammatical gender' or 'gendered language' in either text file, and the full text was read without finding a mention of the paper, its lists or its mitigations.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is arXiv v3, which says an earlier draft is on arXiv as 2111.07864; an earlier version may be what the citation index recorded, which was not checked."
+}

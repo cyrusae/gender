@@ -1,0 +1,23 @@
+{
+  "work_id": "W019",
+  "title_as_in_file": "Multi-Dimensional Gender Bias Classification",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5275–5283, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "For example, statistical gender biases are rampant in word embeddings (Jurgens et al., 2012; Bolukbasi et al., 2016; Caliskan et al., 2017; Garg et al., 2018; Zhao et al., 2018b; Basta et al., 2019; Chaloner and Maldonado, 2019; Du et al., 2019; Ethayarajh et al., 2019; Gonen and Goldberg, 2019; Kaneko and Bollegala, 2019; Kurita et al., 2019; Zhao et al., 2019; Wang et al., 2020)—including multilingual ones (Escudé Font and Costa-jussà, 2019; Gonen et al., 2019; Zhou et al., 2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, Original; Table 1 FR MWEAT, Original (general claim that non-English/bilingual embeddings are biased; no number repeated)",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The claim is one item in a related-work citation list; the work's results come from Transformer gender classifiers trained on English text, with no embedding bias measure."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The sentence runs across the two columns of PDF page 2, so its second half (from 'Ethayarajh') appears earlier in the text file than its first half. The word lists used in Section 6.1 are attributed to Zhao et al. 2018b, 2019 and Hoyle et al. 2019, not to Zhou et al."
+}

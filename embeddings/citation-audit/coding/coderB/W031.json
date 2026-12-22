@@ -1,0 +1,23 @@
+{
+  "work_id": "W031",
+  "title_as_in_file": "A little bird told me your gender: Gender inferences in social media",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou, Pei, Shi, Weijia, Zhao, Jieyu, Huang, Kuan-Hao, Chen, Muhao, Cotterell, Ryan, et al. (2019). Examining gender bias in languages with grammatical gender (pp. 5279–5287). https://doi.org/10.18653/v1/D19-1531.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 7,
+      "section": "5.1. Gender bias may propagate in social media",
+      "passage": "The same gender biases have been shown in natural language processing (Sun et al., 2019; Zhou et al., 2019), another method used to support gender classifiers (Campa, Davis & Gonzalez, 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "No single Appendix A row; generic claim that gender bias is present in NLP (closest: Table 1 MWEAT, Original).",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The work's conclusions come from its own survey of 109 Twitter users and legal/social analysis; this citation is one supporting clause in the discussion."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The reference entry prints pages 5279–5287, whereas other works give 5276–5284. No use of MWEAT, the word lists or the mitigations was found."
+}

@@ -1,0 +1,67 @@
+{
+  "work_id": "W033",
+  "title_as_in_file": "An Overview of Fairness in Data – Illuminating the Bias in Data Pipeline",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 5,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Other than data bias, the techniques used to represent the data also pose a threat to NLP systems (Bolukbasi et al., 2016; Caliskan et al., 2017; Ethayarajh et al., 2019; Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "2.2 Fallacies in Word Representations (Representation bias in applications)",
+      "passage": "Embeddings of gendered languages such as Spanish and French contain gender bias. For English, Zhou et al. (2019) used the fastText monolingual embeddings pre-trained on Wikipedia corpora. For word translation, the bilingual embeddings ES-EN and FR-EN from MUSE aligns the fastText monolingual embeddings. The bias in bilingual embeddings is observed using MWEAT and mitigated using Shift EN method.",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES / FR MWEAT, Original (bias exists); Table 1 ES Shift-EN and FR EN variants (mitigation)",
+      "appendix_b_issue": "B1; B2; B4; B8; B10; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "This is a survey that summarises the paper in one bullet; its six recommendations are general and do not rest on the MWEAT or Shift-EN results."
+    },
+    {
+      "code": "mention",
+      "page": 7,
+      "section": "3.3 Bias in text representations, Table 3",
+      "passage": "Bias in bilingual embeddings ES-EN, FR-EN (Zhou et al., 2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 7,
+      "section": "3.3 Bias in text representations",
+      "passage": "Limitations of this models are noted in computational abilities (Hahn, 2020), multilingual embeddings produced by BERT (Singh et al., 2019), mBERT (Wu and Dredze, 2020), bilingual embeddings by MUSE (Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "3.4 Measuring and mitigating bias, Table 4",
+      "passage": "MWEAT – bias in MT (Zhou et al., 2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Survey: MWEAT and Shift-EN are described, not used, so no metric or mitigation code; Table 4 labels MWEAT 'bias in MT' and p4 names Shift-EN as the mitigation, neither of which matches the paper's main framing (embedding bias; Hybrid Ori). Table 3 cites the paper in the row 'Bias in bilingual embeddings' / 'ES-EN, FR-EN', and Table 4 cites it as the source of MWEAT."
+}

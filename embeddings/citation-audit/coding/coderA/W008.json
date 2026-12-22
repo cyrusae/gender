@@ -1,0 +1,23 @@
+{
+  "work_id": "W008",
+  "title_as_in_file": "AraWEAT: Multidimensional Analysis of Biases in Arabic Word Embeddings",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5279–5287.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 6,
+      "section": "4 Related Work",
+      "passage": "Zhou et al. (2019) focus on measuring bias in languages with grammatical gender.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Bias tests are WEAT (Caliskan et al.), ECT, BAT and KMeans++ on translated WEAT lists; grammatical gender is handled by including both gender forms when translating terms, not by MWEAT. No use of MWEAT, the paper's lists or its mitigations was found."
+}

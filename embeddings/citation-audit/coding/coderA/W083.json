@@ -1,0 +1,45 @@
+{
+  "work_id": "W083",
+  "title_as_in_file": "You Reap What You Sow: On the Challenges of Bias Evaluation Under Multilingual Settings",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5275–5283, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "3.4 Bias Measures are Anglo-centric",
+      "passage": "Despite the need for evaluating LLMs for a wide range of languages, bias benchmarks that cover non-English languages are rare (Zhou et al., 2019; Joshi et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "3.4 Bias Measures are Anglo-centric",
+      "passage": "For instance, many gender bias evaluations focus on Western professions, which are grammatically gendered in some languages (Chen et al., 2021; Zhou et al., 2019) or may not cover other prevalent occupations outside the U.S. (Escudé Font and Costa-jussà, 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "5.3 Acknowledging Differences",
+      "passage": "Moreover, the applicability of bias measures across various languages suggests the necessity for cross-linguistic metrics or measurements that can be extended to different languages or cultures (Zhou et al., 2019; Escudé Font and Costa-jussà, 2019; Malik et al., 2021).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Position paper with no experiments; MWEAT, the word lists and the mitigations are not named or used. The second citation could be read as grouping the paper with evaluations centred on Western professions, but the citation is attached to the clause about grammatically gendered professions, so it is coded mention, not critique."
+}

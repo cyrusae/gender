@@ -1,0 +1,23 @@
+{
+  "work_id": "W023",
+  "title_as_in_file": "Scalable Cross Lingual Pivots to Model Pronoun Gender for Translation",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, KuanHao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 7,
+      "section": "5 Improving Machine Translation with Classification Tags",
+      "passage": "This follows precedent set in Johnson et al. (2017) and Zhou et al. (2019) for controlling translations via tag-based annotations.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The citation credits Zhou et al. with controlling translations through tag-based annotations, which is not something the target paper does (it works on word embeddings); coded mention, not method, because nothing from the target paper is borrowed. No use of MWEAT, its word lists or its mitigations."
+}

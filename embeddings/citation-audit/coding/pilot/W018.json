@@ -1,0 +1,45 @@
+{
+  "work_id": "W018",
+  "title_as_in_file": "Language (Technology) is Power: A Critical Survey of “Bias” in NLP",
+  "version_coded": "published (ACL 2020 proceedings, pages 5454–5476)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical genders. In Proceedings of Empirical Methods in Natural Language Processing (EMNLP), pages 5279–5287, Hong Kong, China.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 4,
+      "section": "3.1 Motivations (paragraph \"Papers’ motivations confate allocational and representational harms.\")",
+      "passage": "Many of these papers use the imagined downstream effects to justify focusing on particular system behaviors, even when the downstream effects are not measured. Papers on “bias” in embedding spaces are especially likely to do this because embeddings are often used as input to other systems: [...] “It is essential to quantify and mitigate gender bias in these embeddings to avoid them from affecting downstream applications.” —Zhou et al. (2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 22,
+      "section": "A.2 Full categorization: Motivations (Vague/unstated)",
+      "passage": "Vague/unstated Rudinger et al. (2018); Webster et al. (2018); Dinan et al. (2019); Florez (2019); Jumelet et al. (2019); Lauscher et al. (2019); Liang et al. (2019); Maudslay et al. (2019); May et al. (2019); Prates et al. (2019); Prost et al. (2019); Qian et al. (2019); Swinger et al. (2019); Zhao et al. (2019); Zhou et al. (2019); Ethayarajh (2020);",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 23,
+      "section": "B Full categorization: Techniques (Stereotyping, list continued from page 22)",
+      "passage": "Sedoc and Ungar (2019); Stanovsky et al. (2019); Tan and Celis (2019); Zhao et al. (2019); Zhou et al. (2019); Chopra et al. (2020);",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Zhou et al. is one of the 146 surveyed papers; the critique passage is about its stated motivation (downstream effects invoked but not measured), not about MWEAT, the word lists or the reported numbers, and the bracketed ellipsis marks an omitted Bolukbasi quote plus the page 3/4 break (framing sentence is on page 3, the Zhou quote on page 4). The two appendix lists classify its motivation as “Vague/unstated” and its technique as “Stereotyping”; coded as mention because they only categorise the paper. Text file drops the fi/ffi ligatures (e.g. “confate”); passages are copied as printed there."
+}

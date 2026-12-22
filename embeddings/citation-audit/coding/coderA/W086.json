@@ -1,0 +1,23 @@
+{
+  "work_id": "W086",
+  "title_as_in_file": "Bias assessment for experts in discrimination, not in computer science",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 4,
+      "section": "3.1 On the importance of the linguistic representation of bias",
+      "passage": "Zhou et al. (2019) and Gonen et al. (2019) develop 2 different detection and mitigation techniques for languages with grammatical gender that are applied as a post processing technique. Even if they are targeting more diverse biases and languages, these approaches add many technical barriers that require extensive machine learning knowledge from the person that applies these techniques. Therefore they fail to engage interactively with relevant expertise outside the field of computer science, and with domain experts from particular NLP applications.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Criticises the accessibility and framing of the techniques, not a numerical result or MWEAT's construction."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The passage starts on PDF p. 3 (\"Zhou et al.\") and continues at the top of p. 4. Figure 1's Spanish gender lists (hombre, chico, él, padre, hijo, masculino / mujer, chica, ella, madre, hija, femenino) were read from the page image and are not Zhou et al.'s attribute lists."
+}

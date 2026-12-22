@@ -1,0 +1,23 @@
+{
+  "work_id": "W089",
+  "title_as_in_file": "Evaluation Framework for Understanding Sensitive Attribute Association Bias in Latent Factor Recommendation Algorithms",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "[66] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Association for Computational Linguistics, Hong Kong, China, 5276–5284. https://doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "method",
+      "page": 6,
+      "section": "4.2.2 Bias Directions (SVC Vector Direction)",
+      "passage": "Our second approach computes the association bias vector using parameters from a linear support classification (SVC) model trained to predict the attribute. We draw inspiration for this technique from past NLP research that trained SVC models to predict grammatical gender in word embeddings [45, 66].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B9; B13",
+      "depends": "no",
+      "depends_reason": "The work borrows only the idea of taking a direction from a trained linear classifier, then trains and significance-tests its own SVC directions on podcast-user vectors, so the target paper's LDA/SVM discrepancy and noun lists do not enter its results."
+    }
+  ],
+  "file_problem": "",
+  "notes": "It describes the cited work as training SVC models, which matches the target paper's released code rather than its text (LDA, B9). Its EAA/GEAA/DEAA metrics are adapted from WEAT [15], with a signed difference between entity sets and no MWEAT-style absolute values, so no metric code."
+}

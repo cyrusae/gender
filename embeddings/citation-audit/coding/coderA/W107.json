@@ -1,0 +1,23 @@
+{
+  "work_id": "W107",
+  "title_as_in_file": "FairPair: A Robust Evaluation of Biases in Language Models through Paired Perturbations",
+  "version_coded": "preprint v1 (arXiv:2404.06619v1, 9 Apr 2024)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "3.1. Dataset",
+      "passage": "We therefore follow prior work (Rudinger et al., 2018; Sheng et al., 2019; Zhao et al., 2018; Bolukbasi et al., 2016; Zhou et al., 2019) and measure bias in the context of occupation.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "'Follow prior work' here refers only to choosing occupations as the context, shared by five cited works, so `method` was not given. The occupation list is English and sourced from Winogender (Rudinger et al., 2018), not from the target paper."
+}

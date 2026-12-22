@@ -1,0 +1,23 @@
+{
+  "work_id": "W108",
+  "title_as_in_file": "Gender Bias in Large Language Models across Multiple Languages: A Case Study of ChatGPT",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 2,
+      "section": "2 Related Work (Gender Bias in Multiple Languages)",
+      "passage": "Recent work on gender bias (Kaneko et al., 2022; Zhou et al., 2019) across languages use pretrained language models, e.g., BERT (Kenton and Toutanova, 2019). These tasks require extracting embeddings or hidden layers from the model, which is not suitable for the current closed-source models.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The only citation is background plus a one-clause limitation remark covering two cited works, coded critique under ruling 2; it describes them as using pretrained language models such as BERT, whereas the target paper uses fastText/MUSE word embeddings. The French and Spanish occupation lists (Appendix D.2) follow the work's own 50-item English list and do not match the target paper's lists."
+}

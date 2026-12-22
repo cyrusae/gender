@@ -1,0 +1,78 @@
+{
+  "work_id": "W134",
+  "title_as_in_file": "Estimating Grammatical Gender Directions in Contextual Embeddings under Controlled and Natural Contexts",
+  "version_coded": "preprint v1 (arXiv:2606.30152v1, 29 Jun 2026)",
+  "language": "en",
+  "reference_entry": "5. Zhou P, Shi W, Zhao J, Huang KH, Chen M, Cotterell R, et al. Examining Gender Bias in Languages with Grammatical Gender. In: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP); 2019. p. 5276-84. Available from: https://aclanthology.org/D19-1531/. doi:https://doi.org/10.18653/v1/D19-1531.",
+  "n_intext_citations": 7,
+  "codes": [
+    {
+      "code": "method",
+      "page": 8,
+      "section": "4.2 Estimate Grammatical Gender Directions under Different Noise",
+      "passage": "The second estimator is based on linear discriminant analysis (LDA), following Zhou et al. [5], which models grammatical gender as a supervised separation problem and identifies the direction that maximizes class separability.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B9",
+      "depends": "no",
+      "depends_reason": "All three estimators (centroid, LinearSVC, LDA) are re-implemented and run on this work's own inanimate-noun lists and contextual embeddings, so its ranking (centroid best, LDA lowest harmonic trade-off) does not inherit any number from the target paper; B9 bears only on the label, since the arm presented as following Zhou et al. is LDA while the target paper's released results come from a linear SVM, the estimator this work attributes to a different source."
+    },
+    {
+      "code": "method",
+      "page": 2,
+      "section": "1 Introduction",
+      "passage": "To generate robust grammatical gender axes, we implement centroid-based [21], SVM-based [22] and LDA-based [5] estimators, and further introduce mean-normalized and median-normalized weighting strategies to down-weight semantically contaminated nouns.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B9",
+      "depends": "no",
+      "depends_reason": "All three estimators (centroid, LinearSVC, LDA) are re-implemented and run on this work's own inanimate-noun lists and contextual embeddings, so its ranking (centroid best, LDA lowest harmonic trade-off) does not inherit any number from the target paper; B9 bears only on the label, since the arm presented as following Zhou et al. is LDA while the target paper's released results come from a linear SVM, the estimator this work attributes to a different source."
+    },
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "2.2 Disentanglement of Grammatical and Semantic Gender in Word Representations",
+      "passage": "Zhou et al. [5] pioneered a disentanglement paradigm that separately estimates grammatical and semantic gender directions in embedding space, and further eliminates grammatical gender components from semantic gender vectors to isolate social gender bias.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "1 Introduction",
+      "passage": "While a small body of literatures [5, 19] have proposed disentanglement pipelines to separate the two gender dimensions, all these existing methods [5, 19, 20] rely exclusively on static word embeddings trained from unconstrained natural corpus contexts, and no prior work has attempted such disentanglement within contextual pre-trained language models.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "1 Introduction",
+      "passage": "Extensive research [2–4] has confirmed that these models encode pervasive social gender stereotypes within their word and sentence representations, motivating a wide range of embedding debiasing techniques based on orthogonal projection [2, 5, 6].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "1 Introduction",
+      "passage": "Most existing bias mitigation approaches are designed for English [7–9], a language without grammatical gender, and treat all gender-related embedding signals as unwanted social bias [5].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Numeric citation style; Zhou et al. is reference 5, cited 7 times (pages 2, 4, 8). No MWEAT, no target-paper word lists (noun and occupation lists are generated for this work) and no Shift/Hybrid/De-Align; the WEAT-style score is attributed to Caliskan et al., and the file is the arXiv v1 preprint rather than the conference version named in the candidates list."
+}

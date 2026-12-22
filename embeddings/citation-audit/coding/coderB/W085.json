@@ -1,0 +1,23 @@
+{
+  "work_id": "W085",
+  "title_as_in_file": "A Study on Bias Detection and Classification in Natural Language Processing",
+  "version_coded": "preprint v1 (arXiv:2408.07479v1)",
+  "language": "en",
+  "reference_entry": "[39] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China, November 2019. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "2.2 Critiques and Limitations",
+      "passage": "While some works done in other languages do exist, these are few and far in between [38, 39].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Numeric citation style; [39] is cited once. The work trains hate speech and bias classifiers and uses no word embedding bias metric, list or mitigation from the paper."
+}

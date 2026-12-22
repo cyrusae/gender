@@ -1,0 +1,23 @@
+{
+  "work_id": "W005",
+  "title_as_in_file": "Queens are Powerful too: Mitigating Gender Bias in Dialogue Generation",
+  "version_coded": "published (Proceedings of EMNLP 2020, pages 8173–8188)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5275–5283, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "2 Related Work",
+      "passage": "This word embedding work has even extended to multilingual work on gender-marking (Gonen et al., 2019; Williams et al., 2019; Zhou et al., 2019; Williams et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background-only citation in a list of multilingual gender-marking embedding work; the work studies English dialogue generation and uses none of the paper's metric, lists or mitigations."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The cited sentence starts at the bottom of PDF page 2 and the 'Zhou et al., 2019' marker falls at the top of PDF page 3 (reference entry on PDF page 13). Whole text read; no MWEAT, word-list or Shift/Hybrid/De-Align use anywhere."
+}

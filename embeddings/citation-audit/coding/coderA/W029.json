@@ -1,0 +1,23 @@
+{
+  "work_id": "W029",
+  "title_as_in_file": "A Survey on Gender Bias in Natural Language Processing",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Association for Computational Linguistics, Hong Kong, China, 5276–5284. https://doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 17,
+      "section": "7.2 Detecting Gender Bias in Methods",
+      "passage": "In particular, gender bias in word embeddings of languages with grammatical gender can be expressed in different ways, such as in a discrepancy in semantics between the masculine and feminine forms of the same noun in word embeddings. For example, it has been shown that when aligning Spanish to English word embeddings, the word “abogado” (male lawyer) is closer to “lawyer” than “abogada” (female lawyer) [Zhou et al. 2019].",
+      "passage_translation": "",
+      "appendix_a_claim": "No exact Appendix A row: this is the Figure 2 bilingual-embedding result (masculine occupation forms closer to the English word than feminine forms; draft Sections 2.1 and 2.5).",
+      "appendix_b_issue": "B7",
+      "depends": "no",
+      "depends_reason": "The survey gives the abogado/abogada result as one illustrative example of bias outside English and builds no measurement or conclusion on it; B7 (centring of the semantic direction) is listed only because Figure 2 projects onto that direction, and the draft itself finds the masculine form closer to English for 54 of 58 Spanish pairs in the full space."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The survey describes WEAT (Section 6.2.5) but not MWEAT, and its table of mitigation methods (Table 3) does not list Zhou et al."
+}

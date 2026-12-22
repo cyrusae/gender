@@ -1,0 +1,23 @@
+{
+  "work_id": "W065",
+  "title_as_in_file": "Gender Bias in Masked Language Models for Multiple Languages",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In EMNLP-IJCNLP, pages 5276–5284. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "2 Related Work",
+      "passage": "Zhou et al. (2019) proposed an evaluation metric for languages that require gender morphological agreement, such as in Spanish and French.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Describes MWEAT without naming or using it; the work's own MBE score compares masked-language-model sentence likelihoods, with English gender words from Bolukbasi et al. 2016. 'Zhou et al., 2022' on p. 3 is a different paper."
+}

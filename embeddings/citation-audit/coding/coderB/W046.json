@@ -1,0 +1,56 @@
+{
+  "work_id": "W046",
+  "title_as_in_file": "Measuring Gender Bias in Word Embeddings for Russian Language",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "[12] Examining Gender Bias in Languages with Grammatical Gender / Pei Zhou, Weijia Shi, Jieyu Zhao et al. –– 2019. –– Pages: 5287.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "1 Introduction",
+      "passage": "Most research analyze English language word embeddings, but there are papers which study other languages, for instance Spanish and French [17, 12], German [17], Dutch [23, 34].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "2.2 Measuring Gender Bias in Word Embeddings",
+      "passage": "The WEAT has become a popular method for measuring social biases in word embeddings [8, 17, 12].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 3,
+      "section": "2.2 Measuring Gender Bias in Word Embeddings",
+      "passage": "It has been shown that it is suitable for the analysis of WE for languages with grammatical gender [17, 12].",
+      "passage_translation": "",
+      "appendix_a_claim": "No exact row; closest are Table 1 ES/FR MWEAT, Original (WEAT-type test detecting bias in Spanish and French) and §4.4 / Figure 4 Spearman (WEAT EN vs MWEAT ES)",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "yes",
+      "depends_reason": "The claim (co-cited to [17]) is the stated justification for applying WEAT to Russian in Section 3.2, so the validity of the results leans on it, although the scores come from standard WEAT (not MWEAT) run on the author's own Russian word lists."
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "3.2 Word Embeddings Association Test",
+      "passage": "The WEAT method which was introduced by [6] for measuring bias in word embeddings is used for analysis of gender bias as it was shown that it is suitable for the languages with grammatical gender (Russian is also a language with grammatical gender).",
+      "passage_translation": "",
+      "appendix_a_claim": "Same claim as the Section 2.2 passage: no exact row; closest are Table 1 ES/FR MWEAT, Original and §4.4 / Figure 4 Spearman",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "yes",
+      "depends_reason": "uncited match: repeats without a marker the suitability claim cited to [17, 12] in Section 2.2 and gives it as the reason for choosing WEAT; the test actually run is standard relative WEAT, so the MWEAT-specific issues bear on the justification and not on the computed scores."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The target paper presents a modified WEAT for gendered nouns, whereas this work cites it for the suitability of WEAT itself; metric was not coded because only standard WEAT with a target-word permutation test is used. The male/female and topic word lists are credited to other sources."
+}

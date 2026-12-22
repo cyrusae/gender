@@ -1,0 +1,23 @@
+{
+  "work_id": "W129",
+  "title_as_in_file": "A Science for Policy Approach for Blockchain in Queer Public Health: Integrating Value-Sensitive Design and Legal Safeguards for Equitable Technological Innovation",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou P, Shi W, Zhao J, Huang K-H, Chen M, Cotterell R and others, ‘Examining Gender Bias in Languages with Grammatical Gender’ in Inui K, Jiang J, Ng V and Wan X (eds), 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP 2019) 5279–5287 https://doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 27,
+      "section": "5. Discussion",
+      "passage": "For instance, predictive models trained on biased data can inadvertently embed discriminatory assumptions into automated decisions, thereby disadvantaging historically marginalised groups.136",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "One of seven sources in footnote 136 for a general statement about biased training data, which is not a result of the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Citations are in footnotes with no separate reference list; the entry is part of footnote 136 on the same PDF page as the passage. The work is a conceptual legal and value-sensitive-design analysis with no embeddings, metrics or word lists."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W060",
+  "title_as_in_file": "Casteism in India, But not Racism - A Study of Bias in Word Embeddings of Indian Languages",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K.-H., Chen, M., Cotterell, R., and Chang, K.-W. (2019). Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China, November. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2. Related Work",
+      "passage": "Zhou et al. (2019) observed the bias in bilingual embeddings from MUSE while translating ES-EN and FR-EN, where both the Spanish and French are gendered languages.",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 2 word pair, Original ES and Original FR (gender gap in the bilingual embeddings)",
+      "appendix_b_issue": "B6",
+      "depends": "no",
+      "depends_reason": "One-sentence restatement in related work; the work's own results are standard WEAT scores on Hindi and Tamil monolingual embeddings."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The preceding sentence, which runs over from page 1 (\"Embeddings of gendered languages such as Spanish and French contain gender bias\"), states the same result without its own citation marker. The bias measure is standard WEAT, not MWEAT."
+}

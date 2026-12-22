@@ -1,0 +1,23 @@
+{
+ "work_id": "W053",
+ "title_as_in_file": "The Queer Turn of Video Game Localization ‘Fills You With Determination’: A Case Study of Undertale",
+ "version_coded": "thesis (master's final project)",
+ "language": "en",
+ "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K. H., Chen, M., Cotterell, R., & Chang, K. W. (2019). Examining Gender Bias in Languages with Grammatical Gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), 3(7), 5217–5284. https://doi.org/10.18653/v1/d19-1531",
+ "n_intext_citations": 0,
+ "codes": [
+  {
+   "code": "mention",
+   "page": 55,
+   "section": "References",
+   "passage": "Zhou, P., Shi, W., Zhao, J., Huang, K. H., Chen, M., Cotterell, R., & Chang, K. W. (2019). Examining Gender Bias in Languages with Grammatical Gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), 3(7), 5217–5284. https://doi.org/10.18653/v1/d19-1531",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": ""
+  }
+ ],
+ "file_problem": "",
+ "notes": "Listed in the references but never cited in the text, so false_hit is the closest code; it is not a wrong-document or wrong-Zhou case. The printed page range (5217–5284) and \"3(7)\" differ from the published 5276–5284. Ruling 2026-12-21 (Cyrus): a work that lists the paper in its bibliography but never cites it in the text is coded `mention` and flagged BIBLIOGRAPHY ONLY. This coder's original code was `false_hit`. Original false_hit explanation: A reference-list entry exists (PDF p. 55), but there is no in-text citation: the only occurrence of 'Zhou' in either text file is that entry. The body was read, including the passages where a citation would be expected (machine translation bias, pp. 21-22; grammatical gender, pp. 25-26; translation losses, pp. 42-46); those cite Vargha, Bell and Olavsrud, Nissen, and Boroditsky and Phillips, not Zhou et al. No occurrence of MWEAT, WEAT, word embeddings, the word lists or the mitigations."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W087",
+  "title_as_in_file": "CORGI-PM : A Chinese Corpus For Gender Bias Probing and Mitigation",
+  "version_coded": "preprint v1 (arXiv:2301.00395v1)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and KaiWei Chang. 2019. Examining gender bias in languages with grammatical gender. arXiv preprint arXiv:1909.02224.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "However, these corpora either mainly focus on word- or grammar-level bias (Webster et al., 2018; Zhu and Liu, 2020; Sahai and Sharma, 2021; Zhou et al., 2019), or only concern about sexism-related topics (Jiang et al., 2022; Chiril et al., 2021, 2020; Parikh et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Coded critique as a one-clause limitation remark (Ruling 2), made about a group of four works; \"these corpora\" refers back to \"human-annotated corpora for gender bias mitigation\", although the target paper is an embedding study and not an annotated corpus. The she-he projection score used is credited to Bolukbasi et al. (2016) and Jiao and Luo (2021)."
+}

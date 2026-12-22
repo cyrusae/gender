@@ -1,0 +1,34 @@
+{
+  "work_id": "W100",
+  "title_as_in_file": "Towards Fair and Explainable AI using a Human-Centered AI Approach",
+  "version_coded": "thesis (PhD dissertation, Stony Brook University, May 2023; arXiv:2306.07427v1)",
+  "language": "en",
+  "reference_entry": "[363] P. Zhou, W. Shi, J. Zhao, K.-H. Huang, M. Chen, R. Cotterell, and K.-W. Chang, Examining gender bias in languages with grammatical gender, in Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), 2019, pp. 5276–5284.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 103,
+      "section": "4.7 Discussion, Limitations & Future Work (paragraph 'Word Embedding')",
+      "passage": "Similar social biases based on gender, etc. have been found in embeddings trained on other languages like French, Spanish, Hindi, German, Arabic, Dutch, etc. [201, 244, 257, 269, 363].",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, Original (3.6918) and Table 1 FR MWEAT, Original (2.3437), i.e. the paper's statement that Spanish and French embeddings exhibit strong bias; restated generically, no number repeated",
+      "appendix_b_issue": "B1; §3.1 zero point; B8; B4",
+      "depends": "no",
+      "depends_reason": "Generic one-sentence restatement in a group citation (ruling 1); the chapter's tool (WordBias) works only on English word2vec with the Relative Norm Difference metric and the sentence only motivates future support for other languages."
+    },
+    {
+      "code": "finding",
+      "page": 133,
+      "section": "5.7 Discussion, Limitations, and Future Work (paragraph 'Limitations of the Underlying AI')",
+      "passage": "Having said that, we know that social biases based on gender, race, etc, transcend societies and languages [269, 363].",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, Original (3.6918) and Table 1 FR MWEAT, Original (2.3437), i.e. the paper's statement that Spanish and French embeddings exhibit strong bias; restated very generically, no number repeated",
+      "appendix_b_issue": "B1; §3.1 zero point; B8; B4",
+      "depends": "no",
+      "depends_reason": "Generic restatement used to say the English-only writing tool (DramatVis Personae) could be extended to other languages; nothing in the chapter is built on the target paper's result. Borderline with `mention`: the sentence is broader than the target paper's result (adds race, societies)."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Long work (512 kB, 216 PDF pages): searched whole file for the listed terms and for every citation of [363], and read in part: sections 4.2.1, 4.7 (PDF pp. 101-103) and 5.7 (PDF pp. 131-133) in full. The second passage begins on PDF p. 132 and ends with the citation on p. 133; no use of MWEAT, the word lists or the mitigations was found (the only WEAT hit, p. 92, cites Caliskan-type WEAT [48])."
+}

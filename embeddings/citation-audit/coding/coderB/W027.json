@@ -1,0 +1,23 @@
+{
+  "work_id": "W027",
+  "title_as_in_file": "WEFE: The Word Embeddings Fairness Evaluation Framework",
+  "version_coded": "published (IJCAI-20 proceedings)",
+  "language": "en",
+  "reference_entry": "[Zhou et al., 2019] Pei Zhou, Weijia Shi, Jieyu Zhao, KuanHao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5275–5283, Hong Kong, China, November 2019. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "The problem of how to quantify the mentioned biases is currently an active area of research [Caliskan et al., 2017; Garg et al., 2018; Sweeney and Najafian, 2019; Manzini et al., 2019; Gonen and Goldberg, 2019; Ethayarajh et al., 2019; Zhou et al., 2019; Swinger et al., 2019], and several different fairness metrics have been proposed in the literature in the past few years.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The case study compares WEAT, WEAT-ES, RND and RNSB on English embeddings only; MWEAT is not among the metrics, and the query words are credited to other sources."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W063",
+  "title_as_in_file": "DramatVis Personae: Visual Text Analytics for Identifying Social Biases in Creative Writing",
+  "version_coded": "preprint v1 (arXiv 2209.00320v1, carrying the DIS 2022 publication details)",
+  "language": "en",
+  "reference_entry": "[97] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the Conference on Empirical Methods in Natural Language Processing and the International Joint Conference on Natural Language Processing. Association for Computational Linguistics, Florence, Italy, 5279–5287.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 14,
+      "section": "7 Discussion, Limitations, and Future Work (Limitations of the Underlying AI)",
+      "passage": "Having said that, we know that social biases based on gender, race, etc, transcend societies and languages [76, 97].",
+      "passage_translation": "",
+      "appendix_a_claim": "No specific numeric row; the general claim that Spanish and French embeddings exhibit gender bias (closest: Table 1 ES / FR MWEAT, Original)",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The sentence only motivates extending an English-only writing tool to other languages; the tool, interviews and user study use nothing from the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Coded finding under ruling 1 (generic restatement, co-cited with a Hindi debiasing paper); mention is the nearest alternative. The tool's own embedding-based comparison (cosine distance of mean vectors, §6.2) is attributed to relative norm difference [30, 32] and is not MWEAT."
+}

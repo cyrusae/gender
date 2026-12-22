@@ -1,0 +1,23 @@
+{
+  "work_id": "W068",
+  "title_as_in_file": "Inclusive Language in Student Writing: Awareness and Innovation",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "[15] P. Zhou, W. Shi, J. Zhao, K. H. Huang, M. Chen, R. Cotterell, and K. W. Chang, “Examining gender bias in languages with grammatical gender,” Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pp. 5275–5283, Sep. 2019.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "MARGINALIZED GROUPS / Gender",
+      "passage": "Considerable research has examined the issue of gender bias in language (e.g., [12] [13][14] [15].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Numeric citation style; [15] is cited once, in a group citation. The work is a survey of faculty and students on inclusive English wording and uses no embeddings."
+}

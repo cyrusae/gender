@@ -1,0 +1,23 @@
+{
+  "work_id": "W095",
+  "title_as_in_file": "Older LGBT+ and Blockchain in Healthcare: A Value Sensitive Design Perspective",
+  "version_coded": "preprint (arXiv 2309.15876; version not stated in file)",
+  "language": "en",
+  "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K-H., Chen, M., Cotterell, R., & Chang, K-W. (2019). Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) (pp. 5279-5287). ACL. http://dx.doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 16,
+      "section": "6. Discussion",
+      "passage": "The same gender biases have been shown in natural language processing (Zhou et al., 2019), another method used to support gender classification systems (Campa, Davis, & Gonzalez, 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "General claim that gender bias is present in the embeddings (closest rows: Table 1 ES/FR MWEAT, Original); no specific number repeated",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The sentence is one illustrative example of bias in AI systems in the discussion; the work is a conceptual value sensitive design analysis of blockchain in healthcare and builds nothing on it."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The text's \"same gender biases\" refers back to imSitu/MS-COCO image-dataset bias (Zhao et al., 2017); grammatical gender is not mentioned outside the reference entry. The title in the file differs slightly from the candidates list (LGBT+ vs LGBTQ+), same work."
+}

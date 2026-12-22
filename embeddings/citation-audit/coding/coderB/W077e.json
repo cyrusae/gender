@@ -1,0 +1,45 @@
+{
+  "work_id": "W077e",
+  "title_as_in_file": "Evaluating Metrics for Bias in Word Embeddings",
+  "version_coded": "preprint v2 (arXiv:2203.14603v2)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. 2019.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Due to its popularity, there have been several variants introduced in the literature like the Sentence Encoder Association Test (SEAT) by May et al. [2019], the \"Generalized WEAT\" (Swinger et al. [2019]) or WEAT for gendered languages (Zhou et al. [2019]).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background citation listing the paper as a WEAT variant; MWEAT is neither described, applied nor analysed."
+    },
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "2.2.1 WEAT",
+      "passage": "There are several extensions to WEAT: For instance WEAT for gendered languages by Zhou et al. [2019] and the \"Generalized WEAT\" by Swinger et al. [2019], which allows to apply WEAT to more than two different attribute and target groups.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background citation listing the paper as a WEAT variant; MWEAT is neither described, applied nor analysed."
+    },
+    {
+      "code": "mention",
+      "page": 6,
+      "section": "3.1 Motivation",
+      "passage": "While WEAT is frequently used in the literature (Zhou et al. [2019], Swinger et al. [2019], Kaneko and Bollegala [2021], Liang et al. [2020], Karve et al. [2019], Ravfogel et al. [2020]), there does exist literature documenting its behaviour to be not always as expected, e.g. May et al. [2019], who emphasize that WEAT cannot prove the absence of bias, or Ethayarajh et al. [2019], who already showed theoretical flaws of WEAT.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Cited as one of several papers that use WEAT; the criticism in the sentence is of WEAT itself."
+    }
+  ],
+  "file_problem": "",
+  "notes": "This version's title differs from the one in merged_candidates.csv (The SAME score), but arXiv id and authors match. The work criticises WEAT and says its flaws extend to 'other versions like SEAT or the generalized WEAT' (p. 2) and that all existing cosine based scores have drawbacks (p. 20), but never names or analyses the Zhou et al. variant in doing so, so critique was not coded."
+}

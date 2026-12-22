@@ -1,0 +1,34 @@
+{
+  "work_id": "W030",
+  "title_as_in_file": "A World Full of Stereotypes? Further Investigation on Origin and Gender Bias in Multi-Lingual Word Embeddings",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K.-H., Chen, M., Cotterell, R., et al. (2019). Examining gender bias in languages with grammatical gender. arXiv preprint arXiv:1909.02224. doi: 10.18653/v1/D19-1531",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "1. Introduction",
+      "passage": "It has also been shown that working with other languages than English, the WEAT is challenged by language-specific particularities such as grammatical gender (Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "none (general premise that WEAT needs adapting for grammatical gender; not a numbered row in Appendix A)",
+      "appendix_b_issue": "none directly",
+      "depends": "no",
+      "depends_reason": "The work runs the original Caliskan et al. WEAT with its own Italian, Swedish and German word sets, and its bias results come from those tests, not from this statement."
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "1. Introduction",
+      "passage": "To measure bias in word embeddings, the Word Embedding Association Test (WEAT) has been proposed (Caliskan et al., 2017) and applied and/or adapted in different other works (e.g., Karve et al., 2019; May et al., 2019; Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The work uses standard WEAT (cosine, randomization test, Cohen's d), not MWEAT; its Italian and Swedish lists are its own translations of the WEAT 5-8 lists. It picks career words that do not express gender in Italian (section 2.3.2) without citing Zhou et al. there."
+}

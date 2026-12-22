@@ -1,0 +1,23 @@
+{
+  "work_id": "W077",
+  "title_as_in_file": "THE SAME SCORE: IMPROVED COSINE BASED BIAS SCORE FOR WORD EMBEDDINGS",
+  "version_coded": "preprint v3 (arXiv:2203.14603v3, 12 Sep 2024)",
+  "language": "en",
+  "reference_entry": "",
+  "n_intext_citations": 0,
+  "codes": [
+    {
+      "code": "false_hit",
+      "page": 11,
+      "section": "References",
+      "passage": "No reference-list entry for the target paper among entries [1]-[21] (page 11); no occurrence of 'Zhou', 'MWEAT', 'grammatical gender' or '1909.02224' anywhere in either text file. The bias scores discussed are WEAT, gWEAT, Direct Bias and SAME, and the data are English (BIOS, Jigsaw, CrowS-Pairs).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Only arXiv v3 was available to check; its title, author list and reference list may differ from earlier versions, and the citation record (Semantic Scholar only) may come from one of those."
+}

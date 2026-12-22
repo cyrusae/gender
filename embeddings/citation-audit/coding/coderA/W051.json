@@ -1,0 +1,67 @@
+{
+  "work_id": "W051",
+  "title_as_in_file": "Socially Aware Bias Measurements for Hindi Language Representations",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Some recent work tackle the challenges of societal biases in language representations coming from various cultures and languages such as Arabic, French, Spanish, Chinese, and German (Lauscher et al., 2020; Chávez Mulsa and Spanakis, 2020; Kurpicz-Briki, 2020; Zhou et al., 2019; Zhao et al., 2020; Liang et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "method",
+      "page": 9,
+      "section": "Appendix E Debiasing",
+      "passage": "For languages with grammatical gender, Zhou et al. (2019) proposed to determine semantic gender direction. To obtain the semantic gender direction (ds ), the grammatical gender component (dg ) in the computed gender direction (obtained from PCA over gendered word pairs, dP CA ) to make the semantic gender direction orthogonal to grammatical gender.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B13; B14; B7",
+      "depends": "can't tell",
+      "depends_reason": "The appendix's LPSG debiasing results depend on this orthogonalised direction, here built from Hindi verb, adjective, title and entity lists; whether its PCA centring or list composition has comparable problems is not visible in the text, and the main-text bias measurements do not use it."
+    },
+    {
+      "code": "method",
+      "page": 9,
+      "section": "Appendix E Debiasing",
+      "passage": "We use this orthogonalized gender direction to perform linear debiasing. We refer to this method as LPSG (Linear Projection with Semantic Gender).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B14; B11",
+      "depends": "can't tell",
+      "depends_reason": "The projection is applied to all words, which would include the gendered attribute words used in the WEAT tests that evaluate it (compare B14), but the text does not discuss this."
+    },
+    {
+      "code": "method",
+      "page": 10,
+      "section": "Appendix E.3 Debiasing Religion",
+      "passage": "To accomodate for such cases, we again take motivation from (Zhou et al., 2019) to obtain a direction dent from the entities word lists (Appendix E) and keep the religion direction calculation calculated by Hindu and Muslim lastnames dlast , orthogonal to it.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B14",
+      "depends": "can't tell",
+      "depends_reason": "The orthogonalisation idea is transferred to religion; the appendix's religion debiasing result uses it, with the work's own lists and standard WEAT/SEAT effect sizes."
+    },
+    {
+      "code": "method",
+      "page": 10,
+      "section": "Appendix E.3 Debiasing Religion",
+      "passage": "Zhou’s variant for religion debias performs well since it is able to debias competitively as well as retains greater amount of necessary religion information.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B14",
+      "depends": "can't tell",
+      "depends_reason": "The appendix's conclusion about religion debiasing rests on the borrowed orthogonalisation, evaluated with word lists that also supply the directions."
+    }
+  ],
+  "file_problem": "",
+  "notes": "LPSG removes the semantic direction from every word by linear projection, which resembles the paper's Eq. 2 but has no pairwise symmetrising step, so it was coded `method` and not `mitigation`; a reader could argue for `mitigation`. Bias is measured with standard WEAT/SEAT, not MWEAT, and \"Zhou's variant\" (no year) is not counted among the 3 in-text citations."
+}

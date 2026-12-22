@@ -1,0 +1,23 @@
+{
+  "work_id": "W002",
+  "title_as_in_file": "Supervised Bias Detection in Transformers-based Language Models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "[2] P. Zhou, W. Shi, J. Zhao, K. Huang, M. Chen, R. Cotterell, K. Chang, Examining gender bias in languages with grammatical gender, in: K. Inui, J. Jiang, V. Ng, X. Wan (Eds.), Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing, EMNLP-IJCNLP 2019, Hong Kong, China, November 3-7, 2019, Association for Computational Linguistics, 2019, pp. 5275–5283.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 1,
+      "section": "1. Introduction",
+      "passage": "Further studies have also highlighted the presence of other types of biases (ethnicity bias, religion bias, sexual orientation bias, . . . ) in monolingual and bilingual models [2].",
+      "passage_translation": "",
+      "appendix_a_claim": "Closest rows: Table 1 MWEAT, Original (monolingual bias) and Table 2 word pair, Original (bilingual bias); the bias types named in the sentence are not claims of the paper",
+      "appendix_b_issue": "B1; B6; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The citation is one introductory sentence; the work trains its own linear SVM on English BERT embeddings with its own word sets and chi-squared test, and uses no result from the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The sentence cites the paper for ethnicity, religion and sexual-orientation bias, whereas the paper studies gender bias only; the part that matches it is 'in monolingual and bilingual models', so finding vs mention is a judgement call. The work's use of SVM weights to select embedding dimensions is not attributed to the paper and does not separate grammatical from semantic gender, so method was not coded."
+}

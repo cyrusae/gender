@@ -1,0 +1,45 @@
+{
+  "work_id": "W073",
+  "title_as_in_file": "You Reap What You Sow: On the Challenges of Bias Evaluation Under Multilingual Settings (paper inside: Proceedings of BigScience Episode #5 – Workshop on Challenges & Perspectives in Creating Large Language Models)",
+  "version_coded": "published (workshop paper, proceedings pp. 26-41 = PDF pp. 34-49 of the full proceedings volume)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5275–5283, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 38,
+      "section": "3.4 Bias Measures are Anglo-centric",
+      "passage": "Despite the need for evaluating LLMs for a wide range of languages, bias benchmarks that cover non-English languages are rare (Zhou et al., 2019; Joshi et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Cited as an example supporting the statement that non-English bias benchmarks are rare; nothing from the paper is used."
+    },
+    {
+      "code": "mention",
+      "page": 38,
+      "section": "3.4 Bias Measures are Anglo-centric",
+      "passage": "For instance, many gender bias evaluations focus on Western professions, which are grammatically gendered in some languages (Chen et al., 2021; Zhou et al., 2019) or may not cover other prevalent occupations outside the U.S. (Escudé Font and Costa-jussà, 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Cited for the general observation that profession words are grammatically gendered in some languages; this is not one of the Appendix A results and no metric, list or mitigation is used."
+    },
+    {
+      "code": "mention",
+      "page": 41,
+      "section": "5.3 Acknowledging Differences",
+      "passage": "Moreover, the applicability of bias measures across various languages suggests the necessity for cross-linguistic metrics or measurements that can be extended to different languages or cultures (Zhou et al., 2019; Escudé Font and Costa-jussà, 2019; Malik et al., 2021).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Cited in a group of three as an instance of cross-linguistic bias measurement in a recommendation; the position paper runs no experiments and uses nothing from the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is the whole 183-page proceedings volume; the only paper in it that cites Zhou et al. is Talat, Névéol, Biderman et al., \"You Reap What You Sow: On the Challenges of Bias Evaluation Under Multilingual Settings\" (PDF pp. 34-49), which was read in full and coded, while the rest of the volume was searched (Zhou, MWEAT, grammatical gender, Cotterell, co-author names, arXiv id, De-Align) with no other hit. It is a position paper with no experiments; its reference entry prints pages 5275–5283."
+}

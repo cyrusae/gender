@@ -1,0 +1,23 @@
+{
+  "work_id": "W145",
+  "title_as_in_file": "¿Tiene género el marketing 6.0? Personalización algorítmica y representación de género en la publicidad inmersiva",
+  "version_coded": "published",
+  "language": "es",
+  "reference_entry": "Zhou,P.; Shi, W.; Zhao, J.; Huang, K-H.; Chen, M.; Cotterell, R.; Chang, K-H. (2019). Examining Gender Bias in Languages with Grammatical Gender. Proceed. of Empirical Methods in Natural Lang. Proc. (EMNLP), 5279– 5287. https://arxiv.org/pdf/1909.02224.pdf",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "4.1. Sesgo de Género Algorítmico en la Distribución Publicitaria",
+      "passage": "Estos sesgos se ven reforzados por asociaciones sistémicas: el vínculo entre las cocinas y las mujeres (Zhao et al., 2017), el arquetipo del ama de casa (Bolukbasi et al., 2016) y la sexualización de profesiones en la traducción automática (Zhou et al., 2019).",
+      "passage_translation": "[These biases are reinforced by systemic associations: the link between kitchens and women (Zhao et al., 2017), the housewife archetype (Bolukbasi et al., 2016) and the sexualization (gendering) of professions in machine translation (Zhou et al., 2019).]",
+      "appendix_a_claim": "Loose restatement; nearest rows: Table 2 word pair, Original ES / FR (masculine occupation forms retrieved better than feminine)",
+      "appendix_b_issue": "B6",
+      "depends": "no",
+      "depends_reason": "It is one example in a list within a systematic literature review on advertising; the review's conclusions rest on the advertising, platform and AI-agent literature, and nothing is computed or argued further from this result."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The work attributes a result about machine translation to the paper, which tested word and word-pair translation with bilingual embeddings, not a machine translation system. The reference entry prints page numbers 5279-5287 and 'Chang, K-H.'."
+}

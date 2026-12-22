@@ -1,0 +1,23 @@
+{
+  "work_id": "W132",
+  "title_as_in_file": "Bridging the Language Gap in Scholarly Data II: Enhancing Gender Inference for Chinese Names",
+  "version_coded": "preprint v1 (arXiv 2610.23734v1, 16 Oct 2026)",
+  "language": "en",
+  "reference_entry": "[84] P. Zhou, W. Shi, J. Zhao, K.-H. Huang, M. Chen, R. Cotterell, and K.-W. Chang. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, 2019.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Most existing gender-inference tools are developed and evaluated using data from Englishspeaking or well-resourced populations, where census data and labeled name lists are readily available [84, 17, 73, 78].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The citation supports a statement about name-based gender-inference tools, which the target paper does not study (it concerns gender bias in Spanish and French word embeddings). 'Englishspeaking' in the passage is as printed in the flow text (line-break hyphen lost)."
+}

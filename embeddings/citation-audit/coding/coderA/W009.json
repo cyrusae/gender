@@ -1,0 +1,45 @@
+{
+  "work_id": "W009",
+  "title_as_in_file": "Can Existing Methods Debias Languages Other than English? First Attempt to Analyze and Mitigate Japanese Word Embeddings",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China, November. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Embeddings can have different characteristics depending on language, for example Spanish words have gender which leads to the grammatical gender bias (Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, Original (general finding that Spanish embeddings show gender bias; no number repeated)",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The sentence only motivates testing English-designed methods on another language; the work's results come from running UBE, Hard Debias and Double-Hard Debias on Japanese embeddings."
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2.2 Word embedding biases in languages other than English",
+      "passage": "The first is a bias study of multilingual embeddings, which compares what biases exist in embeddings available in both English and other languages, e.g. Spanish and French, and how they differ depending on language (Zhou et al., 2019; Zhao et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2.2 Word embedding biases in languages other than English",
+      "passage": "The second direction is to address biases in monolingual embeddings of languages other than English (Zhou et al., 2019; Sahlgren and Olsson, 2019; Pujari et al., 2019; Raijmakers, 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Mitigation uses Hard Debias and Double-Hard Debias and evaluation uses UBE/WEAT and the neighborhood metric; no use of MWEAT, the target paper's lists or its mitigations was found. The third passage runs from PDF page 2 onto page 3; the citation itself is on page 2."
+}

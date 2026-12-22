@@ -1,0 +1,23 @@
+{
+  "work_id": "W006",
+  "title_as_in_file": "The Woman Worked as a Babysitter: On Biases in Language Generation",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the Conference on Empirical Methods in Natural Language Processing.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Definitions (Bias contexts)",
+      "passage": "We analyze these two bias contexts because the occupation context has been well-studied in other tasks (Bolukbasi et al., 2016; Rudinger et al., 2018; Zhao et al., 2018; Zhou et al., 2019), and the more descriptive language in respect contexts are a good contrast for the more subtle occupation contexts.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background citation only."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Whole text read; no use of MWEAT, the word lists or the mitigations."
+}

@@ -1,0 +1,45 @@
+{
+ "work_id": "W066",
+ "title_as_in_file": "Graphical Identification of Gender Bias in BERT with a Weakly Supervised Approach",
+ "version_coded": "published (CEUR Workshop Proceedings, NL4AI 2022)",
+ "language": "en",
+ "reference_entry": "[9] P. Zhou, W. Shi, J. Zhao, K. Huang, M. Chen, R. Cotterell, K. Chang, Examining gender bias in languages with grammatical gender, in: K. Inui, J. Jiang, V. Ng, X. Wan (Eds.), Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing, EMNLPIJCNLP 2019, Hong Kong, China, November 3-7, 2019, Association for Computational Linguistics, 2019, pp. 5275–5283.",
+ "n_intext_citations": 3,
+ "codes": [
+  {
+   "code": "mention",
+   "page": 2,
+   "section": "1. Introduction",
+   "passage": "Considering static word embeddings, there are several studies for measuring and visualizing the gender bias [7, 8, 9] in a intuitive way, similarly to the example in Figure 1.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": ""
+  },
+  {
+   "code": "mention",
+   "page": 3,
+   "section": "2. Background and Related Work",
+   "passage": "Their identification process is done through the study of the geometric distribution of static embeddings. Similar approaches were presented in Zhou et al. [9] which focuses on bilingual spaces, and in Maudslay et al. [25] which exploits clustering algorithms for identifying stereotyping classes.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": ""
+  },
+  {
+   "code": "critique",
+   "page": 3,
+   "section": "2. Background and Related Work",
+   "passage": "Consequently, these issues make the aforementioned visualization methods, such as the ones proposed in [7, 9], not suitable for BERT embeddings as the ones we analyse in this work.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "One-clause limitation remark (ruling 2): the visualization method is said not to transfer to contextual BERT embeddings; it is not a criticism of the paper's own results."
+  }
+ ],
+ "file_problem": "",
+ "notes": "The work's own method (a linear SVC trained on gendered English words, then PCA, applied to BERT vectors) is not attributed to Zhou et al. and does not separate grammatical from semantic gender, so no `method` code was given. The critique entry is an applicability limitation (static vs. contextual embeddings); the same sentence could alternatively be read as background only."
+}

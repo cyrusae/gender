@@ -1,0 +1,12 @@
+# Third-party full texts (publisher PDFs and their text extractions): kept locally so the
+# passage checks can be re-run, never committed. raw/access.csv records where each came from.
+fulltext/
+
+# Project Implicit's own pages and OSF files, as fetched: licence unknown. The public record is
+# the Wayback captures and the OSF release; README.md, MANIFEST.csv and the Wayback log are tracked.
+raw/project-implicit/snapshots/*
+!raw/project-implicit/snapshots/MANIFEST.csv
+!raw/project-implicit/snapshots/wayback-submissions.txt
+
+__pycache__/
+.DS_Store

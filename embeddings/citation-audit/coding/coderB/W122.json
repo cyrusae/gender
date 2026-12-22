@@ -1,0 +1,34 @@
+{
+  "work_id": "W122",
+  "title_as_in_file": "Iterative Multilingual Spectral Attribute Erasure",
+  "version_coded": "published (Proceedings of EMNLP 2025, pages 29230–29255)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019b. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Methods include null space projection (Gonen et al., 2022), semantic gender shifting (Zhou et al., 2019b), and aligning embeddings across representational spaces (Zhao et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "7 Related Work",
+      "passage": "Zhou et al. (2019b) laid the groundwork by separating grammatical and semantic gender bias, enabling targeted debiasing via semantic shifts or alignment with English embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Both citations are background; the work's own method (IMSAE) and its baselines (SAL, INLP, SentenceDebias) do not use MWEAT, the word lists, Shift, Hybrid or De-Align, and evaluation is TPR-Gap on classification tasks. The page-8 passage describes the paper's approach and mitigations approvingly ('laid the groundwork ... enabling targeted debiasing') but repeats no result, so it is coded mention, not finding; 'Zhou et al., 2019a' (p.4) is a different paper (Chunting Zhou et al.)."
+}

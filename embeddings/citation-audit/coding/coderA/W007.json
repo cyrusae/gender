@@ -1,0 +1,23 @@
+{
+  "work_id": "W007",
+  "title_as_in_file": "ASTRAEA: Grammar-based Fairness Testing",
+  "version_coded": "preprint v5 (arXiv 2010.02542v5, 10 Jan 2022, IEEE TSE formatting)",
+  "language": "en",
+  "reference_entry": "[86] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, 2019.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 6,
+      "section": "3 Related Work (Fairness in NLP)",
+      "passage": "For instance, researchers have shown that occupation words in English language automatically carry gender information (e.g., “policeman” versus “policewoman”) [86], [88].",
+      "passage_translation": "",
+      "appendix_a_claim": "none: the statement attributed to the paper (English occupation words carry gender information) matches no row of Appendix A",
+      "appendix_b_issue": "none identified",
+      "depends": "no",
+      "depends_reason": "The sentence is a related-work aside about metrics used in word-embedding debiasing; ASTRAEA tests English NLP systems with grammar-generated sentences and uses no result, metric, list or mitigation from the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The cited statement is about English, whereas the target paper studies Spanish and French and treats most English occupation words as lacking gender marking, so the attribution does not match the paper's results; coded finding because it is worded as something the cited work has 'shown'. The preceding sentence's criticism of a metric that assumes English lacks grammatical gender is aimed at Gonen and Goldberg [37], not at Zhou et al."
+}

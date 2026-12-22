@@ -1,0 +1,45 @@
+{
+  "work_id": "W106",
+  "title_as_in_file": "Do Multilingual Large Language Models Mitigate Stereotype Bias?",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Many studies have investigated the biases encoded in LLMs, which vary across models and languages (Kaneko et al., 2022; Zhou et al., 2019; Lalor et al., 2022; Kotek et al., 2023).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work (Multilingual bias)",
+      "passage": "Zmigrod et al. (2019) and Zhou et al. (2019) focus on the mitigation of stereotypes in gender-inflected languages.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work (Multilingual bias)",
+      "passage": "Besides a monolingual evaluation, Zhou et al. (2019) also evaluate bias in bilingual embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The second passage runs across a column break, so its two halves are out of order in the flow text. The page 1 citation groups the paper, which studies static word embeddings, with studies of biases encoded in LLMs."
+}

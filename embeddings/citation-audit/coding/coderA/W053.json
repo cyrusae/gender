@@ -1,0 +1,23 @@
+{
+ "work_id": "W053",
+ "title_as_in_file": "The Queer Turn of Video Game Localization ‘Fills You With Determination’: A Case Study of Undertale",
+ "version_coded": "thesis",
+ "language": "en",
+ "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K. H., Chen, M., Cotterell, R., & Chang, K. W. (2019). Examining Gender Bias in Languages with Grammatical Gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), 3(7), 5217–5284. https://doi.org/10.18653/v1/d19-1531",
+ "n_intext_citations": 0,
+ "codes": [
+  {
+   "code": "mention",
+   "page": 55,
+   "section": "References",
+   "passage": "Zhou, P., Shi, W., Zhao, J., Huang, K. H., Chen, M., Cotterell, R., & Chang, K. W. (2019). Examining Gender Bias in Languages with Grammatical Gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), 3(7), 5217–5284. https://doi.org/10.18653/v1/d19-1531",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": ""
+  }
+ ],
+ "file_problem": "",
+ "notes": "Reference-list entry only: the whole text was read and there is no in-text citation of the paper and no use of its content, so the passage is the reference entry itself; if a bibliography-only listing should not count as citing, this becomes false_hit. The grammatical-gender discussion (section 3.3.1) relies on Nissen (2002) and Boroditsky and Phillips (2003). Ruling 2026-12-21 (Cyrus): a work that lists the paper in its bibliography but never cites it in the text is coded `mention` and flagged BIBLIOGRAPHY ONLY. This coder's original code was `mention`."
+}

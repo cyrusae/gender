@@ -1,0 +1,23 @@
+{
+  "work_id": "W012",
+  "title_as_in_file": "Don’t guess my gender, gurl: The inadvertent impact of gender inferences",
+  "version_coded": "published (conference paper, institutional repository copy)",
+  "language": "en",
+  "reference_entry": "51. Zhou, P., Shi, W., Zhao, J., Huang, K-H., Chen, M., Cotterell, R., & Chang, K-W,: Examining gender bias in languages with grammatical gender. In: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing, pp. 5279-5287 (2019).",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "5.1 Misgendering in social media is discriminatory",
+      "passage": "The same gender biases have been shown in natural language processing [51,52], another method used to support gender classifiers [53].",
+      "passage_translation": "",
+      "appendix_a_claim": "No specific Appendix A row; general claim that gender bias is present in the (Spanish/French) embeddings, closest to Table 1 ES/FR MWEAT, Original",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The work reports a Twitter survey on misgendering (N=109) and cites the paper once, jointly with a literature review, as generic evidence that gender bias occurs in NLP; its survey results do not use it."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Cited by number [51], jointly with [52] (Sun et al.); the sentence is generic and does not mention grammatical gender, Spanish or French."
+}

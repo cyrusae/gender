@@ -1,0 +1,23 @@
+{
+  "work_id": "W070",
+  "title_as_in_file": "Measuring Gender Bias in Contextualized Embeddings",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou, P.; Shi, W.; Zhao, J.; Huang, K.H.; Chen, M.; Cotterell, R.; Chang, K.W. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), Hong Kong, China, 3–7 November 2019; Association for Computational Linguistics: Stroudsburg, PA, USA, 2019; pp. 5276–5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 9,
+      "section": "6. Ethics Statement",
+      "passage": "Furthermore, it has been observed in various use cases that models might marginalize specific groups in the way they handle downstream tasks, establishing a behavior similar to that of a stereotypically biased conduct [21–26].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Zhou et al. is reference 26, the last entry in the list, and is cited only inside the range [21–26]; the sentence is a collective claim about downstream tasks and does not state a specific result of the paper, so `finding` was not coded."
+}

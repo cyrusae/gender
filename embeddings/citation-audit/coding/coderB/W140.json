@@ -1,0 +1,23 @@
+{
+  "work_id": "W140",
+  "title_as_in_file": "Towards Gender-Inclusive Machine Translation",
+  "version_coded": "thesis (PhD, University of Trento, March 2026)",
+  "language": "en",
+  "reference_entry": "[531] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. In Kentaro Inui, Jing Jiang, Vincent Ng, and Xiaojun Wan, editors, Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China, November 2019. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 60,
+      "section": "3.1 Understanding Gender-Inclusive Language",
+      "passage": "While some languages already feature convenient gender-neutral resources, such as the well-established singular they in English [39, 18],2 speakers of other languages, such as Italian, cannot rely on similar devices [531].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background-only citation; the sentence is about the lack of gender-neutral devices in Italian and takes no result, metric, list or mitigation from the target paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Long work (783 kB, 333 PDF pages), searched and read in part: the whole file was searched for the reference number [531] (both text files), Zhou, MWEAT, WEAT, grammatical/semantic gender, Shift, Hybrid, De-Align, gender direction, Bolukbasi, word embedding and doctora; read Section 3.1 intro (PDF pp. 59-61) in full plus the hit passages in 1.1, 2.2.1, 2.3 (pp. 53, 55) and 5 (pp. 118-119, where 'semantic gender' is a prompt-annotation label, unrelated). The single citation supports a statement (no singular-they equivalent in Italian) that the target paper does not itself make; the '2' in the passage is a footnote marker and 'well-established' is broken across a line in the layout file (printed 'wellestablished' in the flow file)."
+}

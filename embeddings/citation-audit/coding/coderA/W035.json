@@ -1,0 +1,23 @@
+{
+  "work_id": "W035",
+  "title_as_in_file": "Assessing the Reliability of Word Embedding Gender Bias Measures",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Various measures have been proposed to quantify such biases in word embeddings (Ethayarajh et al., 2019; Zhou et al., 2019; Manzini et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The work tests the reliability of DB/WA, RIPA and NBM on English embeddings, not MWEAT, with word lists from Bolukbasi, Garg and Caliskan et al. It urges researchers to be \"more critical about applying such measures\" in general, without naming Zhou et al., so this is not coded as critique."
+}

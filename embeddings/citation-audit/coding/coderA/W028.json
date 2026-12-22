@@ -1,0 +1,67 @@
+{
+  "work_id": "W028",
+  "title_as_in_file": "A Survey on Bias in Deep NLP",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou, P.; Shi, W.; Zhao, J.; Huang, K.H.; Chen, M.; Chang, K.W. Analyzing and Mitigating Gender Bias in Languages with Grammatical Gender and Bilingual Word Embeddings; ACL: Montréal, QC, Canada, 2019.",
+  "n_intext_citations": 4,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 10,
+      "section": "4.1 Association Tests (Table 2, vector space manipulation)",
+      "passage": "2019 [39] Gender Spanish fastText Spanish Wikipedia, bilingual embeddings (MUSE) [40] English, Spanish CLAT, WEAT Vector Space Manipulation After",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 11,
+      "section": "4.1 Association Tests (Table 3, measuring association, Part 1/2)",
+      "passage": "2019 [39] Gender Spanish fastText Spanish Wikipedia, bilingual embeddings (MUSE)[40] English, Spanish CLAT, WEAT Vector Space Manipulation After",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 19,
+      "section": "4.5 Vector Space",
+      "passage": "Some, such as Zhou et al. [39], propose that there is not one but two gender directions given the characteristics of Spanish, considering one direction as semantic and the other as grammatical. In such a way that words like perfume in Spanish are masculine but strongly associated with the feminine gender, so it will try to eliminate the bias by considering both components. This is why, in our formal definition of bias, “stereotyped expressions” is preferred, rather than just mentioning words or isolated terms.",
+      "passage_translation": "",
+      "appendix_a_claim": "cos(semantic, grammatical direction), ES (§2.1); Figure 1 word coordinates (nearest rows; the survey repeats the two-direction claim without numbers)",
+      "appendix_b_issue": "B9; B13",
+      "depends": "yes",
+      "depends_reason": "The survey gives the two-direction claim as its reason for preferring \"stereotyped expressions\" in its formal definition of bias, but that choice uses only the qualitative semantic/grammatical distinction, not any reported number or fitted direction."
+    },
+    {
+      "code": "finding",
+      "page": 20,
+      "section": "4.5 Vector Space",
+      "passage": "Zhou et al. [39] suggest that for Spanish there is not one gender direction but two: grammar and semantics. A term like “perfume” is semantically more masculine but is grammatically more strongly associated with the feminine gender. Therefore, gender measurement and mitigation will have to seek to balance between these two dimensions.",
+      "passage_translation": "",
+      "appendix_a_claim": "cos(semantic, grammatical direction), ES (§2.1); Figure 1 word coordinates (nearest rows; the survey repeats the two-direction claim without numbers)",
+      "appendix_b_issue": "B9; B13",
+      "depends": "no",
+      "depends_reason": "The survey restates the claim and draws a general remark about measurement and mitigation; it runs no experiment and its proposed methodology (Section 5) does not use the two directions."
+    },
+    {
+      "code": "mention",
+      "page": 20,
+      "section": "4.5 Vector Space",
+      "passage": "He also proposes cross lingual analogy tasks (CLAT) to assess bias in Spanish. Given a pair a:b in English and a word c in Spanish, the Spanish term associated with d must be predicted for a:b = c:?.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The reference entry (no. 39) has a different title and venue from the EMNLP paper (\"Analyzing and Mitigating Gender Bias in Languages with Grammatical Gender and Bilingual Word Embeddings\", ACL, Montréal) and lists six authors without Cotterell; it appears to be an earlier version of the same work, not checked. The two \"perfume\" sentences (pp. 19 and 20) assign the semantic and grammatical genders in opposite ways."
+}

@@ -1,0 +1,221 @@
+{
+  "work_id": "W115",
+  "title_as_in_file": "A systematic review of bias detection methods for nonEnglish word embeddings and language models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou P, Shi W, Zhao J et al (2019) Examining gender bias in languages with grammatical gender. arXiv preprint arXiv:1909.02224",
+  "n_intext_citations": 17,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 44,
+      "section": "5.2.10 Comparison of bias metrics",
+      "passage": "Zhou et al. (2019) use the WEAT metric to evaluate debiasing techniques derived from Bolukbasi et al. (2016), showing that WEAT scores on DirectBias are at least somewhat correlated.",
+      "passage_translation": "",
+      "appendix_a_claim": "§4.4 / Figure 4 Spearman (WEAT EN vs MWEAT ES), 0.45, p 0.0004 (nearest match; the survey words it as a correlation between WEAT scores and DirectBias)",
+      "appendix_b_issue": "B17; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The survey reports this as one sentence in its comparison of metrics and draws no conclusion from it; its conclusion there is that metrics need more systematic comparison."
+    },
+    {
+      "code": "finding",
+      "page": 50,
+      "section": "6.3 Limitations of bias metrics",
+      "passage": "As discussed above, existing gender bias metrics also suffer from entanglement with grammatical gender in the case of gendered languages (Gonen et al. 2019; McCurdy and Serbetci 2020; Zhou et al. 2019; Sabbaghi and Caliskan 2022; Basta et al. 2021; Goldfarb-Tarrant et al. 2020; Lewis and Lupyan 2020; Papakyriakopoulos et al. 2020; Zhao et al. 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "No single row; nearest is cos(semantic, grammatical direction), ES (§2.1)",
+      "appendix_b_issue": "B9; B7",
+      "depends": "no",
+      "depends_reason": "Zhou et al. is one of nine studies cited for this general limitation, and the survey runs no measurement that uses Zhou et al.'s numbers."
+    },
+    {
+      "code": "critique",
+      "page": 28,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods - Modifying WEAT metrics for gendered languages",
+      "passage": "Like the metrics in Zhou et al. (2019), Papakyriakopoulos et al. (2020), inBias does not indicate the direction of bias or to what extent encoded bias matches stereotypical bias.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "One-sentence limitation of the metric: it gives neither the direction of bias nor its match to stereotypes."
+    },
+    {
+      "code": "mention",
+      "page": 12,
+      "section": "4 Dimensions of biases - Protected grounds included in the collected literature (Table 1)",
+      "passage": "Zhou et al. (2019), Zhao et al. (2020),",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Listed among the papers on gender bias in Table 1."
+    },
+    {
+      "code": "mention",
+      "page": 22,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods",
+      "passage": "Strategies for taking grammatical gender into account involve including all gender forms of translated words in wordlists (Lauscher and Glavaš 2019; Zhou et al. 2019; Zhao et al. 2020)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Describes the paper's strategy; the survey does not apply it."
+    },
+    {
+      "code": "mention",
+      "page": 22,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods",
+      "passage": "Several studies modify the computation of the bias metric to reflect grammatical gender (Zhou et al. 2019; Papakyriakopoulos et al. 2020; Zhao et al. 2020; Lewis and Lupyan 2020)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Describes the paper as modifying the metric; the survey does not apply it."
+    },
+    {
+      "code": "mention",
+      "page": 24,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods (Table 4)",
+      "passage": "Zhou\nFR, ES\net al.\n(2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Row of Table 4; the layout text gives Tests = MWEAT, Targets = 'Male form vs female form of occupations', Attributes = 'Male vs. female terms'."
+    },
+    {
+      "code": "mention",
+      "page": 27,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods - Modifying WEAT metrics for gendered languages",
+      "passage": "Working in French and Spanish, Zhou et al. (2019) elect to measure word-level bias differently depending on the type of word. Let A and B be the translated male vs. female terms from WEAT 7 and 8.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Opens a description of b_w and MWEAT (Eqs. 6-7); the metric is explained, not computed or adapted by the survey."
+    },
+    {
+      "code": "mention",
+      "page": 27,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods - Modifying WEAT metrics for gendered languages",
+      "passage": "The authors measure overall bias by aggregating over a set of 58 occupation words in Spanish and 23 in French collected for the study. To aggregate the word-level measures of gender bias in occupations, a modified word embedding association test (MWEAT) is introduced:",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Continues the same description without a separate citation marker; describes the lists and MWEAT without using them."
+    },
+    {
+      "code": "mention",
+      "page": 28,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods - Modifying WEAT metrics for gendered languages",
+      "passage": "Although this bears a strong resemblance to Eq. 7, it should be noted that BM W EAT measures bias in terms of how closely each gender is associated to the specified group of occupations overall, whereas BP ap computes the gender bias of each occupation one-by-one and then aggregates these occupation-specific biases.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "No citation marker here: discusses MWEAT (Eq. 7) by name in comparison with the Papakyriakopoulos et al. metric."
+    },
+    {
+      "code": "mention",
+      "page": 28,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods - Modifying WEAT metrics for gendered languages",
+      "passage": "Working in Spanish, German and French, Zhao et al. (2020) introduce a bias metric called inBias, which is very similar to the metrics defined in Zhou et al. (2019), Papakyriakopoulos et al. (2020), with the principal difference consisting of replacing cosine similarity with the inverse notion of distance",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Reference point for describing another paper's metric."
+    },
+    {
+      "code": "mention",
+      "page": 28,
+      "section": "5.2.2 Non-English bias detection using WEAT-inspired methods - Modifying WEAT metrics for gendered languages",
+      "passage": "Similar to Zhou et al. (2019), Papakyriakopoulos et al. (2020), a list of 257 word-pairs consisting of the male and female versions of occupation words, e.g., (doctor, doctora) is compiled.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Reference point for describing another paper's list."
+    },
+    {
+      "code": "mention",
+      "page": 32,
+      "section": "5.2.4 Non-English bias detection using DirectBias-inspired methods (Table 5)",
+      "passage": "Use Zhou et al. (2019) methods for grammatical gender",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Table 5 note describing Basta et al. (2021), not the survey's own work."
+    },
+    {
+      "code": "mention",
+      "page": 32,
+      "section": "5.2.4 Non-English bias detection using DirectBias-inspired methods (Table 5)",
+      "passage": "Zhou\net al.\n(2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Row of Table 5; the layout text gives languages ES, FR, domain words 'Both gender forms of occupations', note 'Only for mitigation'."
+    },
+    {
+      "code": "mention",
+      "page": 34,
+      "section": "5.2.4 Non-English bias detection using DirectBias-inspired methods - Accounting for grammatical gender",
+      "passage": "Since these nouns do not form natural defining pairs, the grammatical gender direction gg is computed using linear discriminant analysis (LDA), following Zhou et al. (2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Describes what Basta et al. (2021) took from the paper; relevant to B9 for that work, not for the survey."
+    },
+    {
+      "code": "mention",
+      "page": 34,
+      "section": "5.2.4 Non-English bias detection using DirectBias-inspired methods - Uses beyond bias detection",
+      "passage": "Gonen et al. (2019) and Zhou et al. (2019) use WEAT-like measures for bias detection, but also compute the gender direction based on DirectBias methods.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Describes the paper's use of a gender direction for mitigation, which the survey declares out of scope."
+    },
+    {
+      "code": "mention",
+      "page": 35,
+      "section": "5.2.4 Non-English bias detection using DirectBias-inspired methods - Uses beyond bias detection",
+      "passage": "Zhou et al. (2019) make a slight modification for French and Spanish in order to better account for grammatical gender. This is described in Eq. 13 and the text preceeding it above.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Describes the semantic gender direction; the survey does not compute it."
+    },
+    {
+      "code": "mention",
+      "page": 46,
+      "section": "5.3 Models and corpora (Table 8)",
+      "passage": "Zhou et al.\n(2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Row of Table 8; the layout text gives languages ES, embedding model FastText, corpora N/A, bias type Gender."
+    },
+    {
+      "code": "mention",
+      "page": 47,
+      "section": "5.3.1 Limitations and challenges in bias detection in word embeddings - Detection and measurement methods",
+      "passage": "Zhou et al. (2019) call for testing both monolingual and bilingual embeddings in downstream tasks and expanding methods to address grammatical gender in languages with a more complex range of gender forms.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Restates the paper's future-work suggestions, not a result."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Systematic review with no experiments: it explains MWEAT (Eqs. 6-7), the occupation lists and the semantic gender direction but applies none, so those passages are `mention`, not `metric`/`lists`/`method`. The p. 44 sentence does not match the paper's §4.4 (English WEAT vs Spanish MWEAT) as worded, and Table 8 (p. 46) lists only ES while Tables 4 and 5 list both FR and ES."
+}

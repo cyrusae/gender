@@ -1,0 +1,45 @@
+{
+  "work_id": "W042",
+  "title_as_in_file": "HONEST: Measuring Hurtful Sentence Completion in Language Models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "4 Related Work",
+      "passage": "On top of that, several studies have been proposed to measure and mitigate bias in word embeddings (Chaloner and Maldonado, 2019; Zhou et al., 2019; Nissim et al., 2020) and more recently on pre-trained contextualized embeddings models",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "4 Related Work",
+      "passage": "Only McCurdy and Serbetçi (2017); Zhou et al. (2019) examine the bias in word embeddings of gender-inflected languages, demonstrating the need for an adequate framework different from the ones proposed for English.",
+      "passage_translation": "",
+      "appendix_a_claim": "No single Appendix A row; general claim that bias in gender-inflected languages needs a measurement framework different from the English ones (the motivation for MWEAT).",
+      "appendix_b_issue": "§3.1 zero point; B1",
+      "depends": "no",
+      "depends_reason": "The sentence motivates studying languages other than English; the HONEST score comes from templates and the HurtLex lexicon and uses no embedding-bias measure or result from Zhou et al."
+    },
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "Ethical Considerations",
+      "passage": "However, our results, together with those of (Sheng et al., 2019; Kurita et al., 2019; Zhou et al., 2019), should make us reflect on the dual use of these models, i.e., how they are used outside our research community.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Pages 4-5 are two-column and the .flow.txt interleaves the columns, so the p.4 finding passage and the p.5 passage were rejoined by column using the layout .txt. The p.5 citation refers to Zhou et al.'s results without stating any, so it is coded mention."
+}

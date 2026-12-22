@@ -1,0 +1,111 @@
+{
+  "work_id": "W015",
+  "title_as_in_file": "Gender Bias in Multilingual Embeddings and Cross-Lingual Transfer",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5279–5287.",
+  "n_intext_citations": 6,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Other studies show that such bias is exhibited in various components of the NLP systems, such as the training dataset (Zhao et al., 2018a; Rudinger et al., 2018), the embeddings (Bolukbasi et al., 2016; Caliskan et al., 2017; Zhou et al., 2019; Manzini et al., 2019) as well as the pre-trained models (Zhao et al., 2019; Kurita et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "General claim that embeddings carry gender bias (Table 1 ES/FR MWEAT, Original)",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "A generic restatement in a grouped citation used to introduce the topic; nothing in the work is computed from it."
+    },
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "McCurdy and Serbetci (2017) reveal that bias exists in languages with grammatical gender while Zhou et al. (2019) and Lauscher and Glavaš (2019) show that there is bias in bilingual word embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "Bias in bilingual embeddings (Table 2 word pair, Original ES / FR; Figure 2)",
+      "appendix_b_issue": "B6",
+      "depends": "no",
+      "depends_reason": "A one-sentence restatement in related work; the work measures bias in aligned embeddings itself with its own metric (inBias) and datasets."
+    },
+    {
+      "code": "critique",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "However, none of them consider the cross-lingual transfer learning which is an important application of the multilingual word embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mitigation",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "Comparing to Zhou et al. (2019), we show that a different choice of alignment target can help to reduce the bias in multilingual embeddings from both intrinsic and extrinsic perspectives.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B3",
+      "depends": "can't tell",
+      "depends_reason": "not named: the contrast is with aligning to debiased English (De-Align); the work's own numbers come from RCSLS alignments scored with inBias, and whether those maps are orthogonal (in which case within-language cosines could not change, B3) is not stated."
+    },
+    {
+      "code": "critique",
+      "page": 3,
+      "section": "3.1 Quantifying Bias in Multilingual Embeddings",
+      "passage": "Compared to Zhou et al. (2019), we do not need to separately generate the two gender directions, as in our definition, the difference of the distance already contains such information. In addition, we no longer need to collect the gender neutral word list. In multilingual settings, due to different gender assignments to each word (e.g., “spoon” is masculine is DE but feminine in ES), it is expensive to collect such resources which can be alleviated by the inBias metric.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "3.2.1 Analyzing Bias before Alignment",
+      "passage": "Bias commonly exists across all the four languages. Such results are also supported by WEAT in Zhou et al. (2019), demonstrating the validity of our metric.",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, Original; Table 1 FR MWEAT, Original",
+      "appendix_b_issue": "B1; B8; B4; §3.1 zero point",
+      "depends": "yes",
+      "depends_reason": "The stated support for the validity of inBias is its agreement with the paper's WEAT/MWEAT results, so that validation argument rests on them, although the inBias scores themselves do not."
+    },
+    {
+      "code": "finding",
+      "page": 6,
+      "section": "3.3 Bias after Mitigation",
+      "passage": "Similar to Zhou et al. (2019), we find that when we align other embeddings to the ENDEB space, we can reduce the bias in those embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, De-Align; Table 1 FR Hybrid / De-Align / EN variants",
+      "appendix_b_issue": "B3",
+      "depends": "no",
+      "depends_reason": "The reduction is measured independently in the work's Table 3 with inBias; the paper is cited only as a similar result."
+    },
+    {
+      "code": "mitigation",
+      "page": 6,
+      "section": "3.3 Bias after Mitigation",
+      "passage": "We analyze how the bias changes after we align the embeddings to such ENDEB space. The ENDEB embeddings are obtained by adopting the method in Bolukbasi et al. (2016) on the original fastText monolingual word embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B3",
+      "depends": "can't tell",
+      "depends_reason": "not named: aligning to hard-debiased English is equivalent to De-Align; the work reports lower within-language inBias after alignment (Table 3), which an orthogonal map could not produce, and it uses the RCSLS model without stating whether the map is orthogonal."
+    },
+    {
+      "code": "mitigation",
+      "page": 8,
+      "section": "4.2 Characterizing Bias in Multilingual Models (Bias after Mitigation)",
+      "passage": "To get the less biased multilingual word embeddings, we align other embeddings to the ENDEB space previously obtained in Section 3. Table 9 demonstrates that by adopting such less biased embeddings, we can reduce the bias in transfer learning.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B3",
+      "depends": "no",
+      "depends_reason": "not named: equivalent to De-Align, but the outcome here is the male/female accuracy gap in a cross-lingual downstream task, not MWEAT within one language, so the rotation-invariance issue does not directly apply."
+    }
+  ],
+  "file_problem": "",
+  "notes": "inBias averages |dis(OM_i, SM) - dis(OF_i, SF)| over occupation pairs, which resembles MWEAT's paired comparison, but the work presents it as its own metric aligned with WEAT, so metric was not coded. The reference entry prints pages 5279–5287."
+}

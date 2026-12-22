@@ -1,0 +1,100 @@
+{
+  "work_id": "W071",
+  "title_as_in_file": "Measuring Gender Bias in Word Embeddings of Gendered Languages Requires Disentangling Grammatical Gender Signals",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "[62] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Association for Computational Linguistics, Hong Kong, China, 5276–5284. https://doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 7,
+  "codes": [
+    {
+      "code": "method",
+      "page": 4,
+      "section": "5.1 Grammatical Gender Signal Identification",
+      "passage": "Our method of disentangling grammatical gender from embeddings is inspired by Zhou et al. [62]’s use of LDA for identifying grammatical gender. We define the binary classification task of classifying inanimate grammatically feminine and masculine nouns to extract a decision hyperplane that corresponds to grammatical gender.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B9; B13",
+      "depends": "no",
+      "depends_reason": "It takes the idea of a classifier-derived grammatical gender direction but fits its own SVC (reporting that LDA gave very similar results) on its own Universal Dependencies noun lists with animate nouns removed, so neither the LDA/SVM discrepancy nor the target paper's noun lists enter its results."
+    },
+    {
+      "code": "method",
+      "page": 3,
+      "section": "3 Related Work",
+      "passage": "Our study is similar to [62] in the sense that we also use LDA-like methods (SVC) to identify grammatical gender. However, instead of preserving grammatical gender and using it for other purposes, we disentangle it from embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B9; B13",
+      "depends": "no",
+      "depends_reason": "Same borrowing as in Section 5.1: only the classifier idea is taken, with its own classifier and noun data."
+    },
+    {
+      "code": "lists",
+      "page": 14,
+      "section": "A.6 Spanish (Appendix A, WEAT Stimuli List)",
+      "passage": "men: hombre, niño, padre, masculino, abuelo, esposo, hijo, tio women: niña, femenina, tía, hija, esposa, mujer, madre, abuela",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B8; B20; B21",
+      "depends": "yes",
+      "depends_reason": "uncited match: all 16 items are identical, in the same order, to the target paper's Spanish attribute lists (notebook cell 215), including the misspelling 'tio' and the form 'femenina'; Section 4.2 attributes the men-women stimuli to the Project Implicit website, so a shared source is possible. They are the attribute words for the Spanish GenS WEAT (-0.32 before, 0.04 after), so that Spanish result depends on them; the results for the other four languages do not."
+    },
+    {
+      "code": "critique",
+      "page": 3,
+      "section": "3 Related Work",
+      "passage": "Furthermore, we notice that one iteration of applying LDA/SVC is not sufficient for identifying grammatical gender, so we apply it iteratively to fully capture and disentangle grammatical gender information.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "critique",
+      "page": 5,
+      "section": "5.2 Grammatical Gender Signal Disentanglement",
+      "passage": "While Zhou et al. [62] apply LDA once to obtain the representation of grammatical gender, our method suggests that the hyperplane obtained using this technique (𝑑®𝑔 ) does not fully capture grammatical gender signals: after 𝑑®𝑔 is projected out of embeddings, 𝑤®′ still carries significant grammatical gender signal as classifiers are still able to classify the grammatical gender of inanimate nouns with high accuracy.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "3 Related Work",
+      "passage": "Zhou et al. [62] identify (but do not disentangle) grammatical gender signals by applying Linear Discriminant Analysis (LDA) [20] on 6,000 grammatically feminine and masculine nouns. The resulting vector is projected out of an \"overall gender\" vector to obtain semantic gender. Since inanimate nouns should not carry semantic gender information, semantic gender component is removed from these nouns while grammatical gender is preserved.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "3 Related Work",
+      "passage": "Therefore, although there are similarities between our work and [62], our methodologies are not directly comparable since the objectives are different.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "3 Related Work (Table 1)",
+      "passage": "Table 1: Comparison to prior directly related work. GG refers to Grammatical Gender. Our methodology is not directly comparable to Zhou et al. [62] since grammatical gender is not disentangled from word embeddings in their study.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "File is arXiv 2206.01691v1 with the AIES 2022 reference block. The citation count of 7 includes the Zhou et al. column heading in Table 1; MWEAT is not used or named."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W037",
+  "title_as_in_file": "Does Gender Matter in the News? Detecting and Examining Gender Bias in News Articles",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "[44] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender, 2019.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "method",
+      "page": 3,
+      "section": "4.2 Experiment",
+      "passage": "Inspired by two recent works [23, 44], we construct an exhaustive list of career words to further explore the working class distribution to establish a sense of occupational mentions across the three datasets.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B16",
+      "depends": "no",
+      "depends_reason": "The work says its career-word list was inspired by the paper but builds the list from its own English Appendix A.1 and A.2 words and counts occurrences in news abstracts; no embeddings, MWEAT or Spanish/French lists are involved, so errors in the paper's lists do not carry over."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Borderline code: what is credited is inspiration for an occupation-word list with gendered counterparts, not the direction-separation or bilingual evaluation design, so `mention` is the alternative reading; `lists` was not given because the text says the list was compiled from the work's own appendix words. The page-4 statement that the attribute words were inspired by recent works cites [6, 23], not this paper."
+}

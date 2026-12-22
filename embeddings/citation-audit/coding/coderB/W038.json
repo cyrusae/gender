@@ -1,0 +1,23 @@
+{
+  "work_id": "W038",
+  "title_as_in_file": "Evaluating Gender Bias in Hindi-English Machine Translation",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "In Zhou et al. (2019) a modified version of WEAT was used to measure the bias in Spanish and French, based on whether the noun was inanimate or animate, with the latter containing words like ‘doctor,’ which have two variants for ‘male’ and ‘female’ each.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Describes MWEAT but does not use it; the metrics applied are standard WEAT, RND, RNSB and ECT (via WEFE) and a modified TGBI. The supplementary attribute lists it refers to are not in this file, so they could not be compared."
+}

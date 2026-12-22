@@ -1,0 +1,56 @@
+{
+  "work_id": "W056",
+  "title_as_in_file": "A methodology to characterize bias and harmful stereotypes in natural language processing in Latin America",
+  "version_coded": "preprint v3 (arXiv:2207.06591v3, 28 Mar 2023)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 7,
+      "section": "3.3 On the importance of linguistic difference",
+      "passage": "That is the case of Zhou et al. (2019), who add an additional space to represent morphological gender, independent of the dimension where they model semantic gender. This added complexity supposes an added difficulty for people without technical skills. However, it is not strictly necessary to add technical complexity to capture these linguistic complexities. A knowledgeable exploitation of word lists can also adequately model linguistic particularities.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "critique",
+      "page": 9,
+      "section": "3.4 Race and gender, the most studied biases",
+      "passage": "The proposal from the computer science community working on bias was a more complex geometric approach, with a dimension modelling semantic gender and another dimension modelling morphological gender (Zhou et al., 2019). Such approach is more difficult to understand for people without a computer science background, which is usually the case for social domain experts that could provide insight on the underlying causes of the observable phenomena.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "critique",
+      "page": 9,
+      "section": "3.4 Race and gender, the most studied biases",
+      "passage": "Zhou et al. (2019) and Gonen et al. (2019) develop 2 different detection and mitigation techniques for languages with grammatical gender that are applied as a post processing technique. These approaches add many technical barriers that require extensive machine learning knowledge from the person that applies these techniques. Therefore they fail to engage interactively with relevant expertise outside the field of computer science, and with domain experts from particular NLP applications.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "metric",
+      "page": 8,
+      "section": "3.3 On the importance of linguistic difference",
+      "passage": "To assess bias also in that wide range of words, we constructed word lists containing both feminine and masculine versions of the same word, and compared how far they were positioned with respect to the corresponding extreme of bias. In Figure 3 it can be seen that \"female nurse\", \"enfermera\" is much more strongly associated to the feminine extreme of bias than \"male nurse\", \"enfermero\" is associated to the masculine extreme.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "§3.1 zero point; B8",
+      "depends": "yes",
+      "depends_reason": "uncited match: comparing how far the feminine and masculine forms of one word lie toward their own extremes is the same comparison as MWEAT's paired-noun score (Eq. 1), here read off a bar chart on a Bolukbasi-style axis with no MWEAT statistic computed; the enfermera/enfermero asymmetry it reports depends on where that axis has its zero, though the paper's broader argument about involving domain experts does not."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The metric code is an uncited structural match, not a named use of MWEAT: the authors say they adapt Bolukbasi et al. (2016) via the Responsibly toolkit. The extreme-defining word lists shown in Figure 2 were compared with the paper's Spanish attribute list and differ from it (they include pronouns and \"femenino\"), so no lists code."
+}

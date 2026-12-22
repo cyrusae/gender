@@ -1,0 +1,78 @@
+{
+  "work_id": "W044",
+  "title_as_in_file": "LiRo: Benchmark and leaderboard for Romanian language tasks",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "[45] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 5,
+  "codes": [
+    {
+      "code": "metric",
+      "page": 4,
+      "section": "3 LiRo benchmark and leaderboard (Table 1)",
+      "passage": "10. Gender debiasing Ro embeddings Modified-WEAT 2.57 this paper",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "§3.1 zero point; B2",
+      "depends": "yes",
+      "depends_reason": "uncited match: \"Modified-WEAT\" is MWEAT (attributed to [45] in Section 5.5); the 2.57 score is the benchmark's published baseline for the gender-debiasing task, so submissions are ranked on this statistic."
+    },
+    {
+      "code": "metric",
+      "page": 5,
+      "section": "3.1 Available Tasks",
+      "passage": "we measure the gender bias in existing Romanian language embeddings using the method proposed in [45] for languages with grammatical gender, and invite contributors to submit debiasing methods that can lower the gender bias in existing embeddings, or submit less biased embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "§3.1 zero point; B2",
+      "depends": "yes",
+      "depends_reason": "The leaderboard task is defined as lowering this score, so any property of MWEAT that makes a low score uninformative bears on the task directly."
+    },
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "5.5 Gender debiasing baseline",
+      "passage": "The original paper measured the gender bias in Spanish and French, and proposed a mitigation method.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "metric",
+      "page": 8,
+      "section": "5.5 Gender debiasing baseline",
+      "passage": "Using the modified WEAT metric as in [45], we compute bw = ||s(wm , A, B)| − s(wf , A, B)||, where (wm , wf ) are pairs in (X, Y ), and summing bw over the entire sets we get 2.57 (higher means more biased embeddings).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "§3.1 zero point; B2; B8",
+      "depends": "yes",
+      "depends_reason": "The Romanian bias baseline is this score, computed against an attribute-set origin; no permutation p-value is reported, so B1 does not arise."
+    },
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "5.5 Gender debiasing baseline",
+      "passage": "The correlation between these directions is higher in Romanian (0.53) compared to the reported value in [45] for Spanish (0.39).",
+      "passage_translation": "",
+      "appendix_a_claim": "cos(semantic, grammatical direction), ES (§2.1): 0.389",
+      "appendix_b_issue": "B7; B9; B13",
+      "depends": "no",
+      "depends_reason": "The Spanish value is a point of comparison for the work's own Romanian value; the later hypothesis about more gender cues in Romanian is stated as needing further analysis."
+    },
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "5.5 Gender debiasing baseline",
+      "passage": "This value is in between the values reported by [45] for Spanish and French (3.69 and 2.34, respectively).",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, Original (3.6918) and Table 1 FR MWEAT, Original (2.3437)",
+      "appendix_b_issue": "B8; B4; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The comparison only places the Romanian score, and the work itself says direct comparison between languages is difficult; the statistic is also summed over lists of different sizes (58 and 23 pairs in the paper)."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The work also builds semantic and grammatical gender directions and orthogonalises them as in the paper (Section 5.5, Figure 2), not coded `method` because that code is defined as borrowing without MWEAT; its Romanian lists are not said to derive from the paper's. As printed, b_w lacks one absolute-value bar and is summed per pair, whereas the paper's Table 1 takes the difference of set totals, so the comparison with 3.69 and 2.34 may not be like for like."
+}

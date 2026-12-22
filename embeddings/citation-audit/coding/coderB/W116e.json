@@ -1,0 +1,23 @@
+{
+  "work_id": "W116e",
+  "title_as_in_file": "Assumed Identities: Quantifying Gender Bias in Machine Translation of Ambiguous Occupational Terms",
+  "version_coded": "preprint v1 (arXiv:2503.04372v1)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "Gender bias is a pervasive issue in Natural Language Processing (NLP) (Lu et al., 2020; Blodgett et al., 2020), affecting various applications, from foundational language models (Kaneko et al., 2022; Dev et al., 2020; Kaneko and Bollegala, 2021; Bender et al., 2021) to downstream tasks across different languages (Zhou et al., 2019; Matthews et al., 2021).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background citation in a general statement that gender bias is pervasive in NLP; no specific result is repeated."
+    }
+  ],
+  "file_problem": "",
+  "notes": ""
+}

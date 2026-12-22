@@ -1,0 +1,45 @@
+{
+  "work_id": "W057",
+  "title_as_in_file": "A tool to overcome technical barriers for bias assessment in human language technologies",
+  "version_coded": "preprint v1 (arXiv:2207.06591v1, 14 Jul 2022)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and KaiWei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 4,
+      "section": "2.3 Different languages, the same approach?",
+      "passage": "That is the case of (Zhou et al., 2019), who add an additional space to represent morphological gender, independent of the dimension where they model semantic gender. This added complexity supposes an added difficulty for people without technical skills. However, it is not strictly necessary to add technical complexity to capture these linguistic complexities.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Criticises the added technical complexity of the separate grammatical-gender dimension; the work uses adapted word lists instead."
+    },
+    {
+      "code": "critique",
+      "page": 6,
+      "section": "3.1 Race and gender, the most studied biases",
+      "passage": "The proposal from the computer science community working on bias was a more complex geometric approach, with a dimension modelling semantic gender and another dimension modelling morphological gender (Zhou et al., 2019). Such approach is more difficult to understand for people without a computer science background, which is usually the case for social domain experts that could provide insight on the underlying causes of the observable phenomena.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Criticises the accessibility of the approach to domain experts, not its numerical results."
+    },
+    {
+      "code": "critique",
+      "page": 6,
+      "section": "3.1 Race and gender, the most studied biases",
+      "passage": "Zhou et al. (2019) and (Gonen et al., 2019) develop 2 different detection and mitigation techniques for languages with grammatical gender that are applied as a post processing technique. These approaches add many technical barriers that require extensive machine learning knowledge from the person that applies these techniques. Therefore they fail to engage interactively with relevant expertise outside the field of computer science, and with domain experts from particular NLP applications.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Same accessibility criticism, applied jointly to the target paper and Gonen et al. (2019)."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Not coded as metric or method, but worth a look: PDF p. 5 (Section 2.3, Figure 3) compares how far \"enfermera\" and \"enfermero\" each sit from their own bias extreme and reports the feminine form as \"much more strongly associated\", with no citation there; this resembles the paired comparison in MWEAT and the target paper's feminine-further finding, but it uses the direction projection of Bolukbasi et al. (2016) via the Responsibly toolkit. The Spanish word lists are translations or the authors' own, with no match to the target paper's lists identified."
+}

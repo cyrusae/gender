@@ -1,0 +1,23 @@
+{
+  "work_id": "W074",
+  "title_as_in_file": "Robust, Generalizable and Minimally Supervised Knowledge Acquisition",
+  "version_coded": "research statement (unpublished document)",
+  "language": "en",
+  "reference_entry": "[62] Z HOU , P., S HI , W., Z HAO , J., H UANG , K.-H., C HEN , M., C OTTERELL , R., AND C HANG , K.-W. Examining gender bias in languages with grammatical gender. In EMNLP (2019).",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 6,
+      "section": "2 Research Agenda: Directions for Future Work (Cross-domain and Interdisciplinary Research)",
+      "passage": "Particularly, I have been interested in AI technologies for common good that could contribute to fairness [62], healthcare [58, 57] and education [31].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is a research statement by a co-author of the target paper (Muhao Chen), so this is a self-citation in a non-paper document."
+}

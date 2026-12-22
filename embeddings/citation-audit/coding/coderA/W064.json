@@ -1,0 +1,23 @@
+{
+  "work_id": "W064",
+  "title_as_in_file": "Efficient Gender Debiasing of Pre-trained Indic Language Models",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "Zhou et al. (2019) was one of the first papers to quantify bias in gendered languages like Spanish and French. To quantify the bias, they used a modified version of the WEAT test (Caliskan et al., 2017).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Bias is measured with a template-based masked-LM association score (OGB) and mitigated by partial fine-tuning. No use of MWEAT, the paper's lists or its mitigations was found."
+}

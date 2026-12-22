@@ -1,0 +1,23 @@
+{
+  "work_id": "W055",
+  "title_as_in_file": "WordBias: An Interactive Visual Tool for Discovering Intersectional Biases Encoded in Word Embeddings",
+  "version_coded": "preprint v2",
+  "language": "en",
+  "reference_entry": "[50] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). 5279–5287.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 10,
+      "section": "7 Discussion, Limitations & Future Work (Word Embedding)",
+      "passage": "Similar social biases based on gender, etc. have been found in embeddings trained on other languages like French, Spanish, Hindi, German, Arabic, Dutch, etc. [27, 31, 32, 36, 50].",
+      "passage_translation": "",
+      "appendix_a_claim": "No specific number; generic restatement of the original-embedding bias result (Table 1 ES/FR MWEAT, Original)",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The tool and case study use English word2vec with the Relative Norm Difference metric; the sentence only motivates future support for other languages."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Single in-text citation, in a group of five. Group words and neutral words are English and attributed to other sources; no MWEAT, Zhou et al. lists or mitigations found."
+}

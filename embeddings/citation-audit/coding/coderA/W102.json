@@ -1,0 +1,34 @@
+{
+  "work_id": "W102",
+  "title_as_in_file": "A Comprehensive Review of AI Techniques for Addressing Algorithmic Bias in Job Hiring",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "63. Zhou, P.; Shi, W.; Zhao, J.; Huang, K.H.; Chen, M.; Chang, K.W. Analyzing and Mitigating Gender Bias in Languages with Grammatical Gender and Bilingual Word Embeddings; ACL: Montréal, QC, Canada, 2019.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 12,
+      "section": "7.1. AI Approaches to Bias Mitigation",
+      "passage": "Several researchers believe the approach can be used to eliminate biases in hiring algorithms [62,63]. This is because it contributes to a more neutral representation of words, which significantly mitigates the impact of stereotypes.",
+      "passage_translation": "",
+      "appendix_a_claim": "No single row; generic restatement that vector-space mitigation reduces bias (closest: Table 1 MWEAT, Shift Ori / Hybrid Ori)",
+      "appendix_b_issue": "B2; B3; B7; B8",
+      "depends": "yes",
+      "depends_reason": "The review concludes that hiring bias can be addressed using correction of the vector space, and this citation is one of two given for the claim that the approach can eliminate bias, though the review reports no number from the paper and runs no test."
+    },
+    {
+      "code": "mention",
+      "page": 16,
+      "section": "9.1. Comparing Research Articles",
+      "passage": "Chen indicates that humans tend to conflict with machines. The competition for control adversely affects how humans use machines to address issues like bias [63].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Reference [63] prints a different title (\"Analyzing and Mitigating Gender Bias in Languages with Grammatical Gender and Bilingual Word Embeddings\", ACL, Montréal), omits Cotterell, and was treated as the target paper on authors, year and topic. The p. 16 citation of [63] is attached to a claim attributed to Chen about human-machine conflict, which does not match the target paper (Chen is reference [53])."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W081",
+  "title_as_in_file": "Undesirable Biases in NLP: Addressing Challenges of Measurement",
+  "version_coded": "preprint v4 (arXiv copy of the published JAIR 79, 2024 version)",
+  "language": "en",
+  "reference_entry": "",
+  "n_intext_citations": 0,
+  "codes": [
+    {
+      "code": "false_hit",
+      "page": 40,
+      "section": "References",
+      "passage": "No reference-list entry for Zhou et al. 2019 and no in-text citation: the list goes from Zhao et al. (2019), Zhao et al. (2018) to Zhong et al. (2020), and the only 'Zhou' in the file is co-author 'Zhou, D.' in the Longpre et al. entry (p.37). Also searched for 'Examining gender', MWEAT, 'grammatical gender' (pp.18, 21; the citation there is Limisiewicz & Mareček, 2022), 'semantic gender', De-Align, Hybrid, 'gender direction'; none is a use of the paper.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is arXiv v4, whose title differs from the candidate-list title 'Undesirable biases in NLP: Averting a crisis of measurement'; whether an earlier version cited Zhou et al. was not checked."
+}

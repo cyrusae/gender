@@ -1,0 +1,146 @@
+work_id,status,source_url,file,pages,tried
+W001,no_access,,,,arXiv title search (finds only Wang et al. 2020 original 2005.00965 and a different reproduction 2104.06973) | OpenAlex title search (no record for this report) | 3 web searches (only the Semantic Scholar listing) | Semantic Scholar API (no PDF URL) and page (403) | Zotero (not held)
+W002,pdf,https://ceur-ws.org/Vol-3670/paper97.pdf,fulltext/W002.pdf,6,"arXiv title search (none) | web search by title | https://ceur-ws.org/Vol-3670/paper97.pdf (ok, published version)"
+W003,pdf,https://arxiv.org/pdf/1812.10424,fulltext/W003.pdf,12,https://arxiv.org/pdf/1812.10424
+W004,no_access,,,,arXiv title and author search (none) | OpenAlex title search (none) | ACL Anthology author page (only 'Open Sesame' 2019) | 3 web searches (only the Semantic Scholar listing) | Semantic Scholar API (no PDF URL) and page (403) | Zotero (not held)
+W005,pdf,https://aclanthology.org/2020.emnlp-main.656.pdf,fulltext/W005.pdf,16,https://aclanthology.org/2020.emnlp-main.656.pdf
+W006,pdf,https://aclanthology.org/D19-1339.pdf,fulltext/W006.pdf,6,https://aclanthology.org/D19-1339.pdf
+W007,pdf,https://arxiv.org/pdf/2010.02542,fulltext/W007.pdf,24,https://arxiv.org/pdf/2010.02542
+W008,pdf,https://aclanthology.org/2020.wanlp-1.17.pdf,fulltext/W008.pdf,8,https://aclanthology.org/2020.wanlp-1.17.pdf
+W009,pdf,https://aclanthology.org/2020.gebnlp-1.5.pdf,fulltext/W009.pdf,12,https://aclanthology.org/2020.gebnlp-1.5.pdf
+W010,pdf,https://ceur-ws.org/Vol-2624/paper6.pdf,fulltext/W010.pdf,11,"OpenAlex by DOI 10.24451/arbor.11922 | https://ceur-ws.org/Vol-2624/paper6.pdf (ok, published version)"
+W011,pdf,https://www.mdpi.com/2304-6775/8/3/41/pdf?version=1596713175,fulltext/W011.pdf,25,https://www.mdpi.com/2304-6775/8/3/41/pdf?version=1596713175
+W012,pdf,https://drive.google.com/file/d/11lNJe1TIR7tt9OU0pAiI9iO1YezbvSkG/view,fulltext/W012.pdf,15,"https://researchoutput.csu.edu.au/files/95040787/95038630_Published_paper.pdf (403 bot check) | Zotero (not held) | BIAS 2020 workshop programme page (sites.google.com/view/bias-2020/programme) -> organisers' shared PDF (ok, workshop version)"
+W013,pdf,https://aclanthology.org/2020.gebnlp-1.6.pdf,fulltext/W013.pdf,16,https://aclanthology.org/2020.gebnlp-1.6.pdf
+W014,pdf,supplied by Cyrus 2026-12-21,fulltext/W014.pdf,14,OpenAlex by DOI (closed) | https://link.springer.com/content/pdf/10.1007/s00521-020-05211-z.pdf (paywall) | UPCommons http://hdl.handle.net/2117/334693 (published version deposited but 'Restricted access - publisher's policy'; not requested) | arXiv title and author search (only the 2019 workshop precursor 1904.08783) | web search | Zotero (not held)
+W015,pdf,https://aclanthology.org/2020.acl-main.260.pdf,fulltext/W015.pdf,12,https://aclanthology.org/2020.acl-main.260.pdf
+W016,pdf,https://aclanthology.org/2021.acl-long.150.pdf,fulltext/W016.pdf,15,https://aclanthology.org/2021.acl-long.150.pdf
+W017,pdf,https://aclanthology.org/2020.emnlp-main.155.pdf,fulltext/W017.pdf,10,https://aclanthology.org/2020.emnlp-main.155.pdf
+W018,pdf,https://aclanthology.org/2020.acl-main.485.pdf,fulltext/W018.pdf,23,https://aclanthology.org/2020.acl-main.485.pdf
+W019,pdf,https://aclanthology.org/2020.emnlp-main.23.pdf,fulltext/W019.pdf,18,https://aclanthology.org/2020.emnlp-main.23.pdf
+W020,pdf,https://arxiv.org/pdf/2006.01938,fulltext/W020.pdf,17,https://arxiv.org/pdf/2006.01938
+W021,pdf,https://aclanthology.org/2021.naacl-main.296.pdf,fulltext/W021.pdf,14,https://aclanthology.org/2021.naacl-main.296.pdf
+W022,pdf,https://arxiv.org/pdf/2005.01204,fulltext/W022.pdf,17,https://arxiv.org/pdf/2005.01204
+W023,pdf,https://arxiv.org/pdf/2006.08881,fulltext/W023.pdf,11,https://arxiv.org/pdf/2006.08881
+W024,pdf,https://aclanthology.org/2020.findings-emnlp.291.pdf,fulltext/W024.pdf,16,https://aclanthology.org/2020.findings-emnlp.291.pdf
+W025,pdf,https://aclanthology.org/2020.acl-main.488.pdf,fulltext/W025.pdf,14,https://aclanthology.org/2020.acl-main.488.pdf
+W026,pdf,https://aclanthology.org/2020.gebnlp-1.1.pdf,fulltext/W026.pdf,16,https://aclanthology.org/2020.gebnlp-1.1.pdf
+W027,pdf,https://www.ijcai.org/proceedings/2020/0060.pdf,fulltext/W027.pdf,7,"https://repositorio.uchile.cl/handle/2250/191090 (landing page, first pass) | https://www.ijcai.org/proceedings/2020/0060.pdf (ok, published version)"
+W028,pdf,https://www.mdpi.com/2076-3417/11/7/3184/pdf?version=1617939718,fulltext/W028.pdf,26,https://www.mdpi.com/2076-3417/11/7/3184/pdf?version=1617939718
+W029,pdf,https://arxiv.org/pdf/2112.14168,fulltext/W029.pdf,35,https://arxiv.org/pdf/2112.14168
+W030,pdf,https://www.frontiersin.org/articles/10.3389/fdata.2021.625290/pdf,fulltext/W030.pdf,11,https://www.frontiersin.org/articles/10.3389/fdata.2021.625290/pdf
+W031,pdf,https://scholarlypublications.universiteitleiden.nl/download/1887/3205249/1?col=81522199510002711,fulltext/W031.pdf,13,https://www.sciencedirect.com/science/article/pii/S0306457321000480/pdf | https://scholarlypublications.universiteitleiden.nl/download/1887/3205249/1?col=81522199510002711
+W032,pdf,https://aclanthology.org/2022.acl-long.132.pdf,fulltext/W032.pdf,21,https://aclanthology.org/2022.acl-long.132.pdf
+W033,pdf,https://aclanthology.org/2021.ltedi-1.5.pdf,fulltext/W033.pdf,12,https://aclanthology.org/2021.ltedi-1.5.pdf
+W034,pdf,https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0257903&type=printable,fulltext/W034.pdf,20,https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0257903&type=printable
+W035,pdf,https://aclanthology.org/2021.emnlp-main.785.pdf,fulltext/W035.pdf,23,https://aclanthology.org/2021.emnlp-main.785.pdf
+W036,pdf,https://arxiv.org/pdf/2107.10181,fulltext/W036.pdf,8,https://arxiv.org/pdf/2107.10181
+W037,pdf,supplied by Cyrus 2026-12-21,fulltext/W037.pdf,8,"https://dl.acm.org/doi/pdf/10.1145/3442442.3452325 (403 bot check; article is CC BY at ACM) | https://dl.acm.org/doi/fullHtml/10.1145/3442442.3452325 (403) | arXiv title and author search (none) | author homepage cse.msu.edu/~daconjam (gone) | GitHub repo daconjam/Detecting_Gender_Bias (no PDF listed) | ResearchGate (not attempted, blocks automated access) | Zotero (not held)"
+W038,pdf,https://aclanthology.org/2021.gebnlp-1.3.pdf,fulltext/W038.pdf,8,https://aclanthology.org/2021.gebnlp-1.3.pdf
+W039,pdf,https://arxiv.org/pdf/2111.07864,fulltext/W039.pdf,32,https://arxiv.org/pdf/2111.07864
+W040,pdf,https://arxiv.org/pdf/2104.06001,fulltext/W040.pdf,27,https://arxiv.org/pdf/2104.06001
+W041,pdf,https://kdd.org/exploration_files/4_specialsectionBIAS_5.pdf,fulltext/W041.pdf,8,"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3863199 (403) | arXiv search (none) | Leiden repository search (404) | kdd.org SIGKDD Explorations 23(1) issue PDF (ok, published version)"
+W042,pdf,https://aclanthology.org/2021.naacl-main.191.pdf,fulltext/W042.pdf,9,https://aclanthology.org/2021.naacl-main.191.pdf
+W043,pdf,https://aclanthology.org/2021.emnlp-main.410.pdf,fulltext/W043.pdf,18,https://aclanthology.org/2021.emnlp-main.410.pdf
+W044,pdf,https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/5f93f983524def3dca464469d2cf9f3e-Paper-round1.pdf,fulltext/W044.pdf,13,"https://openreview.net/pdf?id=JH61CD7afTv (bot challenge page) | arXiv search (none) | NeurIPS Datasets and Benchmarks 2021 proceedings PDF (ok, published version)"
+W045,pdf,https://jdmdh.episciences.org/10245/pdf,fulltext/W045.pdf,10,https://jdmdh.episciences.org/10245/pdf
+W046,pdf,https://dialogue-conf.org/media/5574/pestovaas047.pdf,fulltext/W046.pdf,10,"https://doi.org/10.28995/2075-7182-2021-20-1151-1160 (redirects to dead www.dialog-21.ru URL, 404) | same path on dialogue-conf.org (ok, published version)"
+W047,no_access,,,,"arXiv title search (none; 2205.05901 is a later, different paper) | OpenAlex title search (none) | https://doi.org/10.48448/CMP1-X380 -> Underline lecture page (poster PDF only, slides need signed URL) | https://www.academia.edu/121180746 (403, login) | Zotero (not held)"
+W048,pdf,https://arxiv.org/pdf/2112.13980,fulltext/W048.pdf,15,https://arxiv.org/pdf/2112.13980
+W049,no_access,,,,"OpenAlex by DOI 10.1109/istas52410.2021.9629201 (closed, IEEE only) | arXiv title and author search (none; 2202.09662 is a different paper) | web searches incl. Concordia Spectrum (none) | Zotero (not held)"
+W050,pdf,https://aclanthology.org/2021.emnlp-main.788.pdf,fulltext/W050.pdf,8,https://aclanthology.org/2021.emnlp-main.788.pdf
+W051,pdf,https://aclanthology.org/2022.naacl-main.76.pdf,fulltext/W051.pdf,12,https://aclanthology.org/2022.naacl-main.76.pdf
+W052,pdf,https://scholarworks.umass.edu/server/api/core/bitstreams/978bcdc7-8a59-4ee2-894d-06c74b2ceedb/content,fulltext/W052.pdf,258,"https://scholarworks.umass.edu/dissertations_2/2092 | https://hdl.handle.net/20.500.14394/18383 | https://doi.org/10.7275/20410631 | /bitstreams/.../download (login page shell) | repository API bitstream content URL (ok, open-access dissertation)"
+W053,pdf,https://openaccess.uoc.edu/server/api/core/bitstreams/c40bfc2e-73e9-40bc-b0e5-517e2b55b8a8/content,fulltext/W053.pdf,58,"http://hdl.handle.net/10609/133647 (UOC repository landing page, bot check) | UOC repository API bitstream (ok, CC BY-NC-ND master's thesis)"
+W054,pdf,https://aclanthology.org/2021.alta-1.4.pdf,fulltext/W054.pdf,13,https://aclanthology.org/2021.alta-1.4.pdf
+W055,pdf,https://arxiv.org/pdf/2103.03598,fulltext/W055.pdf,21,https://arxiv.org/pdf/2103.03598
+W056,pdf,https://arxiv.org/pdf/2207.06591,fulltext/W056.pdf,24,https://arxiv.org/pdf/2207.06591
+W057,pdf,https://arxiv.org/pdf/2207.06591v1,fulltext/W057.pdf,19,"https://arxiv.org/pdf/2207.06591 (latest = v3, retitled; that is W056) | https://arxiv.org/pdf/2207.06591v1 (ok)"
+W058,pdf,https://aclanthology.org/2022.gebnlp-1.15.pdf,fulltext/W058.pdf,16,https://aclanthology.org/2022.gebnlp-1.15.pdf
+W059,pdf,https://aclanthology.org/2022.repl4nlp-1.8.pdf,fulltext/W059.pdf,11,https://aclanthology.org/2022.repl4nlp-1.8.pdf
+W060,pdf,https://aclanthology.org/2022.lateraisse-1.1.pdf,fulltext/W060.pdf,7,https://aclanthology.org/2022.lateraisse-1.1.pdf
+W061,pdf,supplied by Cyrus 2026-12-21,fulltext/W061.pdf,10,"arXiv and OpenAlex title search (none) | https://openreview.net/pdf/16453cf3bfb1072817ab09a3c5e483e1032821de.pdf (browser-verification challenge, curl and WebFetch) | OpenReview API (403 ChallengeRequired) | ellis.eu publication page (metadata only) | Zotero (not held)"
+W062,no_access,,,,"OpenAlex by DOI (closed) | https://link.springer.com/content/pdf/10.1007/978-94-6265-523-2_6.pdf (paywall) | ResearchGate author upload (403 to automated access) | Leiden repository search (no record found) | diversityatlas.io third-party copy (not used, unclear rights) | Zotero (not held)"
+W063,pdf,https://arxiv.org/pdf/2209.00320,fulltext/W063.pdf,17,https://arxiv.org/pdf/2209.00320
+W064,pdf,https://arxiv.org/pdf/2209.03661,fulltext/W064.pdf,7,https://arxiv.org/pdf/2209.03661
+W065,pdf,https://aclanthology.org/2022.naacl-main.197.pdf,fulltext/W065.pdf,11,https://aclanthology.org/2022.naacl-main.197.pdf
+W066,pdf,https://ceur-ws.org/Vol-3287/paper16.pdf,fulltext/W066.pdf,12,"arXiv title/author search (none) | CEUR-WS Vol-3287 index -> paper16.pdf (ok, published version)"
+W067,pdf,https://aclanthology.org/2022.findings-aacl.32.pdf,fulltext/W067.pdf,13,https://aclanthology.org/2022.findings-aacl.32.pdf
+W068,pdf,https://scholarpublishing.org/journals/index.php/ASSRJ/article/download/5284/5412,fulltext/W068.pdf,22,https://scholarpublishing.org/journals/index.php/ASSRJ/article/download/5284/5412
+W069,pdf,https://aclanthology.org/2022.ltedi-1.11.pdf,fulltext/W069.pdf,17,https://aclanthology.org/2022.ltedi-1.11.pdf
+W070,pdf,https://www.mdpi.com/2813-0324/3/1/3/pdf?version=1649929813,fulltext/W070.pdf,13,https://www.mdpi.com/2813-0324/3/1/3/pdf?version=1649929813
+W071,pdf,https://arxiv.org/pdf/2206.01691,fulltext/W071.pdf,14,https://arxiv.org/pdf/2206.01691
+W072,pdf,https://aclanthology.org/2022.gebnlp-1.16.pdf,fulltext/W072.pdf,6,https://aclanthology.org/2022.gebnlp-1.16.pdf
+W073,pdf,https://aclanthology.org/2022.bigscience-1.pdf,fulltext/W073.pdf,182,https://aclanthology.org/2022.bigscience-1.pdf
+W074,pdf,https://web.archive.org/web/20221206083450id_/https://muhaochen.github.io/articles/muhao_research_statement_2022.pdf,fulltext/W074.pdf,9,"arXiv/OpenAlex title search (none) | author homepage (now links a 2025 statement that does not cite Zhou) | Wayback Machine capture 2022-12-06 of the author-hosted 2022 research statement, title as listed (ok)"
+W075,pdf,https://web.archive.org/web/20220819021438id_/https://muhaochen.github.io/articles/muhao_research_statement_2022.pdf,fulltext/W075.pdf,8,"arXiv/OpenAlex title search (none) | author homepage (now links a 2025 statement) | Wayback Machine capture 2022-08-19 of the author-hosted 2022 research statement, title as listed (ok)"
+W076,pdf,https://www.cfilt.iitb.ac.in/resources/surveys/2022/niteesh_bias_survey_2022.pdf,fulltext/W076.pdf,13,"arXiv/OpenAlex title search (none) | web search -> CFILT IIT Bombay surveys page PDF (ok, institution-hosted technical report)"
+W077,pdf,https://arxiv.org/pdf/2203.14603,fulltext/W077.pdf,12,https://arxiv.org/pdf/2203.14603
+W078,pdf,https://arxiv.org/pdf/2205.02526,fulltext/W078.pdf,26,https://arxiv.org/pdf/2205.02526
+W079,pdf,https://aclanthology.org/2022.findings-emnlp.445.pdf,fulltext/W079.pdf,11,https://aclanthology.org/2022.findings-emnlp.445.pdf
+W080,pdf,https://aclanthology.org/2022.acl-long.127.pdf,fulltext/W080.pdf,18,https://aclanthology.org/2022.acl-long.127.pdf
+W081,pdf,https://arxiv.org/pdf/2211.13709,fulltext/W081.pdf,40,https://arxiv.org/pdf/2211.13709
+W082,no_access,,,,"OpenAlex by DOI 10.1109/icnlp55136.2022.00059 (closed, IEEE only) | arXiv title search (none) | web search (ResearchGate request-only) | author page sigs.tsinghua.edu.cn/lp (no PDF link) | Zotero (not held)"
+W083,pdf,https://aclanthology.org/2022.bigscience-1.3.pdf,fulltext/W083.pdf,16,https://aclanthology.org/2022.bigscience-1.3.pdf
+W084,pdf,https://aclanthology.org/2023.findings-emnlp.585.pdf,fulltext/W084.pdf,13,https://aclanthology.org/2023.findings-emnlp.585.pdf
+W085,pdf,https://arxiv.org/pdf/2408.07479,fulltext/W085.pdf,31,https://arxiv.org/pdf/2408.07479
+W086,pdf,https://aclanthology.org/2023.c3nlp-1.10.pdf,fulltext/W086.pdf,16,https://aclanthology.org/2023.c3nlp-1.10.pdf
+W087,pdf,https://arxiv.org/pdf/2301.00395,fulltext/W087.pdf,10,https://arxiv.org/pdf/2301.00395
+W088,pdf,https://aclanthology.org/2023.emnlp-main.634.pdf,fulltext/W088.pdf,21,https://aclanthology.org/2023.emnlp-main.634.pdf
+W089,pdf,https://arxiv.org/pdf/2310.20061,fulltext/W089.pdf,21,https://arxiv.org/pdf/2310.20061
+W090,pdf,https://aclanthology.org/2023.findings-eacl.157.pdf,fulltext/W090.pdf,14,https://aclanthology.org/2023.findings-eacl.157.pdf
+W091,pdf,https://lukyjanek.github.io/publications/2023-thesis-proposal-text.pdf,fulltext/W091.pdf,14,"OpenAlex title search (none) | web search -> author homepage PDF (ok, unpublished PhD thesis proposal)"
+W092,no_access,,,,"OpenAlex by DOI 10.1109/iceace60673.2023.10442889 (closed, IEEE only) | arXiv title search (none) | web search (none) | Zotero (not held)"
+W093,pdf,https://aclanthology.org/2023.blackboxnlp-1.22.pdf,fulltext/W093.pdf,12,https://aclanthology.org/2023.blackboxnlp-1.22.pdf
+W094,pdf,https://web.archive.org/web/20250503220749id_/http://jissr.net/api/static/2023-10-12_7,fulltext/W094.pdf,6,"http://doi.org/10.53469/jissr.2023.10(12).07 -> jissr.net/api/static/2023-10-12_7 (publisher server 502, three attempts) | Wayback Machine capture 2025-05-03 of the same publisher URL (ok, published version)"
+W095,pdf,https://arxiv.org/pdf/2309.15876,fulltext/W095.pdf,25,https://arxiv.org/pdf/2309.15876
+W096,pdf,https://publikationen.bibliothek.kit.edu/1000170506/153075013,fulltext/W096.pdf,8,https://publikationen.bibliothek.kit.edu/1000170506/153075013
+W097,pdf,https://aclanthology.org/2023.blackboxnlp-1.pdf,fulltext/W097.pdf,412,https://aclanthology.org/2023.blackboxnlp-1.pdf
+W098,pdf,https://idus.us.es/bitstream/11441/161734/1/GENDER%20BIASS.pdf,fulltext/W098.pdf,26,https://www.upo.es/revistas/index.php/ripp/article/download/8778/8300 | http://dx.doi.org/10.46661/rev.int.pensampolit..8778 | https://idus.us.es/bitstream/11441/161734/1/GENDER%20BIASS.pdf
+W099,pdf,https://aclanthology.org/2024.gebnlp-1.19.pdf,fulltext/W099.pdf,28,https://aclanthology.org/2024.gebnlp-1.19.pdf
+W100,pdf,https://arxiv.org/pdf/2306.07427,fulltext/W100.pdf,215,https://arxiv.org/pdf/2306.07427
+W101,pdf,https://aclanthology.org/2023.findings-acl.842.pdf,fulltext/W101.pdf,15,https://aclanthology.org/2023.findings-acl.842.pdf
+W102,pdf,https://www.mdpi.com/2673-2688/5/1/19/pdf?version=1707285598,fulltext/W102.pdf,22,https://www.mdpi.com/2673-2688/5/1/19/pdf?version=1707285598
+W103,pdf,https://arxiv.org/pdf/2403.10699,fulltext/W103.pdf,456,https://arxiv.org/pdf/2403.10699
+W104,no_access,,,,OpenAlex by DOI (closed) | https://link.springer.com/content/pdf/10.1007/s41060-024-00696-6.pdf (paywall) | arXiv title and author search (none) | web search (ResearchGate request-only) | Zotero (not held)
+W105,pdf,https://iris.unibs.it/bitstream/11379/615645/2/Discrimination_Bias_Detection_Through_Categorical_Association_in_Pre-Trained_Language_Models.pdf,fulltext/W105.pdf,17,https://doi.org/10.1109/access.2024.3482010 | https://iris.unibs.it/bitstream/11379/615645/2/Discrimination_Bias_Detection_Through_Categorical_Association_in_Pre-Trained_Language_Models.pdf
+W106,pdf,https://aclanthology.org/2024.c3nlp-1.6.pdf,fulltext/W106.pdf,19,https://aclanthology.org/2024.c3nlp-1.6.pdf
+W107,pdf,https://arxiv.org/pdf/2404.06619,fulltext/W107.pdf,12,https://arxiv.org/pdf/2404.06619
+W108,pdf,https://aclanthology.org/2025.trustnlp-main.36.pdf,fulltext/W108.pdf,28,https://aclanthology.org/2025.trustnlp-main.36.pdf
+W109,pdf,https://aclanthology.org/2024.lrec-main.671.pdf,fulltext/W109.pdf,15,https://aclanthology.org/2024.lrec-main.671.pdf
+W110,pdf,https://link.springer.com/content/pdf/10.1007/s11136-024-03765-2.pdf,fulltext/W110.pdf,21,https://link.springer.com/content/pdf/10.1007/s11136-024-03765-2.pdf
+W111,pdf,https://udspace.udel.edu/bitstreams/1b0b0efa-b8a5-4393-ac0b-0e2097f67ead/download,fulltext/W111.pdf,142,https://udspace.udel.edu/bitstreams/1b0b0efa-b8a5-4393-ac0b-0e2097f67ead/download
+W112,pdf,https://ceur-ws.org/Vol-3846/paper01.pdf,fulltext/W112.pdf,15,https://ceur-ws.org/Vol-3846/paper01.pdf
+W113,pdf,https://aclanthology.org/2024.emnlp-main.243.pdf,fulltext/W113.pdf,23,https://aclanthology.org/2024.emnlp-main.243.pdf
+W114,pdf,https://reis.cis.es/index.php/reis/article/download/2369/2620,fulltext/W114.pdf,36,"https://doi.org/10.5477/cis/reis.187.129-146 | https://dialnet.unirioja.es/descarga/articulo/9615394.pdf (connection failed) | publisher galley 2369/2620 (ok; bilingual file, Spanish pp.1-18 then English pp.19-36)"
+W115,pdf,https://link.springer.com/content/pdf/10.1007/s10462-025-11375-8.pdf,fulltext/W115.pdf,56,https://link.springer.com/content/pdf/10.1007/s10462-025-11375-8.pdf
+W116,pdf,https://arxiv.org/pdf/2503.04372,fulltext/W116.pdf,17,https://arxiv.org/pdf/2503.04372
+W117,pdf,https://arxiv.org/pdf/2504.11183,fulltext/W117.pdf,16,https://arxiv.org/pdf/2504.11183
+W118,pdf,https://aclanthology.org/2025.gebnlp-1.3.pdf,fulltext/W118.pdf,19,https://aclanthology.org/2025.gebnlp-1.3.pdf
+W119,pdf,https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0319301&type=printable,fulltext/W119.pdf,30,https://doi.org/10.1371/journal.pone.0319301 | PLOS printable PDF (ok)
+W120,pdf,https://aclanthology.org/2025.gebnlp-1.14.pdf,fulltext/W120.pdf,12,https://aclanthology.org/2025.gebnlp-1.14.pdf
+W121,pdf,https://sol.sbc.org.br/index.php/stil/article/download/37842/37620/,fulltext/W121.pdf,13,"https://sol.sbc.org.br/index.php/stil/article/download/37842/37620 (redirected to landing page without session) | same URL after visiting the galley viewer page (ok, published version)"
+W122,pdf,https://aclanthology.org/2025.emnlp-main.1488.pdf,fulltext/W122.pdf,26,https://aclanthology.org/2025.emnlp-main.1488.pdf
+W123,pdf,https://aclanthology.org/2025.c3nlp-1.6.pdf,fulltext/W123.pdf,12,https://aclanthology.org/2025.c3nlp-1.6.pdf
+W124,no_access,,,,OpenAlex by DOI (closed) | https://link.springer.com/content/pdf/10.1007/978-981-97-7946-8_8.pdf (paywall) | arXiv title and author search (none) | web search (ResearchGate request-only) | Zotero (not held)
+W125,no_access,,,,"OpenAlex by DOI 10.1109/wi-iat67162.2025.00050 (closed, IEEE only) | arXiv title and author search (none) | group publication page gsi.upm.es/en/investigacion/publicaciones/726 (no PDF) | web search incl. oa.upm.es (none) | Zotero (not held)"
+W126,pdf,https://arxiv.org/pdf/2506.12574,fulltext/W126.pdf,13,https://arxiv.org/pdf/2506.12574
+W127,pdf,https://journals-sol.sbc.org.br/index.php/jbcs/article/download/5799/3543,fulltext/W127.pdf,17,https://journals-sol.sbc.org.br/index.php/jbcs/article/download/5799/3543
+W128,pdf,https://doi.fil.bg.ac.rs/pdf/journals/fpregled/2025-2/fpregled-2025-52-2-10.pdf,fulltext/W128.pdf,20,https://doi.fil.bg.ac.rs/pdf/journals/fpregled/2025-2/fpregled-2025-52-2-10.pdf
+W129,pdf,https://ejlt.org/index.php/ejlt/article/download/1182/1129,fulltext/W129.pdf,38,https://ejlt.org/index.php/ejlt/article/download/1182/1129
+W130,pdf,https://arxiv.org/pdf/2611.09178,fulltext/W130.pdf,22,https://arxiv.org/pdf/2611.09178
+W131,pdf,https://iris.uniroma1.it/bitstream/11573/1768249/1/Tesi_dottorato_Dusi.pdf,fulltext/W131.pdf,130,https://iris.uniroma1.it/bitstream/11573/1768249/1/Tesi_dottorato_Dusi.pdf
+W132,pdf,https://arxiv.org/pdf/2610.23734,fulltext/W132.pdf,36,https://arxiv.org/pdf/2610.23734
+W133,pdf,https://aclanthology.org/2026.stereacult-1.1.pdf,fulltext/W133.pdf,12,https://aclanthology.org/2026.stereacult-1.1.pdf
+W134,pdf,https://arxiv.org/pdf/2606.30152,fulltext/W134.pdf,18,https://arxiv.org/pdf/2606.30152
+W135,pdf,https://www.researchsquare.com/article/rs-8922724/latest.pdf,fulltext/W135.pdf,46,https://www.researchsquare.com/article/rs-8922724/latest.pdf
+W136,pdf,https://journals-kokandsu.uz/index.php/kspi/article/download/9837/9658,fulltext/W136.pdf,6,https://journals-kokandsu.uz/index.php/kspi/article/download/9837/9658
+W137,pdf,https://raw.githubusercontent.com/StergiosCha/stergioschatzikyriakidis/main/app/publications/diamantopoulos.pdf,fulltext/W137.pdf,12,"OpenAlex by DOI 10.1007/978-3-032-37249-9_15 (closed at Springer) | arXiv search (none) | Zotero (not held) | author homepage stergioschatzikyriakidis.org publications list -> author-hosted PDF (ok, author manuscript in LNCS format)"
+W138,pdf,https://dbc.wroc.pl/Content/151081/Walkiewicz_Gender_Bias_in_Machine_Translation_A_Case_Study_on_Translations.pdf,fulltext/W138.pdf,12,https://dbc.wroc.pl/Content/151081/Walkiewicz_Gender_Bias_in_Machine_Translation_A_Case_Study_on_Translations.pdf
+W139,pdf,https://arxiv.org/pdf/2605.07622,fulltext/W139.pdf,32,https://arxiv.org/pdf/2605.07622
+W140,pdf,https://iris.unitn.it/bitstream/11572/482732/1/phd_unitn_Piergentili_Andrea.pdf,fulltext/W140.pdf,332,https://iris.unitn.it/bitstream/11572/482732/1/phd_unitn_Piergentili_Andrea.pdf
+W141,pdf,https://www.mdpi.com/2078-2489/17/4/342/pdf?version=1775118284,fulltext/W141.pdf,37,https://www.mdpi.com/2078-2489/17/4/342/pdf?version=1775118284
+W142,pdf,https://arxiv.org/pdf/2609.02651,fulltext/W142.pdf,14,https://arxiv.org/pdf/2609.02651
+W143,pdf,https://dbc.wroc.pl/Content/151077/Stanimir_Wspolczesne_problemy_spoleczno-ekonomiczne.pdf,fulltext/W143.pdf,120,https://dbc.wroc.pl/Content/151077/Stanimir_Wspolczesne_problemy_spoleczno-ekonomiczne.pdf
+W144,html,https://zenodo.org/records/24643614,fulltext/W144.txt,,"https://doi.org/10.5281/zenodo.24643613 (concept DOI) | https://doi.org/10.5281/zenodo.24643614 (version record; software archive, no paper PDF) | Zenodo API record description saved as text (the 8.5 MB code zip was not downloaded)"
+W145,pdf,https://revistaprismasocial.es/ps/article/download/6293/6658,fulltext/W145.pdf,16,"https://revistaprismasocial.es/ps/article/download/6293/6619 (404) | DOI landing page -> galley 6293/6658 (ok, Spanish version of record) | galley 6293/6659 is the publisher's English version (15 pp, not saved)"

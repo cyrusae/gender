@@ -1,0 +1,23 @@
+{
+  "work_id": "W007",
+  "title_as_in_file": "ASTRAEA: Grammar-based Fairness Testing",
+  "version_coded": "preprint v5 (arXiv 2010.02542v5, 10 Jan 2022, in IEEE TSE layout)",
+  "language": "en",
+  "reference_entry": "[86] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, 2019.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 6,
+      "section": "3 Related Work (Fairness in NLP)",
+      "passage": "For instance, researchers have shown that occupation words in English language automatically carry gender information (e.g., “policeman” versus “policewoman”) [86], [88].",
+      "passage_translation": "",
+      "appendix_a_claim": "none (no Appendix A row matches; the statement is about English occupation words carrying gender information, not a reported number)",
+      "appendix_b_issue": "none apparent",
+      "depends": "no",
+      "depends_reason": "The sentence is related-work background on word-embedding debiasing; ASTRAEA's grammars, metamorphic oracle and fairness-violation counts use nothing from the cited paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The cited result is stated about English and used to say that English has grammatical gender, whereas the target paper studies Spanish and French and treats English as lacking it; [88] (Zmigrod et al.) is cited jointly. No use of MWEAT, the word lists or the mitigations was found."
+}

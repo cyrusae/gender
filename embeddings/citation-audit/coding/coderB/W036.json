@@ -1,0 +1,23 @@
+{
+  "work_id": "W036",
+  "title_as_in_file": "Debiasing Multilingual Word Embeddings: A Case Study of Three Indian Languages",
+  "version_coded": "preprint v2 (arXiv:2107.10181v2)",
+  "language": "en",
+  "reference_entry": "[21] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of EMNLP.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "Zhou et al. [21] reveal that bias exists in languages with grammatical gender and make an attempt to debias English-Spanish embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES/FR MWEAT, Original (general claim that bias exists in these embeddings)",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "One related-work sentence; the work's own results use linear projection (Dev and Phillips), the InBias/ExBias measures of Zhao et al. 2020 and its own Hindi, Bengali and Telugu word lists."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The InBias measure (absolute difference between the masculine form's distance to male seeds and the feminine form's distance to female seeds) resembles MWEAT in comparing paired forms, but it is a different formula and is credited to Zhao et al. 2020, so 'metric' was not given. Debiasing is linear projection on aligned embeddings, not Shift, Hybrid or De-Align."
+}

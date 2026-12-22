@@ -1,0 +1,23 @@
+{
+  "work_id": "W045",
+  "title_as_in_file": "Machine Translation and Gender Biases in Video Game Localisation: A Corpus-Based Analysis",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou P., Shi W., Zhao J. et al. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Association for Computational Linguistics, Hong Kong (China). January 2019: 5276-5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "method",
+      "page": 1,
+      "section": "Abstract",
+      "passage": "To this end, we created a parallel corpus to compare source documents and each translation to visualise the semantic and grammatical directions of the word embeddings [Zhou et al., 2019] and extracted the collocations and concordance lines that represented gender identity by analysing the patterns in the source language.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B7; B9; B13",
+      "depends": "no",
+      "depends_reason": "The reported results are manual counts of gender errors in machine translation output and concordance examples; no embedding directions are computed or shown in the body, so nothing rests on the semantic/grammatical direction construction."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The only citation is in the work's own abstract, which states the semantic/grammatical directions approach as part of its procedure; the body (sections II-III) describes manual annotation and Sketch Engine concordances and reports no embedding analysis. The method code therefore rests on the stated use only."
+}

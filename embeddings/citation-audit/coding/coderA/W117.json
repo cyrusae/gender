@@ -1,0 +1,23 @@
+{
+  "work_id": "W117",
+  "title_as_in_file": "Bias Beyond English: Evaluating Social Bias and Debiasing Methods in a Low-Resource Setting",
+  "version_coded": "preprint v2 (arXiv 2504.11183v2)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2.2 Social Bias in the Multilingual Setting",
+      "passage": "Zhou et al. (2019) evaluated gender bias in grammatically gendered languages, with experiments on French and Spanish text.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Describes what the paper studied without stating a result; the work's own metric (NBS) and debiasing methods (CDA, Dropout, SenDeb) come from other sources."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Section 3.3.2 (page 6) argues that Russian grammatical gender marking can reinforce gender bias in models, without citing Zhou et al. or using its methods."
+}

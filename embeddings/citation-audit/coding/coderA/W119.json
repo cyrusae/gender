@@ -1,0 +1,122 @@
+{
+ "work_id": "W119",
+ "title_as_in_file": "Detecting gender bias in Arabic text through word embeddings",
+ "version_coded": "published",
+ "language": "en",
+ "reference_entry": "Zhou P, Shi W, Zhao J, Huang KH, Chen M, Cotterell R, Chang KW. Examining gender bias in languages with grammatical gender. arXiv preprint 2019 Sep 5. https://arxiv.org/abs/1909.02224",
+ "n_intext_citations": 9,
+ "codes": [
+  {
+   "code": "finding",
+   "page": 2,
+   "section": "Introduction",
+   "passage": "Yet, despite their tremendous potential, many studies show that word embeddings comprehend the biases in the data on which they are trained, which encapsulates societal preconceptions and prejudices [3,5,29,33].",
+   "passage_translation": "",
+   "appendix_a_claim": "General claim that embeddings carry gender bias; nearest row: Table 1 ES/FR MWEAT, Original",
+   "appendix_b_issue": "B1; §3.1 zero point",
+   "depends": "no",
+   "depends_reason": "Generic group citation used as motivation; the work measures bias in its own Arabic embeddings."
+  },
+  {
+   "code": "mention",
+   "page": 2,
+   "section": "Introduction",
+   "passage": "Due to grammatical gender, Arabic word professions are naturally associated with female and male components in the embedding space, and this association should not be deemed a stereotype [33].",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "Background citation only."
+  },
+  {
+   "code": "finding",
+   "page": 2,
+   "section": "Introduction (sentence runs from PDF p. 2 to p. 3)",
+   "passage": "However, gender bias is still present in Arabic word embeddings where, when projecting the male and female professions into the gender subspace, for example, one observes that the word vector \"ممرضة\" (female nurse) is inclined more towards the female direction than the word vector \"ممرض\" (male nurse) is towards the male direction, which ideally should be a symmetrical inclination in order to be free of any gender bias [33].",
+   "passage_translation": "",
+   "appendix_a_claim": "Occupation words are asymmetric on the semantic gender direction, feminine forms further out; nearest row: Figure 1 word coordinates",
+   "appendix_b_issue": "§3.1 zero point",
+   "depends": "yes",
+   "depends_reason": "The asymmetry pattern and the symmetry ideal cited to [33] are the basis for the Direct Bias extension (Eq. 6) that produces all the occupation results."
+  },
+  {
+   "code": "finding",
+   "page": 3,
+   "section": "Introduction",
+   "passage": "Zhou et al. [33] and Sabaghi and Caliskan [29] delved into bias within grammatically gendered languages, revealing that word embeddings encompass both semantic and grammatical gender components, potentially skewing measurements of social gender bias.",
+   "passage_translation": "",
+   "appendix_a_claim": "Separate semantic and grammatical gender components; nearest row: cos(semantic, grammatical direction), ES",
+   "appendix_b_issue": "B9; B13",
+   "depends": "no",
+   "depends_reason": "The work estimates its own grammatical direction on Arabic and compares results before and after removing it, rather than relying on the reported result."
+  },
+  {
+   "code": "mention",
+   "page": 3,
+   "section": "Introduction",
+   "passage": "Zhou et al. [33] introduced MWEAT, a modified version of the WEAT test specifically considering grammatical gendered words, applied to the French and Spanish languages. This authors’ nuanced exploration addresses an essential gap in the literature, paving the way for a deeper understanding of gender bias in languages with grammatical gender components.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "Describes MWEAT as prior work; its use of the same absolute-difference form is coded separately under metric."
+  },
+  {
+   "code": "metric",
+   "page": 12,
+   "section": "Gender bias quantification (Direct bias quantification, Eq. 6)",
+   "passage": "We extend the definition to quantify gendered word forms in gendered languages. For nouns with masculine (w⃗m ) and feminine (⃗ wf ) forms, we assess whether these forms exhibit symmetry with respect to the gender direction: DirectBias = |cos(w⃗m , d⃗g )| – |cos(⃗ wf , d⃗g )| (6) The direct bias value directly corresponds to the level of gender bias observed. A positive value indicates a bias toward males, a negative value indicates a bias toward females, and a zero value suggests neutrality.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "§3.1 zero point",
+   "depends": "yes",
+   "depends_reason": "uncited match: Eq. 6 has the same difference-of-absolute-values form over masculine and feminine word forms as Zhou et al. Eq. 1, with cosine to a gender direction replacing the WEAT association s(w, A, B); every male- or female-biased occupation label is the sign of this score, which assumes that zero on the direction is neutral."
+  },
+  {
+   "code": "finding",
+   "page": 14,
+   "section": "Grammatical gender identification",
+   "passage": "Our hypothesis suggests that word embeddings not only capture semantic gender information but also learn a grammatical gender component, as proposed in [29,33].",
+   "passage_translation": "",
+   "appendix_a_claim": "Embeddings encode a grammatical gender component; nearest row: Grammatical-gender classifier accuracy, ES / FR",
+   "appendix_b_issue": "B9; B13",
+   "depends": "no",
+   "depends_reason": "Taken as a hypothesis motivating the work, which then trains its own Arabic classifier."
+  },
+  {
+   "code": "lists",
+   "page": 14,
+   "section": "Grammatical gender identification",
+   "passage": "To identify the grammatical gender direction, we translate a set of approximately 6,000 common French nouns used in [33] into Arabic. This set comprises 3,000 grammatically masculine nouns and an equivalent set of nouns classified as feminine. However, it is important to note that grammatical gender is not inherently preserved during the translation process. To categorize the resulting translated words into Arabic feminine/masculine nouns, we utilize the CAMeL tool [27], an open-source tool for Arabic NLP in Python, to validate whether the translated nouns exhibit the noun’s part-of-speech (POS) characteristics and classify the noun into its corresponding grammatical gender.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "B13",
+   "depends": "can't tell",
+   "depends_reason": "The French noun lists, which contain non-nouns, animates and words listed under both genders, are the source for the Arabic grammatical direction, but the translations were checked for part of speech and re-labelled for gender with CAMeL, so how much of the problem carries over is not reported."
+  },
+  {
+   "code": "method",
+   "page": 14,
+   "section": "Grammatical gender identification (Eqs. 11-12)",
+   "passage": "Our approach for disentangling grammatical gender from embeddings draws inspiration from the work of Zhou et al. [33] and Sabbaghi and Caliskan [29]. We assume that these grammatical gender signals might interfere with the measurements of semantic gender bias. Hence, we disentangle these grammatical gender signals from the embeddings.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "B9; B13",
+   "depends": "can't tell",
+   "depends_reason": "The conclusion that bias persists after disentanglement rests on a grammatical direction learned by a linear SVC (as in the release, not the LDA the paper states) and projected out as in Zhou et al.; whether that direction is affected by the translated noun list cannot be judged from the text."
+  },
+  {
+   "code": "mention",
+   "page": 26,
+   "section": "Discussion",
+   "passage": "This is the same intuition by which word embeddings are constructed [3,5,29,33], and bias quantification tests such as the WEAT and Direct Bias tests are designed.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "Background citation only."
+  }
+ ],
+ "file_problem": "",
+ "notes": "The WEAT tests are standard Caliskan-style WEAT with translated Caliskan lists, not MWEAT; the MWEAT-like element is the Direct Bias extension in Eq. 6. Arabic words are partly lost in the text extraction, so quotation marks in one passage enclose missing or broken Arabic. Correction after the independent recheck (2026-12-21): the two Arabic words in the p. 2 finding passage, lost in text extraction, were restored from the rendered PDF page."
+}

@@ -1,0 +1,34 @@
+{
+  "work_id": "W112",
+  "title_as_in_file": "On the Relationship of Social Gender Equality and Grammatical Gender in Pre-trained Large Language Models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "[29] P. Zhou, W. Shi, J. Zhao, K.-H. Huang, M. Chen, R. Cotterell, K.-W. Chang, Examining Gender Bias in Languages with Grammatical Gender, in: K. Inui, J. Jiang, V. Ng, X. Wan (Eds.), Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), Association for Computational Linguistics, Hong Kong, China, 2019, pp. 5276–5284. URL: https://aclanthology.org/D19-1531. doi:10.18653/v1/D19-1531.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2. Related Work",
+      "passage": "However, while the proposed methods work well for English-based LLMs, they fail to capture bias for languages with a rich morphology or gender-marking, such as German, Polish or Spanish [29].",
+      "passage_translation": "",
+      "appendix_a_claim": "none (general premise that English bias measures do not carry over to gendered languages; not a numbered row in Appendix A)",
+      "appendix_b_issue": "none directly",
+      "depends": "no",
+      "depends_reason": "The statement motivates the study, but the work's bias scores come from its own templates and masked-token association scores (adapted from Kurita et al.) on BERT and RoBERTa models."
+    },
+    {
+      "code": "finding",
+      "page": 5,
+      "section": "3.3. Bias Quantification",
+      "passage": "In English a few gendered words exist (e.g., king/queen, waiter/waitress, actor/actress), and measuring the association score for sentences with those words, e.g., \"[TARGET] is the waitress\", with male or female options would yield misleading results when using word embedding projection methods [29], thus showing a gender bias against men instead of women.",
+      "passage_translation": "",
+      "appendix_a_claim": "none (argument that projection on a gender direction misleads for gendered word forms; not a numbered row in Appendix A)",
+      "appendix_b_issue": "none directly",
+      "depends": "no",
+      "depends_reason": "The choice to replace professions with economic sectors is also supported by the work's own association-score distributions for Spanish (its Figure 1) and by Bartl et al.'s German result, so it does not rest on this citation alone."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Numeric citation style: Zhou et al. is [29], cited twice. The first passage attributes to a 2019 static-embedding paper on Spanish and French a statement about LLMs and about German and Polish; no MWEAT, word list or mitigation from Zhou et al. is used."
+}

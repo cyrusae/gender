@@ -1,0 +1,23 @@
+{
+  "work_id": "W011",
+  "title_as_in_file": "Decision Algorithm for the Automatic Determination of the Use of Non-Inclusive Terms in Academic Texts",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou, P.; Shi, W.; Zhao, J.; Huang, K.-H.; Chen, M.; Cotterell, R.; Chang, K.-W. Examining gender bias in languages with grammatical gender. arXiv 2019, arXiv:1909.02224.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "2. State of the Art",
+      "passage": "Although most of the literature is focused on the English language, interesting approaches are also extending research to other languages such as French and Spanish [71,72]: They both show that word embeddings suffer from bias in hate speech and gender analysis, and different methods are proposed to overcome this issue.",
+      "passage_translation": "",
+      "appendix_a_claim": "Table 1 ES MWEAT, Original; Table 1 FR MWEAT, Original (generic restatement: French and Spanish word embeddings show gender bias)",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The work trains an SVM on part-of-speech, gender and number features of words in context to detect non-inclusive Spanish usage; it uses no word embeddings or embedding bias scores, so its results do not rest on this statement."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Numeric citation style: Zhou et al. is [72], cited once, jointly with [71] (SemEval-2019 Task 5). The same sentence mentions in passing that methods are proposed, without naming or using any of the paper's mitigations."
+}

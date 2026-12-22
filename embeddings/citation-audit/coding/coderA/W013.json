@@ -1,0 +1,23 @@
+{
+  "work_id": "W013",
+  "title_as_in_file": "Evaluating Bias In Dutch Word Embeddings",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. EMNLP-IJCNLP 2019 - 2019 Conference on Empirical Methods in Natural Language Processing and 9th International Joint Conference on Natural Language Processing, Proceedings of the Conference, pages 5276–5284, 9.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "While some work has been done in languages that contain grammatical gender like Spanish and French (Zhou et al., 2019), these proposed methods are restricted to traditional embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "One-clause limitation remark about scope (static embeddings only); the work does not use the methods it refers to."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Only citation of the paper. The work measures bias with standard WEAT/SEAT and clustering and mitigates with Hard-Debias (Bolukbasi et al.) and Sent-Debias on Dutch translations of the English lists; no use of MWEAT, the paper's lists or its mitigations was found."
+}

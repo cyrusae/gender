@@ -1,0 +1,45 @@
+{
+  "work_id": "W042",
+  "title_as_in_file": "HONEST: Measuring Hurtful Sentence Completion in Language Models",
+  "version_coded": "published (NAACL-HLT 2021, pages 2398–2406)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "4 Related Work",
+      "passage": "On top of that, several studies have been proposed to measure and mitigate bias in word embeddings (Chaloner and Maldonado, 2019; Zhou et al., 2019; Nissim et al., 2020)",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background-only citation in a list of word-embedding bias studies."
+    },
+    {
+      "code": "finding",
+      "page": 4,
+      "section": "4 Related Work",
+      "passage": "Only McCurdy and Serbetçi (2017); Zhou et al. (2019) examine the bias in word embeddings of gender-inflected languages, demonstrating the need for an adequate framework different from the ones proposed for English.",
+      "passage_translation": "",
+      "appendix_a_claim": "No numeric Appendix A row; repeats the paper's general premise that English bias measures do not carry over to languages with grammatical gender.",
+      "appendix_b_issue": "§3.1 zero point; B1 (only insofar as MWEAT is the framework the paper offers)",
+      "depends": "no",
+      "depends_reason": "The sentence motivates looking beyond English, but the paper's results come from its own cloze templates, the HurtLex lexicon and the HONEST score on BERT and GPT-2 completions, none of which use the cited paper's metric or numbers."
+    },
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "Ethical Considerations",
+      "passage": "However, our results, together with those of (Sheng et al., 2019; Kurita et al., 2019; Zhou et al., 2019), should make us reflect on the dual use of these models, i.e., how they are used outside our research community.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Grouped citation supporting an ethical remark; no specific result of the paper is stated."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Whole text read; no use of MWEAT, the paper's word lists or Shift/Hybrid/De-Align. The two-column text is interleaved around the second and third citations in the flow file, so those passages were checked against the layout file."
+}

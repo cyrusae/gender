@@ -1,0 +1,23 @@
+{
+  "work_id": "W024",
+  "title_as_in_file": "Towards Controllable Biases in Language Generation",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "",
+  "n_intext_citations": 0,
+  "codes": [
+    {
+      "code": "false_hit",
+      "page": 10,
+      "section": "References",
+      "passage": "No reference-list entry for Zhou et al. 2019 and no in-text citation. The only 'Zhou' in the file is Yichao Zhou, co-author of Zhao et al. 2018b, 'Learning gender-neutral word embeddings'; no occurrence of 'MWEAT', 'grammatical gender', 'semantic gender' or 'Examining gender bias'. The whole text, the reference list (PDF pages 9-10) and the appendices were read.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is the published Findings of EMNLP 2020 version; whether another version (e.g. an arXiv preprint) cites the paper was not checked."
+}

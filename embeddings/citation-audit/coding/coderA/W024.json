@@ -1,0 +1,23 @@
+{
+  "work_id": "W024",
+  "title_as_in_file": "Towards Controllable Biases in Language Generation",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "",
+  "n_intext_citations": 0,
+  "codes": [
+    {
+      "code": "false_hit",
+      "page": 10,
+      "section": "References (whole file checked)",
+      "passage": "No reference-list entry for Zhou et al. 2019 and no in-text citation; the only occurrence of 'Zhou' is the co-author Yichao Zhou in 'Jieyu Zhao, Yichao Zhou, Zeyu Li, Wei Wang, and KaiWei Chang. 2018b. Learning gender-neutral word embeddings.' No occurrence of 'MWEAT', 'De-Align' or 'grammatical gender'; the work is on trigger-based bias control in English text generation.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The whole file, including the appendix, was read. The false match may come from the Zhao, Zhou et al. 2018b entry, but the file cannot confirm that."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W012",
+  "title_as_in_file": "Don’t guess my gender, gurl: The inadvertent impact of gender inferences",
+  "version_coded": "conference paper, institutional repository copy",
+  "language": "en",
+  "reference_entry": "51. Zhou, P., Shi, W., Zhao, J., Huang, K-H., Chen, M., Cotterell, R., & Chang, K-W,: Examining gender bias in languages with grammatical gender. In: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing, pp. 5279-5287 (2019).",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "5.1 Misgendering in social media is discriminatory",
+      "passage": "The same gender biases have been shown in natural language processing [51,52], another method used to support gender classifiers [53].",
+      "passage_translation": "",
+      "appendix_a_claim": "General claim that the original embeddings are gender-biased (Table 1 MWEAT, Original); no specific number is repeated",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The work is a survey of 109 Twitter users about inferred gender; the citation is one supporting sentence in the discussion and no result is computed from it."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Numeric citation style ([51]), cited jointly with the Sun et al. 2019 review [52]. The restatement is generic: it does not mention word embeddings or grammatical gender."
+}

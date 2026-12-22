@@ -1,0 +1,23 @@
+{
+  "work_id": "W054",
+  "title_as_in_file": "Using Word Embeddings to Quantify Ethnic Stereotypes in 12 years of Spanish News",
+  "version_coded": "published (ALTA 2021)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and KaiWei Chang. 2019. Examining gender bias in languages with grammatical gender. arXiv preprint arXiv:1909.02224.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "In the context of model stereotypical bias analysis, which is the focus of this paper, the first disseminated studies concern gender bias (Bolukbasi et al., 2016a,b; Zhao et al., 2018; Gonen and Goldberg, 2019; Park et al., 2018; Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Works on Spanish embeddings but uses the Garg et al. bias score with its own nationality and concept lists, and excludes feminine inflections; no use of MWEAT, the paper's lists or its mitigations was found."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W096",
+  "title_as_in_file": "Participatory design of a social robot and robot-mediated storytelling activity to raise awareness of gender inequality among children",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "[23] P. Zhou, W. Shi, J. Zhao, K.-H. Huang, M. Chen, R. Cotterell, and K.-W. Chang, “Examining gender bias in languages with grammatical gender,” arXiv preprint arXiv:1909.02224, 2019.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 7,
+      "section": "V. EXPERIMENTAL EVALUATION, C. Results, 1) Robot-based learning activity",
+      "passage": "Conversely, the less constructive solutions would promote inaction or quarrel (“I would do nothing.”, “We get angry.”), with some even revealing the gender biases in the language spoken [23] (“We hire a cleaning lady.”).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The citation is attached to a remark about a child's comment in a French-language activity; the work contains no embedding or NLP analysis."
+}

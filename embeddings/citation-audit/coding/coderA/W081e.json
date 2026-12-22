@@ -1,0 +1,23 @@
+{
+  "work_id": "W081e",
+  "title_as_in_file": "Undesirable biases in NLP: Averting a crisis of measurement",
+  "version_coded": "preprint v1 (arXiv 2211.13709v1)",
+  "language": "en",
+  "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K.-H., Chen, M., Cotterell, R., & Chang, K.-W. (2019). Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pp. 5276–5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 18,
+      "section": "5.2 Operationalization and validity issues when generalizing bias measures (Table 2)",
+      "passage": "Nouns can be gendered or neutral, e.g., Italian: scultore (m)/scultrice (f) (English: sculptor ) vs. fiorista (m/f) (English: florist). Similarly for Spanish, French, German (Zhou et al., 2019; Chen et al., 2021).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Cited in a table cell as a source for the linguistic fact that profession nouns can be gendered in Spanish, French and German; no result, metric or list is taken."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Only in-text citation is in Table 2. Section 4.2 discusses separating gender bias from grammatical gender but cites Limisiewicz & Mareček (2022), not Zhou et al., so no method code was given."
+}

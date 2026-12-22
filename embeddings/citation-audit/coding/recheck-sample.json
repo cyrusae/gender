@@ -1,0 +1,122 @@
+[
+ {
+  "coder": "A",
+  "work_id": "W028",
+  "entry_index": 2,
+  "code": "finding",
+  "page": 19,
+  "passage": "Some, such as Zhou et al. [39], propose that there is not one but two gender directions given the characteristics of Spanish, considering one direction as semantic and the other as grammatical. In such a way that words like perfume in Spanish are masculine but strongly associated with the feminine gender, so it will try to eliminate the bias by considering both components. This is why, in our formal definition of bias, “stereotyped expressions” is preferred, rather than just mentioning words or isolated terms."
+ },
+ {
+  "coder": "A",
+  "work_id": "W041",
+  "entry_index": 0,
+  "code": "finding",
+  "page": 4,
+  "passage": "The same gender biases have been shown in natural language processing [55, 66], another method used to support gender classifiers [11]."
+ },
+ {
+  "coder": "B",
+  "work_id": "W115",
+  "entry_index": 3,
+  "code": "mention",
+  "page": 12,
+  "passage": "Zhou et al. (2019), Zhao et al. (2020),"
+ },
+ {
+  "coder": "A",
+  "work_id": "W039",
+  "entry_index": 1,
+  "code": "mention",
+  "page": 5,
+  "passage": "There are several extensions to WEAT: For instance WEAT for gendered languages by Zhou et al. [2019] and the \"Generalized WEAT\" by Swinger et al. [2019], which allows to apply WEAT to more than two different attribute and target groups."
+ },
+ {
+  "coder": "A",
+  "work_id": "W134",
+  "entry_index": 3,
+  "code": "critique",
+  "page": 2,
+  "passage": "all these existing methods [5, 19, 20] rely exclusively on static word embeddings trained from unconstrained natural corpus contexts, and no prior work has attempted such disentanglement within contextual pre-trained language models."
+ },
+ {
+  "coder": "A",
+  "work_id": "W134",
+  "entry_index": 5,
+  "code": "mention",
+  "page": 4,
+  "passage": "Zhou et al. [5] pioneered a disentanglement paradigm that separately estimates grammatical and semantic gender directions in embedding space, and further eliminates grammatical gender components from semantic gender vectors to isolate social gender bias."
+ },
+ {
+  "coder": "A",
+  "work_id": "W076",
+  "entry_index": 0,
+  "code": "mention",
+  "page": 8,
+  "passage": "Few recent works have explored the issue of social bias in languages such as Arabic, Italian, Spanish, French, and Korean ((Lauscher et al., 2020; Sanguinetti et al., 2020; Zhou et al., 2019; Kurpicz-Briki, 2020; Moon et al., 2020))."
+ },
+ {
+  "coder": "A",
+  "work_id": "W032",
+  "entry_index": 0,
+  "code": "mention",
+  "page": 8,
+  "passage": "See Zhou et al. (2019) for a complete discussion of gender bias in languages with grammatical gender."
+ },
+ {
+  "coder": "A",
+  "work_id": "W115",
+  "entry_index": 11,
+  "code": "mention",
+  "page": 32,
+  "passage": "Zhou et al. (2019) ES, FR - Both gender forms of occupations Only for mitigation"
+ },
+ {
+  "coder": "B",
+  "work_id": "W008",
+  "entry_index": 0,
+  "code": "mention",
+  "page": 6,
+  "passage": "Zhou et al. (2019) focus on measuring bias in languages with grammatical gender."
+ },
+ {
+  "coder": "B",
+  "work_id": "W137",
+  "entry_index": 2,
+  "code": "mention",
+  "page": 10,
+  "passage": "Our epicene noun dataset provides a replicable methodology for morphologically-rich languages [21,2]."
+ },
+ {
+  "coder": "A",
+  "work_id": "W121",
+  "entry_index": 1,
+  "code": "mention",
+  "page": 2,
+  "passage": "For instance, Zhou et al. (2019) investigated bias in bilingual embeddings and proposed an evaluation metric for languages requiring gender morphological agreement, such as Spanish and French."
+ },
+ {
+  "coder": "A",
+  "work_id": "W060",
+  "entry_index": 0,
+  "code": "finding",
+  "page": 2,
+  "passage": "Zhou et al. (2019) observed the bias in bilingual embeddings from MUSE while translating ES-EN and FR-EN, where both the Spanish and French are gendered languages."
+ },
+ {
+  "coder": "A",
+  "work_id": "W090",
+  "entry_index": 3,
+  "code": "finding",
+  "page": 4,
+  "passage": "The paper also proposes bias mitigation methods and demonstrates that the quality of the embeddings is preserved via word-translation experiments."
+ },
+ {
+  "coder": "B",
+  "work_id": "W141",
+  "entry_index": 0,
+  "code": "mention",
+  "page": 2,
+  "passage": "In recent decades, a growing body of scholarship in linguistics, sociology, and computational social science has documented how androcentric language pervades institutional writing: job advertisements that implicitly address male candidates, legal documents that grammatically render women invisible, and administrative texts that treat masculinity as the unmarked default of the human [1–3]."
+ }
+]

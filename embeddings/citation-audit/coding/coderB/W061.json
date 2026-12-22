@@ -1,0 +1,45 @@
+{
+  "work_id": "W061",
+  "title_as_in_file": "Detection and Mitigation of Political Bias in Natural Language Processing: A Literature Review",
+  "version_coded": "preprint (anonymous ACL submission)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP).",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 7,
+      "section": "4 Political Bias Mitigation – Reinforced Calibration",
+      "passage": "Furthermore, this approach is dependent on the quality of previously defined political bias words, which can have a significant impact on the final results (Zhou et al., 2019; Liu et al., 2021).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "5 Future Research Directions – Application of Bias Mitigation Techniques from Other Bias Types",
+      "passage": "In addition, Zhou et al. (2019) retrained language models with a fairness loss to ensure unbiased text generation.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "critique",
+      "page": 8,
+      "section": "5 Future Research Directions – Application of Bias Mitigation Techniques from Other Bias Types",
+      "passage": "These approaches rely on the retraining of the underlying language model, which is often not available (such as in the case of GPT-3) or computationally costly.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Neither citing sentence matches the target paper: it does not retrain language models with a fairness loss, and it does not report a word-list quality result (the p. 7 claim is related in topic to B8), so p. 7 was coded 'mention' rather than 'finding'. The critique is a group limitation remark ('These approaches') that includes the paper only through that description, a borderline use of ruling 2."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W016",
+  "title_as_in_file": "Intrinsic Bias Metrics Do Not Correlate with Application Bias",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In EMNLP/IJCNLP.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 5,
+      "section": "3.4 Languages",
+      "passage": "It is important to take a language with pervasive gender-marking (Spanish) into account, as previous work has shown that grammatical gender-marking has a strong effect on gender bias in embeddings (McCurdy and Serbetci, 2017; Gonen et al., 2019; Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "No single row: general restatement that grammatical gender affects measured gender bias in embeddings; nearest rows are cos(semantic, grammatical direction), ES (§2.1) and Table 1 ES MWEAT, Original",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The citation, shared with two other papers, motivates including Spanish; the conclusion that WEAT does not reliably correlate with extrinsic bias comes from the work's own experiments with standard WEAT and its own Spanish lists."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The Spanish WEAT lists (Appendix B.3) were compared with the target paper's attribute list and are not the same (e.g. femenino, tío, él/ella, hermano); no use of MWEAT or the mitigations was found. The grammatical-gender balancing in Section 4.3 cites Gonen et al. and McCurdy and Serbetci, not Zhou et al."
+}

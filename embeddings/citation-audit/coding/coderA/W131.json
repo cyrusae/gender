@@ -1,0 +1,23 @@
+{
+ "work_id": "W131",
+ "title_as_in_file": "Analysis and Detection of Social Biases in Deep Neural Language Models",
+ "version_coded": "thesis (PhD, National PhD Program in Artificial Intelligence, Sapienza University of Rome / University of Brescia, academic year 2024–2025)",
+ "language": "en",
+ "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K.-H., Chen, M., Cotterell, R., & Chang, K.-W. (2019). Examining Gender Bias in Languages with Grammatical Gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), 5276–5284. https://doi.org/10.18653/v1/D19-1531",
+ "n_intext_citations": 1,
+ "codes": [
+  {
+   "code": "mention",
+   "page": 40,
+   "section": "4.1.1. From word embeddings to LM bias measurement.",
+   "passage": "Bias detection was also extended beyond English-centric settings. For instance, Zhou et al. (2019) studied how grammatical gender and typological properties can interact with gender bias measurements across languages.",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": ""
+  }
+ ],
+ "file_problem": "",
+ "notes": "Read in full (bibliography checked only for the entry, PDF page 129, where the DOI is broken across lines after 'D'); the single citation describes the paper's topic without repeating a result, and the thesis's own experiments are English-only with no MWEAT, Zhou word lists or mitigations. Grammatical gender in other languages appears again, uncited, only as a limitation/future direction (PDF pages 102 and 104); other 'Zhou' citations are different papers (Zhou et al., 2023; Zhou & Srikumar, 2022)."
+}

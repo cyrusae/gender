@@ -1,0 +1,23 @@
+{
+  "work_id": "W032",
+  "title_as_in_file": "An Empirical Survey of the Effectiveness of Debiasing Techniques for Pre-trained Language Models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "7 Discussion and Limitations (footnote 6)",
+      "passage": "See Zhou et al. (2019) for a complete discussion of gender bias in languages with grammatical gender.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The footnote is attached to a limitation sentence: \"many of our debiasing techniques cannot be used to mitigate gender bias in languages with grammatical gender (e.g., French)\", stated as the work's own point and not attributed to Zhou et al. The five techniques compared (CDA, Dropout, INLP, Self-Debias, SentenceDebias) do not include Shift, Hybrid or De-Align, and SEAT follows May et al. 2019."
+}

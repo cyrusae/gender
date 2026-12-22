@@ -1,0 +1,34 @@
+{
+  "work_id": "W003",
+  "title_as_in_file": "Measuring Societal Biases from Text Corpora with Smoothed First-Order Co-occurrence",
+  "version_coded": "preprint v4 (arXiv:1812.10424v4, 27 Apr 2021)",
+  "language": "en",
+  "reference_entry": "Zhou, P.; Shi, W.; Zhao, J.; Huang, K.-H.; Chen, M.; Cotterell, R.; and Chang, K.-W. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the Conference on Empirical Methods in Natural Language Processing.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 1,
+      "section": "Introduction",
+      "passage": "The common approach to calculate words associations for bias measurement is by adopting word embedding models trained on text corpora as in preceding studies (Lenton, Sedikides, and Bruder 2009; Hoyle et al. 2019; Zhou et al. 2019; Chang and McKeown 2019; Zhao et al. 2019; Garg et al. 2018; Caliskan, Bryson, and Narayanan 2017; Bolukbasi et al. 2016). In these studies, the associations of words to concepts are measured based on some form of vector similarity, for instance by using the cosine metric. The present study sheds light on and discusses what is captured as bias by these vector similarity-based approaches, and proposes a complementary bias measurement approach based on a smoothed variant of direct (first-order) co-occurrences.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Group-level: the work argues that similarity-based bias measures, the class in which it places Zhou et al., can bring non-relevant concepts into the measurement; MWEAT itself is not named or tested."
+    },
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "Related Work",
+      "passage": "Zhou et al. (2019) propose methods to measure societal biases in languages with grammatical gender. Our work directly contributes to these studies by proposing a more accurate approach for measuring bias in corpora.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is v4 of the same arXiv record under a different title from the CSV (which has the earlier title). The critique code is borderline: it is aimed at a group of eight cited studies, not at Zhou et al. specifically."
+}

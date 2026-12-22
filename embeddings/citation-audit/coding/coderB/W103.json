@@ -1,0 +1,34 @@
+{
+ "work_id": "W103",
+ "title_as_in_file": "A Multilingual Perspective on Probing Gender Bias",
+ "version_coded": "thesis (Ph.D. thesis, University of Copenhagen; arXiv:2403.10699v1)",
+ "language": "en",
+ "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China, November 2019. Association for Computational Linguistics. doi: 10.18653/v1/D19- 1531. URL https://aclanthology.org/D19-1531.",
+ "n_intext_citations": 2,
+ "codes": [
+  {
+   "code": "mention",
+   "page": 69,
+   "section": "Table 2.4 (Popular gender bias detection domains together with the respective publications), row 'Bias in Word Embeddings and Language Models'; table is printed at the 2.6.4 Summary / 2.7 Detecting Gender Bias page",
+   "passage": "Lauscher and Glavaš (2019); Zhou et al. (2019); Bartl et al. (2020); May et al. (2019)",
+   "passage_translation": "",
+   "appendix_a_claim": "",
+   "appendix_b_issue": "",
+   "depends": "n/a",
+   "depends_reason": "Listed in a survey table of publications on bias detection in word embeddings and language models; nothing is taken from the paper here."
+  },
+  {
+   "code": "finding",
+   "page": 73,
+   "section": "2.7.2 Detecting Gender Bias in Word Embeddings and Language Models",
+   "passage": "In particular, gender bias in word embeddings of languages with grammatical gender can be expressed in different ways, such as in a discrepancy in semantics between the masculine and feminine forms of the same noun in word embeddings. For example, it has been shown that when aligning Spanish to English word embeddings, the word “abogado” (male lawyer) is closer to “lawyer” than “abogada” (female lawyer) (Zhou et al., 2019).",
+   "passage_translation": "",
+   "appendix_a_claim": "No Appendix A row (the table lists numbers only); the repeated claim is the paper's bilingual-embedding observation that masculine occupation nouns are closer to their English translation than feminine ones (draft §2.1 / the paper's Figure 2, abogado/abogada example).",
+   "appendix_b_issue": "B3 (§3.4, where the draft re-checks this: English word closer to the masculine form in 54 of 58 pairs); B16; §3.9",
+   "depends": "no",
+   "depends_reason": "The result is restated in one sentence of the literature survey as an example of how bias shows up in grammatical-gender languages; the thesis's own experiments do not use the paper's embeddings, metric, lists or mitigations."
+  }
+ ],
+ "file_problem": "",
+ "notes": "Long work (457 PDF pages, .flow.txt about 914 kB): searched in full for the listed terms and read in part, namely section 2.6.4/Table 2.4, all of 2.7.2, the start of 2.7.3, and the contexts of the WEAT and 'gender direction' hits (2.6.2, 5.4.2). No occurrence of MWEAT, 'semantic gender', Shift, Hybrid, De-Align, MUSE or the paper's Spanish list items other than the abogado/abogada example; the paper is not cited in the mitigation section (2.8) or Table 2.5."
+}

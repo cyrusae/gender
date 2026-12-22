@@ -1,0 +1,23 @@
+{
+  "work_id": "W029",
+  "title_as_in_file": "A Survey on Gender Bias in Natural Language Processing",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Association for Computational Linguistics, Hong Kong, China, 5276–5284. https://doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 17,
+      "section": "7.2 Detecting Gender Bias in Methods",
+      "passage": "In particular, gender bias in word embeddings of languages with grammatical gender can be expressed in different ways, such as in a discrepancy in semantics between the masculine and feminine forms of the same noun in word embeddings. For example, it has been shown that when aligning Spanish to English word embeddings, the word “abogado” (male lawyer) is closer to “lawyer” than “abogada” (female lawyer) [Zhou et al. 2019].",
+      "passage_translation": "",
+      "appendix_a_claim": "No Appendix A row matches: this is the bilingual observation that masculine occupation forms lie closer to the English word than feminine forms (paper's Figure 2 / bilingual analysis; draft §2.1 and Appendix G.2).",
+      "appendix_b_issue": "B16",
+      "depends": "no",
+      "depends_reason": "The survey reports the abogado/abogada example in one sentence as an illustration and builds no analysis on it; B16 (occupation glosses and homograph forms) is only the nearest listed issue, and the draft's own check (§3.4) finds the English word closer to the masculine form in 54 of 58 Spanish pairs."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Survey, read in full apart from the reference list, which was searched. It describes WEAT but not MWEAT, and Zhou et al. is absent from its Table 3 of mitigation methods."
+}

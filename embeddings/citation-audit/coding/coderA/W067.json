@@ -1,0 +1,23 @@
+{
+  "work_id": "W067",
+  "title_as_in_file": "HERB : Measuring Hierarchical Regional Bias in Pre-trained Language Models",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "2 Related Work",
+      "passage": "Zhou et al. use gender-related grammar words and occupation-related words to measure gender bias.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Only citation of the paper; the in-text marker prints no year. The work's own description words are English and credited to Chaloner and Maldonado (2019), Shahid et al. (2020) and Bolukbasi et al. (2016), not to this paper."
+}

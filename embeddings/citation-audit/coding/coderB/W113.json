@@ -1,0 +1,23 @@
+{
+  "work_id": "W113",
+  "title_as_in_file": "STOP! Benchmarking Large Language Models with Sensitivity Testing on Offensive Progressions",
+  "version_coded": "published (EMNLP 2024, pp. 4221-4243)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 9,
+      "section": "5 Related Work: Bias in Large Language Models",
+      "passage": "This bias is often revealed in natural language generation tasks (Sheng et al., 2019), code generation (Huang et al., 2024), and persists across various languages (Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "General claim that the bias exists in languages other than English; nearest rows are Table 1 ES MWEAT, Original and Table 1 FR MWEAT, Original (no number is repeated)",
+      "appendix_b_issue": "B1; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "Related-work sentence only; the work's conclusions come from its own English-language STOP dataset and model evaluations."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The sentence is about bias in LLMs, whereas the target paper studied static fastText/MUSE embeddings in Spanish and French. Coded finding under ruling 1 (generic restatement)."
+}

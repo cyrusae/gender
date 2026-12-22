@@ -1,0 +1,23 @@
+{
+  "work_id": "W133",
+  "title_as_in_file": "CrowS-Pairs-NL: A Benchmark to Evaluate Dutch Stereotype Bias in LLMs",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "However, English-only bias benchmarks overlook culturally specific features, such as differences in professions and occupations across countries (Talat et al., 2022), the role of grammatical gender in languages like French and Spanish (Zhou et al., 2019), and linguistic structures in non-Western languages such as Filipino (Gamboa and Lee, 2025).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background only; motivates non-English benchmarks."
+    }
+  ],
+  "file_problem": "",
+  "notes": ""
+}

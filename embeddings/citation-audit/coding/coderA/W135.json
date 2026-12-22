@@ -1,0 +1,23 @@
+{
+  "work_id": "W135",
+  "title_as_in_file": "From Large Language Models to Multimodal Intelligence: Bridging AI and Cognitive Science",
+  "version_coded": "preprint v1 (Research Square)",
+  "language": "en",
+  "reference_entry": "Zhou P, Shi W, Zhao J, et al (2019) Examining gender bias in languages with grammatical gender. In: Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). Association for Computational Linguistics, Hong Kong, China, pp 5276–5284, https://doi.org/10.18653/v1/D19-1531, URL https://aclanthology.org/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 8,
+      "section": "2.1.1 Modal Isomorphism",
+      "passage": "Cross-modal alignment has also been observed in speech and written language (Chung et al. 2018), color perceptual encoding (Abdou et al. 2021), and grammatical gender biases (Charlesworth et al. 2021; Zhou et al. 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "No matching Appendix A row; the sentence attributes an observation of 'cross-modal alignment' in grammatical gender biases to the paper.",
+      "appendix_b_issue": "B3",
+      "depends": "no",
+      "depends_reason": "It is one of several cited examples for the argument that language representations are near-isomorphic to the world; the review runs no analysis and uses no number, metric or list from Zhou et al."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The claim attributed to Zhou et al. (cross-modal alignment) does not correspond to a result listed in Appendix A; the paper's alignments are between languages (Spanish/French to English), not modalities."
+}

@@ -1,0 +1,45 @@
+{
+  "work_id": "W130",
+  "title_as_in_file": "A Taxonomy-Driven Synthetic Dataset for Retrieval Effectiveness and Fairness Evaluation in Hiring",
+  "version_coded": "preprint v1 (arXiv:2611.09178v1, 6 Nov 2026)",
+  "language": "en",
+  "reference_entry": "[34] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). 5276–5284.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2 Related Work",
+      "passage": "Furthermore, in languages with grammatical gender, morphological marking shapes the representations of even inanimate nouns [8], and the masculine and feminine forms of occupations are often encoded asymmetrically along the semantic gender direction [34]. This linguistic complexity motivates our multilingual evaluation framework.",
+      "passage_translation": "",
+      "appendix_a_claim": "Figure 1 word coordinates (occupation words asymmetric on the semantic gender direction); related: Table 1 ES/FR MWEAT, Original",
+      "appendix_b_issue": "§3.1 zero point; B7; B8; B16",
+      "depends": "no",
+      "depends_reason": "The asymmetry is cited as motivation for a multilingual benchmark; the work's fairness results come from its own counterfactual profile twins and rank metrics."
+    },
+    {
+      "code": "finding",
+      "page": 13,
+      "section": "6.2 Fairness Analysis",
+      "passage": "This masculine advantage in grammatically gendered languages is consistent with prior findings that feminine occupation forms are encoded further from their English translations than masculine forms [34].",
+      "passage_translation": "",
+      "appendix_a_claim": "No Appendix A row for this exact claim (original paper's Figure 2, feminine occupation forms farther from the English word); related: Table 2 word pair, Original ES / FR",
+      "appendix_b_issue": "B6; B16",
+      "depends": "no",
+      "depends_reason": "The masculine advantage is measured independently with the work's own Rank-Biserial Correlation; the cited result is offered only as consistent with it."
+    },
+    {
+      "code": "finding",
+      "page": 17,
+      "section": "Appendix A, Additional details on counterfactual augmentation (Cross-Lingual Variance)",
+      "passage": "Grammatical gender is known to shape embedding representations well beyond the noun itself [34], so these rewrites are expected to move profiles in the embedding space.",
+      "passage_translation": "",
+      "appendix_a_claim": "No Appendix A row for this exact claim; nearest: cos(semantic, grammatical direction), ES and Grammatical-gender classifier accuracy, ES / FR",
+      "appendix_b_issue": "B9; B13",
+      "depends": "no",
+      "depends_reason": "The statement supports an expectation about how twin rewrites behave, and the work then measures the rank changes directly."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The p. 17 claim (gender shaping representations 'well beyond the noun itself') is broader than any result listed in the draft's Section 2 or Appendix A. No use of MWEAT, the word lists or the mitigations was found."
+}

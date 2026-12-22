@@ -1,0 +1,23 @@
+{
+  "work_id": "W116",
+  "title_as_in_file": "Assumed Identities: Quantifying Gender Bias in Machine Translation of Gender-Ambiguous Occupational Terms",
+  "version_coded": "preprint v3",
+  "language": "en",
+  "reference_entry": "",
+  "n_intext_citations": 0,
+  "codes": [
+    {
+      "code": "false_hit",
+      "page": 10,
+      "section": "References (PDF pages 10-13) and whole text",
+      "passage": "No reference-list entry for Zhou et al. 2019: the alphabetical list ends 'Zaranis et al. 2024', 'Zhao et al. 2018'. No occurrence of 'Zhou', 'Examining Gender Bias in Languages with Grammatical Gender', '1909.02224' or 'MWEAT' in either text file; the full text was read and no use of the paper's word lists or mitigations was found.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is arXiv v3 (22 Sep 2025), titled '... of Gender-Ambiguous Occupational Terms', while the candidate list has '... of Ambiguous Occupational Terms'. An earlier version may have cited the target paper; only v3 was available here and no other version was checked."
+}

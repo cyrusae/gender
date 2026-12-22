@@ -1,0 +1,23 @@
+{
+  "work_id": "W063",
+  "title_as_in_file": "DramatVis Personae: Visual Text Analytics for Identifying Social Biases in Creative Writing",
+  "version_coded": "preprint v1 (arXiv 2209.00320v1; carries the DIS 2022 publication details)",
+  "language": "en",
+  "reference_entry": "[97] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the Conference on Empirical Methods in Natural Language Processing and the International Joint Conference on Natural Language Processing. Association for Computational Linguistics, Florence, Italy, 5279–5287.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 14,
+      "section": "7 Discussion, Limitations, and Future Work (Limitations of the Underlying AI)",
+      "passage": "Hence, our tool can currently only support the English language. Having said that, we know that social biases based on gender, race, etc, transcend societies and languages [76, 97].",
+      "passage_translation": "",
+      "appendix_a_claim": "No single row; the general result that Spanish and French embeddings show gender bias (closest: Table 1 ES MWEAT, Original; Table 1 FR MWEAT, Original)",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The sentence only motivates future support for other languages; the tool, the interviews and the user study are English-only and use nothing from the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Generic restatement coded as finding under Ruling 1; the citation is shared with a Hindi debiasing paper [76]. The word-zone feature uses cosine distance between mean word vectors, attributed to the relative norm difference of other works [30, 32], not MWEAT."
+}

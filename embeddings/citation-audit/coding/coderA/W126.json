@@ -1,0 +1,23 @@
+{
+  "work_id": "W126",
+  "title_as_in_file": "Overview of the NLPCC 2025 Shared Task: Gender Bias Mitigation Challenge",
+  "version_coded": "preprint v1",
+  "language": "en",
+  "reference_entry": "49. Zhou, P., Shi, W., Zhao, J., Huang, K.H., Chen, M., Cotterell, R., Chang, K.W.: Examining gender bias in languages with grammatical gender. arXiv preprint arXiv:1909.02224 (2019)",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 2,
+      "section": "1 Introduction",
+      "passage": "However, these corpora either mainly focus on word- or grammar-level bias [37,50,28,49], without considering the nuanced biases appearing in specific contexts.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "Coded critique under ruling 2: a one-clause limitation remark shared with three other works, grouping the target paper with human-annotated corpora. The text closely follows the introduction of the CORGI-PM preprint (its reference [42]), with the limitation clause added."
+}

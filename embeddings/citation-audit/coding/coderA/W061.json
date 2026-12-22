@@ -1,0 +1,34 @@
+{
+  "work_id": "W061",
+  "title_as_in_file": "Detection and Mitigation of Political Bias in Natural Language Processing: A Literature Review",
+  "version_coded": "anonymous ACL submission (preprint)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP).",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 7,
+      "section": "4 Political Bias Mitigation, Reinforced Calibration",
+      "passage": "Furthermore, this approach is dependent on the quality of previously defined political bias words, which can have a significant impact on the final results (Zhou et al., 2019; Liu et al., 2021).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 8,
+      "section": "5 Future Research Directions, Application of Bias Mitigation Techniques from Other Bias Types",
+      "passage": "In addition, Zhou et al. (2019) retrained language models with a fairness loss to ensure unbiased text generation.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The p. 8 sentence describes something the target paper does not do (it retrains no language models and uses no fairness loss), and the p. 7 claim about word-list quality is not a result it reports; the only Zhou et al. 2019 entry in the reference list is the target paper. The author field in merged_candidates.csv does not match the file, which is anonymous."
+}

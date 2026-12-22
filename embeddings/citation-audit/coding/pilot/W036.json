@@ -1,0 +1,23 @@
+{
+  "work_id": "W036",
+  "title_as_in_file": "Debiasing Multilingual Word Embeddings: A Case Study of Three Indian Languages",
+  "version_coded": "preprint v2 (arXiv:2107.10181v2, 22 Jul 2021; carries the HT '21 ACM reference block)",
+  "language": "en",
+  "reference_entry": "[21] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of EMNLP.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2 RELATED WORK",
+      "passage": "Zhou et al. [21] reveal that bias exists in languages with grammatical gender and make an attempt to debias English-Spanish embeddings.",
+      "passage_translation": "",
+      "appendix_a_claim": "No number is repeated; the closest Appendix A rows are the Table 1 MWEAT Original values (ES 3.6918, FR 2.3437), which the target paper presents as showing that Spanish and French embeddings exhibit bias.",
+      "appendix_b_issue": "B1; §3.1 zero point; B8",
+      "depends": "no",
+      "depends_reason": "The sentence is the work's only use of the target paper; its own experiments use Hindi, Bengali, Telugu and English with InBias/ExBias metrics and linear-projection debiasing, and take no measure, list, mitigation or number from the target paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Single citation, in the related-work survey; coded `finding` because of the wording \"reveal that bias exists\", but it functions as background and a stricter reading would make it `mention`. No MWEAT, target-paper word lists or Shift/Hybrid/De-Align anywhere in the text."
+}

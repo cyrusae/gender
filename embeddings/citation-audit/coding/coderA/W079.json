@@ -1,0 +1,23 @@
+{
+  "work_id": "W079",
+  "title_as_in_file": "Towards Robust NLG Bias Evaluation with Syntactically-diverse Prompts",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "Past works use fixed prompts to evaluate the fairness in NLG (Sheng et al., 2019; Yeo and Chen, 2020; Honnavalli et al., 2022) and NLU (Bolukbasi et al., 2016; Zhou et al., 2019; Rudinger et al., 2018; Zhao et al., 2018; Lu et al., 2020). These fixed prompts could generate different outputs when paraphrased and are not syntactically diverse enough to bring out all the stereotypical aspects of LMs.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Limitation remark aimed at a group of cited works that names Zhou et al. (2019), not at that paper individually."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Borderline critique/mention: the only citation is a group citation followed by a limitation remark on the whole group. It describes Zhou et al. as using fixed prompts, whereas that paper evaluates static word embeddings with word lists and no language-model prompts."
+}

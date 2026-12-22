@@ -1,0 +1,23 @@
+{
+  "work_id": "W138",
+  "title_as_in_file": "Gender Bias in Machine Translation: A Case Study on Translations from a Gender-Neutral Language into a Gendered Language",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K. H., Chen, M., Cotterell, R., & Chang, K. W. (2019). Examining Gender Bias in Languages With Grammatical Gender. In Wan X. (eds.), Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) (pp. 5276-5284). Association for Computational Linguistics. https://doi.org/10.18653/v1/d19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "1. Introduction",
+      "passage": "In such way Machine Learning and Natural Language Processing contribute to reinforcement of gender inequalities by perpetuating stereotypes which increase disparities in gender representation (Rudinger et al., 2017; Savoldi et al., 2021; Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The reference entry for Zhao et al. (2018) gives the target paper's arXiv URL (1909.02224), so the separate Zhao et al. citation on p3 could be miscounted as a citation of Zhou et al. The occupation lists come from Polish labour-market data and a No Fluff Jobs report, not from the paper."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W097",
+  "title_as_in_file": "Proceedings of the 6th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP (citing paper inside: Prakash & Lee, \"Layered Bias: Interpreting Bias in Pretrained Large Language Models\", proceedings pages 284-295, PDF pages 300-311)",
+  "version_coded": "published (proceedings volume; one paper inside coded)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 301,
+      "section": "2 Related Work, 2.1 Bias in Natural Language Processing",
+      "passage": "For instance, research by (Bolukbasi et al., 2016; Zhao et al., 2018; Zhou et al., 2019) focuses on gender-occupation biases.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background citation naming the topic of the target paper; no result, metric, list or mitigation is taken from it."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The file is a 413-page proceedings volume and merged_candidates.csv names the volume, not a paper; it was searched whole (Zhou, MWEAT, WEAT, grammatical/semantic gender, Shift, Hybrid, De-Align, gender direction, Cotterell) and read in part: the only paper with a reference entry for Zhou et al. 2019 is Prakash & Lee (PDF pp. 300-311), read in full. That paper works on StereoSet, CrowS-Pairs and an occupational-gender prompt set with CDA debiasing and Logit Lens on English LLMs; the reference entry sits on PDF p. 310."
+}

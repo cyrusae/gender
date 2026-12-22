@@ -1,0 +1,14 @@
+{
+  "work_id": "W131",
+  "title_as_in_file": "Analysis and Detection of Social Biases in Deep Neural Language Models",
+  "version_coded": "thesis (PhD, National PhD Program in Artificial Intelligence, Sapienza University of Rome / University of Brescia, academic year 2024-2025)",
+  "language": "en",
+  "reference_entry": "Zhou, P., Shi, W., Zhao, J., Huang, K.-H., Chen, M., Cotterell, R., & Chang, K.-W. (2019). Examining Gender Bias in Languages with Grammatical Gender. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), 5276–5284. https://doi.org/10.18653/v1/D19-1531",
+  "n_intext_citations": 1,
+  "codes": [
+    {"code": "mention", "page": 40, "section": "4.1.1. From word embeddings to LM bias measurement.", "passage": "Bias detection was also extended beyond English-centric settings. For instance, Zhou et al. (2019) studied how grammatical gender and typological properties can interact with gender bias measurements across languages.",
+     "passage_translation": "", "appendix_a_claim": "", "appendix_b_issue": "", "depends": "n/a", "depends_reason": ""}
+  ],
+  "file_problem": "",
+  "notes": "File is under 300 kB; chapters 1-8 read in full, appendix word lists and bibliography skimmed and searched (MWEAT, WEAT, grammatical/semantic gender, Shift, Hybrid, De-Align, gender direction, Zhou, Spanish/French list items) with no further hits tied to the target paper. Three later remarks on grammatical gender (pp. 80, 102, 104) carry no citation and take nothing from the paper; all experiments are on English BERT-family and Pythia models with English word lists."
+}

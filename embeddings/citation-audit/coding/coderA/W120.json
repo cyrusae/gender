@@ -1,0 +1,23 @@
+{
+  "work_id": "W120",
+  "title_as_in_file": "GG-BBQ: German Gender Bias Benchmark for Question Answering",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "3.3 Gender Bias Evaluation in German",
+      "passage": "In their work, Zhou et al. (2019) present methods to evaluate bias in word embeddings for gendered languages such as Spanish and French.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    }
+  ],
+  "file_problem": "",
+  "notes": "The work's own evaluation uses question-answering accuracy and bias scores, not embeddings."
+}

@@ -1,0 +1,34 @@
+{
+  "work_id": "W034",
+  "title_as_in_file": "An analysis of unconscious gender bias in academic texts by means of a decision algorithm",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "82. Zhou, P., et al. Examining Gender Bias in Languages with Grammatical Gender. in 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). 2019. Hong Kong, China: Association for Computational Linguistics.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 4,
+      "section": "Background and related work",
+      "passage": "A few recent studies focus on measuring and reducing gender bias in contextualized word embeddings [79–82].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background only; the work is number 82 in the cited range."
+    },
+    {
+      "code": "mention",
+      "page": 5,
+      "section": "Background and related work, Table 1 (Previous works comparative table)",
+      "passage": "67, 79–87 Studied why gender bias happen",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background only; the work is number 82 in the cited range."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Both citations are numeric ranges that include 82, and the first describes the group as being about contextualized embeddings, whereas the target paper studies static fastText/MUSE embeddings. Page 4 also describes work on word-embedding bias in \"French and Spanish\" but cites [55,56], which are a psycholinguistics article and a book on linguistic sexism in the reference list, so it was not counted as a citation of the target paper."
+}

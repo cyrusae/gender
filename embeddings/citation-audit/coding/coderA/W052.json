@@ -1,0 +1,45 @@
+{
+  "work_id": "W052",
+  "title_as_in_file": "Sociolinguistically Driven Approaches for Just Natural Language Processing",
+  "version_coded": "thesis (doctoral dissertation, University of Massachusetts Amherst, 2021; ScholarWorks open-access copy)",
+  "language": "en",
+  "reference_entry": "[605] Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, and KaiWei Chang. Examining gender bias in languages with grammatical genders. In Proceedings of Empirical Methods in Natural Language Processing (EMNLP), pages 5279–5287, Hong Kong, China, 2019.",
+  "n_intext_citations": 3,
+  "codes": [
+    {
+      "code": "critique",
+      "page": 90,
+      "section": "5.2.2.1 Motivations (paragraph \"Papers’ motivations conflate allocational and representational harms.\")",
+      "passage": "Many of these papers use the imagined downstream effects to justify focusing on particular system behaviors, even when the downstream effects are not measured. Papers on bias in embedding spaces are especially likely to do this because embeddings are often used as input to other systems: However, none of these papers [on embeddings] have recognized how blatantly sexist the embeddings are and hence risk introducing biases of various types into real-world systems. [Bolukbasi et al., 2016] It is essential to quantify and mitigate gender bias in these embeddings to avoid them from affecting downstream applications. [Zhou et al., 2019]",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "The target paper's motivation sentence is quoted as an example of survey papers that justify their focus by imagined downstream effects that are not measured; this is criticism of motivation/framing (ruling 2), not of its methods or numbers."
+    },
+    {
+      "code": "mention",
+      "page": 150,
+      "section": "8.3.2.1 Evaluating subspace projection as a measurement model (paragraph \"Construct validity\")",
+      "passage": "We further observe that this metric was designed for an English embedding space, and relies on the fact that the English language lacks grammatical gender.3 In many languages with grammatical gender, nouns are gendered and dependent adjectives, articles, or verbs must agree with the noun’s gender. As Zhou et al. [2019] and Zmigrod et al. [2019] point out, occupation words in such languages4 therefore automatically carry gender information; the subspace metric applied in such embedding spaces would therefore fail to separate undesirable gendered associations from obligatory morphological agreement.5 For these languages, discriminant validity is therefore threatened.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Attributes to the target paper (jointly with Zmigrod et al.) the conceptual point that occupation words in grammatical-gender languages carry gender information; this is the paper's premise, not one of its reported results, so coded as background rather than finding."
+    },
+    {
+      "code": "mention",
+      "page": 201,
+      "section": "Appendix A.5 A survey of bias in NLP, Table A.3 (row \"Embeddings\")",
+      "passage": "Schramowski et al. [2019], Sedoc and Ungar [2019], Sweeney and Najafian [2019], Swinger et al. [2019], Tan and Celis [2019], Zhao et al. [2019], Zhou et al. [2019], Babaeianjelodar et al. [2020],",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Listed among the embedding papers covered by the thesis's survey of work on bias in NLP systems."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Long work (551 kB): searched whole file for the listed terms and read in part: Chapter 5 (5.1-5.3), Section 8.3.1-8.3.3 with the start of 8.3.4, and Appendix A.5/Table A.3; no MWEAT, word lists or mitigations are used anywhere. The page-150 citation could arguably be read as finding (the thesis uses the attributed point to argue discriminant validity of Bolukbasi et al.'s subspace metric is threatened), but it matches no Appendix A claim."
+}

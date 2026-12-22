@@ -1,0 +1,23 @@
+{
+  "work_id": "W025",
+  "title_as_in_file": "Towards Debiasing Sentence Representations",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 5,
+      "section": "3 Experiments",
+      "passage": "We acknowledge that biases can manifest differently across different languages, in particular gendered languages (Zhou et al., 2019), and emphasize the need for future extensions in these directions.",
+      "passage_translation": "",
+      "appendix_a_claim": "No single Appendix A row; generic restatement of the overall result that gender bias shows up differently in languages with grammatical gender",
+      "appendix_b_issue": "B1; B8; §3.1 zero point",
+      "depends": "no",
+      "depends_reason": "The sentence only acknowledges a limitation; all experiments are on English terms and tasks and use SEAT/MAC and a Hard-Debias extension, so nothing in the results rests on the paper."
+    }
+  ],
+  "file_problem": "",
+  "notes": "Borderline finding/mention: coded finding under ruling 1 because the sentence asserts a generic result with the paper as its source. WEAT and the debiasing step are attributed to Caliskan et al. and Bolukbasi et al.; no MWEAT, lists or mitigations from the paper were found."
+}

@@ -1,0 +1,78 @@
+{
+  "work_id": "W014",
+  "title_as_in_file": "Extensive study on the underlying gender bias in contextualized word embeddings",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "36. Zhou P, Shi W, Zhao J, Huang KH, Chen M, Cotterell R, Chang KW (2019) Examining gender bias in languages with grammatical gender. arXiv:190902224",
+  "n_intext_citations": 5,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "3 Related work",
+      "passage": "All of these studies focus on the English language; however, a stimulating work by Zhou et al. [36] examined the gender bias in gendered languages and introduced another direction that determines gender known as the grammatical direction, which determines the direction between feminine and masculine nouns. Furthermore, they proposed mitigation techniques to shift the bias along the semantic gender direction (same direction of Bolukbasi et al. [3]) and an alignment technique for the gendered language with the bias-reduced English language.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "critique",
+      "page": 3,
+      "section": "3 Related work",
+      "passage": "All of these studies worked with the English language, and recently, Zhou et al. [36] extended the study to traditional Spanish embeddings only.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "mention",
+      "page": 3,
+      "section": "5 Experimental framework",
+      "passage": "A gendered language is a language that has gender distinctions for all nouns Zhou et al. [36], for example, la manzana (feminine)—el plátano (masculine), which are translations for apple and banana, respectively, and for each, there is a gender associated with the noun.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "method",
+      "page": 7,
+      "section": "5.3.2 Evaluation measures (Exp.6)",
+      "passage": "We adopted the idea of obtaining different gender directions, including the semantic direction Bolukbasi et al. [3] and the grammar direction Zhou et al. [36].",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "§3.1 zero point; B9; B13",
+      "depends": "yes",
+      "depends_reason": "The Spanish direct-bias result (0.1215 for female vs 0.0572 for male professions) is an absolute cosine to the semantic direction obtained by projecting out the LDA grammar direction, so it depends on that construction and on zero being neutral; the work uses its own nouns and PCA, so the paper's list and centring errors do not carry over, and its English experiments do not use this method."
+    },
+    {
+      "code": "method",
+      "page": 7,
+      "section": "5.3.2 Evaluation measures (Exp.8 and Exp.9)",
+      "passage": "For these embeddings, the semantic gender direction was derived using the PCA method on the definitional standard word embeddings, and then, the grammar gender direction was derived following the previously described method in Exp.6. Following Eq. 2, the semantic gender direction was computed.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "B9; B13",
+      "depends": "yes",
+      "depends_reason": "The Spanish 'semantic biased' and 'grammar biased' word lists used for clustering and classification (Table 7) are selected with these two directions, so the comparison between them depends on the borrowed separation, though not on the paper's own lists or numbers."
+    },
+    {
+      "code": "finding",
+      "page": 12,
+      "section": "6.2.3 Clustering and classification have to be performed on semantic biased words",
+      "passage": "Grouping of the embeddings of masculine and feminine words does not always indicate bias due to grammatical gender Zhou et al. [36].",
+      "passage_translation": "",
+      "appendix_a_claim": "No exact row; nearest is the grammatical-gender classifier accuracy, ES / FR (§2.1)",
+      "appendix_b_issue": "B13",
+      "depends": "no",
+      "depends_reason": "It is used to interpret the higher accuracy on grammar-biased words, but the work's own Table 7 (99.05% / 93.27% on grammar-biased words) shows the grouping by grammatical gender directly."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The grammar direction is learned with LDA on 3000 nouns of each gender, as the paper describes, with reported accuracy of only 0.45-0.65 on contextual embeddings. The critique entry is a one-clause scope remark; it says Spanish only, although the target paper also covers French; WEAT is explicitly not adopted and no MWEAT, list or mitigation use was found."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W080",
+  "title_as_in_file": "Under the Morphosyntactic Lens: A Multifaceted Evaluation of Gender Bias in Speech Translation",
+  "version_coded": "published",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "finding",
+      "page": 2,
+      "section": "2 Background",
+      "passage": "Purported agnostic approaches and evaluations (Bender, 2009) can prevent from drawing reliable conclusions and mitigating recommendations, as attested by monolingual studies on grammatical gender languages (Zhou et al., 2019; Gonen et al., 2019; Zmigrod et al., 2019)",
+      "passage_translation": "",
+      "appendix_a_claim": "No single Appendix A row; the general claim that bias measurement and mitigation must be adapted to grammatical gender languages (premise behind Table 1)",
+      "appendix_b_issue": "§3.1 zero point; B2",
+      "depends": "no",
+      "depends_reason": "The citation is one of three motivating a language-specific evaluation; the work's results come from gender accuracy on its own annotated MuST-SHE corpus for speech translation, with no embedding-based measure."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The work covers en-es, en-fr and en-it speech translation and does not use MWEAT, the paper's lists or its mitigations."
+}

@@ -1,0 +1,23 @@
+{
+  "work_id": "W142",
+  "title_as_in_file": "WinoQueer-NL: Assessing Bias in Dutch Language Models toward LGBTQ+ Identities",
+  "version_coded": "preprint v2",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and Kai-Wei Chang. 2019. Examining gender bias in languages with grammatical gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLPIJCNLP), pages 5276–5284, Hong Kong, China. Association for Computational Linguistics.",
+  "n_intext_citations": 1,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 2,
+      "section": "2 Background and Related Work (Challenges in Multilingual and Cross-Cultural Bias Evaluation)",
+      "passage": "Translating English benchmarks into Dutch presents linguistic and cultural challenges, including grammatical gender differences, non-equivalent identity terms, and preserving sentence-pair structure (Zhou et al., 2019).",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": "Background only; supports a remark about translation difficulties."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The citation is attached to difficulties of translating benchmarks into Dutch (identity terms, sentence-pair structure), which the target paper does not address; it covers Spanish and French word embeddings."
+}

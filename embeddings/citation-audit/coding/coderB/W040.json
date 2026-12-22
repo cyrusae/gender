@@ -1,0 +1,34 @@
+{
+  "work_id": "W040",
+  "title_as_in_file": "Gender Bias in Machine Translation",
+  "version_coded": "preprint v3 (arXiv:2104.06001v3, 7 May 2021)",
+  "language": "en",
+  "reference_entry": "Pei Zhou, Weijia Shi, Jieyu Zhao, Kuan-Hao Huang, Muhao Chen, Ryan Cotterell, and KaiWei Chang. 2019. Examining Gender Bias in Languages with Grammatical Gender. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5276–5284, Hong Kong, CN. Association for Computational Linguistics.",
+  "n_intext_citations": 2,
+  "codes": [
+    {
+      "code": "mention",
+      "page": 1,
+      "section": "1 Introduction",
+      "passage": "However, their survey is based on monolingual applications, whose underlying assumptions and solutions may not be directly applicable to languages other than English (Zhou et al., 2019; Zhao et al., 2020; Takeshita et al., 2020) and cross-lingual settings.",
+      "passage_translation": "",
+      "appendix_a_claim": "",
+      "appendix_b_issue": "",
+      "depends": "n/a",
+      "depends_reason": ""
+    },
+    {
+      "code": "finding",
+      "page": 11,
+      "section": "5.1 Model Debiasing (Debiased word embeddings)",
+      "passage": "However, being Spanish a grammatical gender language, other language-specific approaches should be considered to preserve the quality of the original embeddings (Zhou et al., 2019; Zhao et al., 2020).",
+      "passage_translation": "",
+      "appendix_a_claim": "Quality preserved after mitigation: Table 1 word similarity (Original vs Shift Ori) and Table 2 word translation (Original vs Shift Ori)",
+      "appendix_b_issue": "B15; B22",
+      "depends": "no",
+      "depends_reason": "The survey only recommends that language-specific debiasing be considered, as one remark on another study's English-Spanish system; it runs no experiment and none of its conclusions rest on the similarity or translation scores."
+    }
+  ],
+  "file_problem": "",
+  "notes": "The p. 11 code is borderline between finding and mention: the sentence implies, without stating a number, that the cited language-specific approaches preserve embedding quality. No use of MWEAT, the word lists or the mitigations was found."
+}
