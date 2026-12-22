@@ -110,3 +110,6 @@ The prereg stated no predictions for this analysis.
   as a share of the masculine–feminine gap Δ (native attributes): Spanish 31%, French 30%, Italian 32%.
   So the data rule out an asymmetry larger than about a third of Δ in each language, in either direction.
   (English attributes: 36%, 69%, 43%; Δ is much smaller with English words.)
+- Mitigated spaces (descriptive): **not run** (PI, 2026-12-21: skip). Reasons: the primary test is already
+  inconclusive and mitigation shrinks leans and the margin together; Shift/Hybrid exist only for ES/FR; the
+  Omrani arm would need new notebook runs dumping the anchors. Reported as a planned analysis not carried out.
