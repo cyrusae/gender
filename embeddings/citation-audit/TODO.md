@@ -19,3 +19,5 @@ Their French list keeps Project Implicit's form (*féminin*), so the Spanish lis
 **Where the evidence is.** `raw/project-implicit/README.md` (sources, URLs, dates, overlap table); `citing-works.csv` row W071; their code at github.com/shivaomrani/GG_Disentangling.
 
 **Not done.** I did not run their code, so whether the list changes their result is unknown.
+
+**Done 2026-12-22 (main gender agent):** `results/gg_attrfix_es/README.md`. No conclusion changes: GG-WEAT stays significant after erasure under every list (lowest with *femenino*); GenS is non-significant before and near 0 after under every list. The noun-list stress test is still open.

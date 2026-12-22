@@ -42,7 +42,7 @@ Across the 20 Spanish Project Implicit files found (instructions page and four t
 - [x] Save the files with their headers and checksums. Done: 63 legacy files for nine country versions (the six above plus Germany, Italy and Poland) and five current-site Mexico files, with response headers and `MANIFEST.csv` (URL, fetch time, last-modified, size, SHA-256), plus rendered PNG and PDF of each instructions page, in `raw/project-implicit/snapshots/`. The full OSF Spain folder is saved there too, with OSF's own upload dates and hashes, and the files used from both code releases are identified by commit, SHA-256 and permalink in `raw/code-releases/*/SOURCE.txt` (the files themselves are in `embeddings/external/`, at the same commits; the snapshot files are kept locally and git-ignored).
 - [x] Check the "Project Implicit Demo Website Datasets" (Xu et al., 2021), which the 2022 paper cites, for Spanish stimuli. Done: none there (US site, English only). The Spanish materials are in the separate international release noted above.
 - [ ] Ask Ryan where the list came from and how *femenina* got in
-- [ ] Run Table 1 and the 2022 paper's Spanish test with *tio/tío* crossed with *femenina/femenino* (in progress, per Cyrus; local Claude has not run or seen this). See also `TODO.md`.
+- [x] Run Table 1 and the 2022 paper's Spanish test with *tio/tío* crossed with *femenina/femenino*. Done by the main gender agent 2026-12-22: the 2022 paper's GG-WEAT and GenS conclusions hold under every variant (`results/gg_attrfix_es/README.md`); Table 1 with *tío* + *femenino*: Original 1.92 → Shift Ori 2.11 (`results/attrfix_femenino/README.md`).
 
 ## Wording the evidence supports
 

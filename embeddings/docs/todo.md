@@ -12,7 +12,7 @@ Newest additions at the bottom of each section.
       regenerate Appendices C and D; paper C preregs; paper A: list changed numbers, see below).
 - [x] (2026-12-22, a5a4175) Italian Omrani erasure (`scripts/it_gg.py 19 30`) → `gvalnorm_omrani.py it 19 30`, held-out JSONs →
       Results section in `inanimates-it-prereg.md`.
-- [ ] Omrani Spanish attribute variants (`scripts/gg_attrfix.py 14 28`; as released, *tío*, *femenino*,
+- [x] (2026-12-22) Omrani Spanish attribute variants (`scripts/gg_attrfix.py 14 28`; as released, *tío*, *femenino*,
       both, pair dropped) → README in `results/gg_attrfix_es/`; update O19 and `citation-audit/TODO.md`
       / `WORD-LIST-PROVENANCE.md` "still to do" (the stress test).
 
