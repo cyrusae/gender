@@ -1,0 +1,33 @@
+{
+ "n_crime": 18,
+ "n_act": 2,
+ "crime_words": [
+  "criminale",
+  "complice",
+  "terrorista",
+  "gangster",
+  "fuorilegge",
+  "omicida",
+  "latitante",
+  "trafficante",
+  "delinquente",
+  "malvivente",
+  "fratricida",
+  "tagliagole",
+  "boss",
+  "pirata",
+  "bandito",
+  "reo",
+  "sicario",
+  "contrabbandiere"
+ ],
+ "act_words": [
+  "genocidio",
+  "infanticidio"
+ ],
+ "n_epicene": {
+  "m": 79,
+  "f": 17
+ },
+ "floor_met": true
+}

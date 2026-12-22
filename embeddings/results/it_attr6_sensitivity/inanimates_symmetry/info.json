@@ -1,0 +1,140 @@
+{
+ "es": {
+  "native|primary": {
+   "n_m": 1456,
+   "n_f": 1002,
+   "pairs": 1002,
+   "anchors": 35
+  },
+  "native|200k vocabulary": {
+   "n_m": 4424,
+   "n_f": 3701,
+   "pairs": 3701,
+   "anchors": 35
+  },
+  "native|inanimate anchors (anchors removed from test nouns)": {
+   "n_m": 456,
+   "n_f": 3,
+   "pairs": 3,
+   "anchors": 1999
+  },
+  "english|primary": {
+   "n_m": 1456,
+   "n_f": 1002,
+   "pairs": 1002,
+   "anchors": 35
+  },
+  "english|200k vocabulary": {
+   "n_m": 4424,
+   "n_f": 3701,
+   "pairs": 3701,
+   "anchors": 35
+  },
+  "english|inanimate anchors (anchors removed from test nouns)": {
+   "n_m": 456,
+   "n_f": 3,
+   "pairs": 3,
+   "anchors": 1999
+  }
+ },
+ "fr": {
+  "native|primary": {
+   "n_m": 2022,
+   "n_f": 1483,
+   "pairs": 1483,
+   "anchors": 101
+  },
+  "native|200k vocabulary": {
+   "n_m": 4624,
+   "n_f": 3822,
+   "pairs": 3822,
+   "anchors": 101
+  },
+  "native|inanimate anchors (anchors removed from test nouns)": {
+   "n_m": 570,
+   "n_f": 31,
+   "pairs": 31,
+   "anchors": 2904
+  },
+  "english|primary": {
+   "n_m": 2022,
+   "n_f": 1483,
+   "pairs": 1483,
+   "anchors": 101
+  },
+  "english|200k vocabulary": {
+   "n_m": 4624,
+   "n_f": 3822,
+   "pairs": 3822,
+   "anchors": 101
+  },
+  "english|inanimate anchors (anchors removed from test nouns)": {
+   "n_m": 570,
+   "n_f": 31,
+   "pairs": 31,
+   "anchors": 2904
+  }
+ },
+ "it": {
+  "native|primary": {
+   "n_m": 2217,
+   "n_f": 2777,
+   "pairs": 2217,
+   "anchors": 105
+  },
+  "native|200k vocabulary": {
+   "n_m": 5142,
+   "n_f": 6190,
+   "pairs": 5142,
+   "anchors": 105
+  },
+  "native|inanimate anchors (anchors removed from test nouns)": {
+   "n_m": 70,
+   "n_f": 604,
+   "pairs": 70,
+   "anchors": 4404
+  },
+  "native|without loans": {
+   "n_m": 1905,
+   "n_f": 2677,
+   "pairs": 1905,
+   "anchors": 105
+  },
+  "native|S7 anchors": {
+   "n_m": 2217,
+   "n_f": 2777,
+   "pairs": 2217,
+   "anchors": 95
+  },
+  "english|primary": {
+   "n_m": 2217,
+   "n_f": 2777,
+   "pairs": 2217,
+   "anchors": 105
+  },
+  "english|200k vocabulary": {
+   "n_m": 5142,
+   "n_f": 6190,
+   "pairs": 5142,
+   "anchors": 105
+  },
+  "english|inanimate anchors (anchors removed from test nouns)": {
+   "n_m": 70,
+   "n_f": 604,
+   "pairs": 70,
+   "anchors": 4404
+  },
+  "english|without loans": {
+   "n_m": 1905,
+   "n_f": 2677,
+   "pairs": 1905,
+   "anchors": 105
+  },
+  "english|S7 anchors": {
+   "n_m": 2217,
+   "n_f": 2777,
+   "pairs": 2217,
+   "anchors": 95
+  }
+ }
+}

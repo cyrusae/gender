@@ -116,7 +116,7 @@ PI revises. Ask: "check the draft-text list".
       [−0.04, 0.34]; frequency ratio strongest). PI rewording (`occupation-labour-prereg.md` Results).
 - [ ] Add the labour test, person-noun plurals and the corrected generic-masculine run to the body; labour
       test and FR/IT CSLS to Appendix A/D as needed.
-- [ ] Italian attribute words: ours are an 8 + 8 translation of the corrected Spanish list (*maschio/femmina*);
+- [x] (2026-12-22, `results/it_attr6_sensitivity/`; vault A.3 row added) Italian attribute words: ours are an 8 + 8 translation of the corrected Spanish list (*maschio/femmina*);
       Project Implicit Italy has 6 + 6 (*Uomo, Padre, Maschio, Nonno, Marito, Zio* / *Femmina, Zia,
       Moglie, Donna, Madre, Nonna*; no boy/girl, no son/daughter; `citation-audit/FOLLOW-UPS.md` §1).
       Say so in Appendix B. **PI 2026-12-22: run the 6 + 6 sensitivity (exploratory) after everything else
@@ -124,6 +124,10 @@ PI revises. Ask: "check the draft-text list".
       probe, common-gender check, epicene gap, ValNorm Italian-attribute arm, symmetry native) with
       Project Implicit's list, via an attribute switch, outputs in suffixed folders; compare verdicts.
 - [ ] Paper B's own repo (B and C each get one; `gender-embeddings` is interim).
+
+- [ ] **PI prose:** Italian MWEAT-0 "occupations feminine-further" is not robust to the attribute list (6 + 6:
+      inconclusive, −0.050 [−0.114, 0.016]). Hedge wherever paper B states it; Appendix B should say our Italian
+      list is an 8 + 8 translation, not Project Implicit's 6 + 6.
 
 ## Paper C
 

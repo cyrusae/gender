@@ -1,0 +1,3 @@
+iters,beta_H_before,beta_H_after,tracks_human_ratings_before,beta_H_verdict,beta_G_before,beta_G_after,beta_G_verdict
+19,0.1057057075174174,0.29100349284199506,True,survives,1.816971060523343,0.7253589350889277,reduced
+30,0.1057057075174174,0.3093774886578402,True,survives,1.816971060523343,0.5238170816652128,reduced
