@@ -97,7 +97,7 @@ PI revises. Ask: "check the draft-text list".
 - [x] (2026-12-22) Add to Zotero: Beattie et al. 2023 (W089, "Evaluation Framework for Understanding Sensitive Attribute
       Association Bias in Latent Factor…", ACM TORS, 10.1145/3777548) and Friðriksdóttir & Einarsson 2024 (W109,
       LREC, 10.63317/2qudr7em2fho); cited as "[not in Zotero]" in B9 and B5.
-- [ ] Beattie et al.: switch B9 to the published version (`@beattie.etal-understanding-2026`, ACM TORS 5(2),
+- [x] (2026-12-22: passage identical in the published version, refs renumbered [45, 84]; B9 switched; Zotero date set to print issue 2027-03, online 2026-10 in Extra) Beattie et al.: switch B9 to the published version (`@beattie.etal-understanding-2026`, ACM TORS 5(2),
       10.1145/3777548) after checking the passage. Preprint v1 (`citation-audit/fulltext/W089.txt`): "We draw
       inspiration for this technique from past NLP research that trained SVC models to predict grammatical gender
       in word embeddings [45, 66]" ([66] = Zhou et al.). ACM blocks automated download (403); arXiv has only v1.
