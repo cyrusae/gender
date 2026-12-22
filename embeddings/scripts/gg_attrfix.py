@@ -7,6 +7,7 @@ attribute variants:
   tio_fix   : tío, femenina
   fem_fix   : tio, femenino   (Project Implicit's original form; Z37)
   both      : tío, femenino
+  pair_dropped : tío, without masculino/femenina (7 + 7; suggested by the citation audit's TODO)
 The erasure is fitted on noun pairs only, so it is identical across variants; GenC uses other words.
 Their own in-loop numbers (Results table) are recomputed by the notebook as usual and kept for comparison.
 
@@ -31,7 +32,8 @@ import json as _json
 _v = {"released": (man, wom),
       "tio_fix": ([("tío" if w == "tio" else w) for w in man], wom),
       "fem_fix": (man, [("femenino" if w == "femenina" else w) for w in wom]),
-      "both": ([("tío" if w == "tio" else w) for w in man], [("femenino" if w == "femenina" else w) for w in wom])}
+      "both": ([("tío" if w == "tio" else w) for w in man], [("femenino" if w == "femenina" else w) for w in wom]),
+      "pair_dropped": ([("tío" if w == "tio" else w) for w in man if w != "masculino"], [w for w in wom if w != "femenina"])}
 _out = {"num_iter": num_iter, "man": man, "wom": wom, "variants": {}}
 for _k, (_m, _f) in _v.items():
     _miss = [w for w in _m + _f if w not in my_word2id]
