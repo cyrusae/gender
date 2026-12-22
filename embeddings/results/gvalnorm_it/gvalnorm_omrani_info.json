@@ -1,0 +1,56 @@
+{
+ "19": {
+  "in_cc_vocab": 2146,
+  "dropped_in_training_pairs": 812,
+  "final_heldout_acc": 0.541507024265645,
+  "attributes": [
+   [
+    "uomo",
+    "padre",
+    "maschio",
+    "nonno",
+    "marito",
+    "zio",
+    "figlio",
+    "ragazzo"
+   ],
+   [
+    "femmina",
+    "zia",
+    "moglie",
+    "donna",
+    "madre",
+    "nonna",
+    "ragazza",
+    "figlia"
+   ]
+  ]
+ },
+ "30": {
+  "in_cc_vocab": 2146,
+  "dropped_in_training_pairs": 812,
+  "final_heldout_acc": 0.5632183908045977,
+  "attributes": [
+   [
+    "uomo",
+    "padre",
+    "maschio",
+    "nonno",
+    "marito",
+    "zio",
+    "figlio",
+    "ragazzo"
+   ],
+   [
+    "femmina",
+    "zia",
+    "moglie",
+    "donna",
+    "madre",
+    "nonna",
+    "ragazza",
+    "figlia"
+   ]
+  ]
+ }
+}

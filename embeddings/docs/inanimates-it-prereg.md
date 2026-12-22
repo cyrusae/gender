@@ -54,3 +54,38 @@ $\beta_H$ reduced or surviving, as in Spanish.
 - Frozen list `data/inanimates_it_frozen_v1.csv` (sha256 7a289d3d62fe1500…; `scripts/it_inanimates_freeze.py`):
   11,332 nouns, 4,994 in the first 50k (2,217 m / 2,777 f).
 - Scoring scripts to be committed before any score.
+
+## Results (2026-12-21/22; `results/gvalnorm_it/`, `results/gg_heldout_it/`, `results/gg_minfix_it/`, `results/gg_dump_it/`)
+
+**1. ValNorm, original MUSE space** (scripts c431ad2): **tracks human ratings**, β_H 0.316 [0.258, 0.368] with
+English attributes (1,495 nouns, 50k; English anchor r 0.51); Italian attributes 0.168 [0.124, 0.209]. Same at
+200k (0.304), without loans (0.295) and on regular endings only (0.318). β_G 0.44 (English), 1.32 (Italian).
+
+**2. Omrani held-out check** (their single-category GG-WEAT, masculine minus feminine noun scores):
+
+| Run | Iterations | Training nouns gap | Held-out nouns gap | Held-out accuracy after |
+|---|---|---|---|---|
+| as released | 19 (notebook default) | 1.783 → 0.021 | 1.609 → −0.035 | 0.518 |
+| as released | 30 (matches their Table 2) | 1.783 → 0.003 | 1.609 → −0.024 | 0.522 |
+| bugs fixed | 19 | 1.783 → 0.048 | 1.613 → 0.005 | 0.542 |
+| bugs fixed | 30 | 1.783 → 0.032 | 1.613 → 0.016 | 0.563 |
+
+The erasure removes the grammatical-gender gap on held-out nouns as well as on the training nouns (as in
+Spanish); both noun groups drift the same way (to about +0.2 to +0.4).
+
+**3. ValNorm under the erasure** (bugs-fixed run, their 8 + 8 Italian attribute words, 745 nouns in the CC
+vocabulary and not in their training pairs, 50k):
+
+| Iterations | β_G before → after | Verdict | β_H before → after | Verdict |
+|---|---|---|---|---|
+| 19 | 1.817 → 0.725 [0.604, 0.845] | **reduced** | 0.106 → 0.291 [0.222, 0.359] | **survives** |
+| 30 | 1.817 → 0.524 [0.393, 0.649] | **reduced** | 0.106 → 0.309 [0.238, 0.380] | **survives** |
+
+Predictions: β_H > 0 (held, within the Spanish/French range); erasure removes β_G — **wrong**, it is reduced
+(60–71%) but its interval stays above 0; β_H reduced or surviving — held (it grows, as the grammatical
+component that competed with it shrinks).
+
+Note (upstream, O20): the notebook's Italian man/woman words are 8 + 8 (*uomo, padre, maschio, nonno, marito,
+zio, figlio, ragazzo* / *femmina, zia, moglie, donna, madre, nonna, ragazza, figlia*), while the paper's
+Appendix A.4 prints Project Implicit's 6 + 6 (no *figlio/figlia*, *ragazzo/ragazza*). These runs use the
+notebook's lists, as for Spanish.
