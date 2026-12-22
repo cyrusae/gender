@@ -77,3 +77,27 @@ the result describes the space, not speakers.
 6. **Overlap check.** The check that no test noun is a person anchor found one: Spanish *eminencia*
    (strict epicene anchor, "Your Eminence"; C1 noun, "prominence"). It is left out of the test set for this
    analysis (frozen lists unchanged); flagged for the PI.
+
+## Results (2026-12-21; `results/inanimates_symmetry/`)
+
+Native attribute words, 50k, strict epicene zero point (primary); $A$ = masculine − feminine distance
+from neutral, negative = feminine further.
+
+| | Pairs | $A$ [95% CI] | Margin $m$ (10% of Δ) | Verdict |
+|---|---|---|---|---|
+| **Spanish (primary)** | 1,002 | 0.0007 [−0.0082, 0.0091] | 0.0029 | **inconclusive** |
+| French (replication) | 1,483 | −0.0012 [−0.0073, 0.0052] | 0.0024 | inconclusive |
+| Italian (replication) | 2,217 | 0.0029 [−0.0048, 0.0113] | 0.0035 | inconclusive |
+
+**Reading.** No asymmetry is shown in any language: every interval includes 0, and the point estimates
+are tiny next to the masculine–feminine gap (Δ ≈ 0.024–0.035). But symmetry is not shown either: the
+pre-registered margin (10% of Δ, about ±0.003) is narrower than the intervals (about ±0.008), so the
+equivalence test cannot pass at this precision. English attribute words, the 200k vocabulary, Italian
+without loans and Italian S7 anchors: all inconclusive, same picture.
+
+The inanimate-anchor check is degenerate: because the anchors were sampled from the 50k test nouns,
+removing them leaves 3 Spanish, 31 French and 70 Italian pairs. Its verdicts ("feminine further" in
+Spanish on 3 pairs; "masculine further" in French, native, on 31) are not interpretable and should not be
+reported as findings.
+
+The prereg stated no predictions for this analysis.
