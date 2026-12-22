@@ -6,7 +6,7 @@ Newest additions at the bottom of each section.
 
 ## Waiting on runs
 
-- [ ] *femenino* rerun (`scripts/femenino_rerun.sh`, 21 steps) → compare every verdict with
+- [x] (2026-12-22, 7345434, bcd7690; vault paper B D4 + D tables + C.1 updated) *femenino* rerun (`scripts/femenino_rerun.sh`, 21 steps) → compare every verdict with
       `results/femenina_sensitivity/` (`compare_fem.py` in the session scratchpad; recreate if gone) →
       record the changes as a deviation in each paper (paper B: D4 in vault `Paper-B-Appendices.md` A.2,
       regenerate Appendices C and D; paper C preregs; paper A: list changed numbers, see below).
@@ -74,10 +74,20 @@ PI revises. Ask: "check the draft-text list".
       Bolukbasi et al. 2016 / Gonen & Goldberg 2019 for the Shift identity, Artetxe et al. 2016 / Conneau
       et al. 2018 for orthogonal invariance, Czarnowska et al. 2019 / Ruder et al. 2018 for the candidate
       set); `citation-audit/novelty.md`. Never write "first" or "novel".
+- [ ] **Table 1 corrected Spanish, *femenino*: Original 1.92 → Shift Ori 2.11 (+10%: Shift does not reduce it)**;
+      was 2.25 → 1.82 (−19%) with *femenina*. B8's "on its own this changes how the mitigation claim reads"
+      sentence needs the new numbers and possibly a stronger reading (PI's prose). `results/attrfix_femenino/README.md`.
 - [ ] After the *femenino* rerun: every Spanish corrected-list number in the draft (Table 1 corrected
       values, B8, zero point, figures) changes; Claude lists them, PI decides wording.
 
 ## Paper B
+
+- [ ] **Prose fix (PI):** `Paper-B.md` line 5 says S7 "moves the [French] crime lean from borderline-inconclusive
+      to male-leaning". Wrong: that compared S7 with the published-list baseline; with the corrected list the
+      French crime lean is male-leaning without S7 (0.037 [0.001, 0.079]) and S7 changes nothing
+      (`results/S7_ES_FR_README.md`, decisions 2026-12-22). Appendix D.9 is fixed and carries a note.
+- [ ] Paper B body: French crime probe is male-leaning under the corrected list (D1); check any sentence that
+      calls it inconclusive/borderline.
 
 - [ ] Abstract: the demographics sentence is not supported by the primary labour test (Spanish β 0.16
       [−0.04, 0.34]; frequency ratio strongest). PI rewording (`occupation-labour-prereg.md` Results).
