@@ -86,7 +86,10 @@ PI revises. Ask: "check the draft-text list".
 - [ ] Italian attribute words: ours are an 8 + 8 translation of the corrected Spanish list (*maschio/femmina*);
       Project Implicit Italy has 6 + 6 (*Uomo, Padre, Maschio, Nonno, Marito, Zio* / *Femmina, Zia,
       Moglie, Donna, Madre, Nonna*; no boy/girl, no son/daughter; `citation-audit/FOLLOW-UPS.md` §1).
-      Say so in Appendix B; optional exploratory sensitivity with the 6 + 6 list (ask PI).
+      Say so in Appendix B. **PI 2026-12-22: run the 6 + 6 sensitivity (exploratory) after everything else
+      finishes**: every Italian native-attribute analysis (MWEAT-0 by group and S7, stereotype probe, crime
+      probe, common-gender check, epicene gap, ValNorm Italian-attribute arm, symmetry native) with
+      Project Implicit's list, via an attribute switch, outputs in suffixed folders; compare verdicts.
 - [ ] Paper B's own repo (B and C each get one; `gender-embeddings` is interim).
 
 ## Paper C
