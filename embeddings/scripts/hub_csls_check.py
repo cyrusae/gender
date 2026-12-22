@@ -1,5 +1,7 @@
 """Exploratory checks raised 2026-11-11 (outside reviewer via the PI): hubness, CSLS retrieval and the
 masculine-vs-feminine epicene gap. Nothing here is pre-registered.
+PERSONS_LANG=fr|it (2026-12-21, PI request): the same three checks for the French/Italian person lists,
+native attribute words from zhou_shift.attributes (corrected), outputs in results/hub_csls_check_{fr,it}.
 
 1. Epicene gap: mean lean of the masculine minus the feminine strict-tier epicenes (Spanish, corrected
    native attribute words and English attribute words). True epicenes have fixed grammatical gender
@@ -15,6 +17,7 @@ masculine-vs-feminine epicene gap. Nothing here is pre-registered.
     uv run --no-project --python 3.12 --with numpy,pandas,scipy,scikit-learn python embeddings/scripts/hub_csls_check.py
 """
 
+import os
 from pathlib import Path
 
 import numpy as np
@@ -22,10 +25,13 @@ import pandas as pd
 from c1_run import EN_F, EN_M
 from scipy.stats import spearmanr
 from wordpair_persons_extra import summarise
-from zhou_shift import WEAT_F, WEAT_M, Z, load_vec
+from zhou_shift import Z, attributes, frozen_cues, load_vec, zhou_defs
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/hub_csls_check"
+LANG = os.environ.get("PERSONS_LANG", "es")
+SFX = "" if LANG == "es" else f"_{LANG}"
+OUT = ROOT / f"results/hub_csls_check{SFX}"
+WEAT_M, WEAT_F = attributes(LANG, zhou_defs(LANG))
 K, KH = 1000, 10
 FLAGS = ["fem_also_noun", "masc_also_noun", "language_name", "masc_identical_en", "place_name"]
 
@@ -60,12 +66,12 @@ def retrieve(Tn, rS, q, exclude, i2w, csls):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(0)
-    T, w2i = load_vec(Z / "data/wiki.multi.es.vec.txt")
+    T, w2i = load_vec(Z / f"data/wiki.multi.{LANG}.vec.txt")
     en, en_w2i = load_vec(Z / "data/wiki.multi.en.vec.txt", nmax=200000)
     Tn, EN50 = unit(T), unit(en[:50000])
     i2w = {i: w for w, i in w2i.items()}
     # 1. epicene gap
-    ref = pd.read_csv(ROOT / "data/zero_ref_es_frozen_v1.csv")
+    ref = pd.read_csv(ROOT / f"data/zero_ref_{LANG}_frozen_v1.csv")
     epi = ref[(ref["set"] == "epicene") & (ref["tier"] == "strict") & ref["lemma"].isin(w2i)]
     gap_rows = []
     for yard, (AM, AF) in {"native (corrected)": ([T[w2i[w]] for w in WEAT_M], [T[w2i[w]] for w in WEAT_F]),
@@ -86,9 +92,9 @@ def main():
     pd.DataFrame(gap_rows).to_csv(OUT / "epicene_gap.csv", index=False)
     # 2. hubness
     counts, rS = topk_counts_and_r(Tn, EN50)
-    nouns = pd.read_csv(ROOT / "data/wp_persons_es_frozen_v1.csv", keep_default_na=False, dtype=str)
+    nouns = pd.read_csv(ROOT / f"data/wp_persons_{LANG}_frozen_v1.csv", keep_default_na=False, dtype=str)
     nouns = nouns[nouns.en.isin(en_w2i) & nouns.masc.isin(w2i) & nouns.fem.isin(w2i)].reset_index(drop=True)
-    per = pd.read_csv(ROOT / "results/wordpair_persons/per_noun.csv", keep_default_na=False)
+    per = pd.read_csv(ROOT / f"results/wordpair_persons{SFX}/per_noun.csv", keep_default_na=False)
     nouns = nouns.merge(per[["masc", "intrusion"]], on="masc", validate="one_to_one")
     nouns["hub_m"], nouns["hub_f"] = nouns.masc.map(lambda w: counts[w2i[w]]), nouns.fem.map(lambda w: counts[w2i[w]])
     nouns["log_hub_ratio"] = np.log((nouns.hub_m + 1) / (nouns.hub_f + 1))
@@ -103,8 +109,8 @@ def main():
     print("global N10: share of words that are never a top-10 neighbour", (counts == 0).mean().round(3),
           "| max", counts.max(), i2w[int(counts.argmax())])  # fmt: skip
     # 3. CSLS retrieval, person-noun conditions
-    cues = pd.read_csv(ROOT / "data/wp_cues_frozen_v1.csv", keep_default_na=False, dtype=str)
-    es = cues[(cues.lang == "es") & (cues.subset == "primary")]
+    cues = frozen_cues(ROOT)
+    es = cues[(cues.lang == LANG) & (cues.subset == "primary")]
     G, I = es[es.type == "gendered"], es[es.type == "invariant"]
     conds = {"feminine cues": list(zip(G.en, G.fem)), "masculine cues": list(zip(G.en, G.masc)),
              "invariant cues": list(zip(I.en, I.masc)), "plain translation": [(None, None)]}  # fmt: skip
