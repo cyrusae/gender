@@ -101,3 +101,12 @@ Spanish on 3 pairs; "masculine further" in French, native, on 31) are not interp
 reported as findings.
 
 The prereg stated no predictions for this analysis.
+
+## After the results (2026-12-21; PI)
+
+- PI accepted leaving *eminencia* out of the test set.
+- PI, in retrospect: the 10% margin was too slim to be met at this precision; not changeable now.
+  **Post hoc, descriptive only (not a verdict):** the largest asymmetry the 95% intervals still allow,
+  as a share of the masculine–feminine gap Δ (native attributes): Spanish 31%, French 30%, Italian 32%.
+  So the data rule out an asymmetry larger than about a third of Δ in each language, in either direction.
+  (English attributes: 36%, 69%, 43%; Δ is much smaller with English words.)
