@@ -1,6 +1,6 @@
 # Paper C: do masculine and feminine objects sit symmetrically around neutral? (pre-registration)
 
-*Status: **DRAFT 2026-12-21**, for PI review. Nothing scored. Plan: `docs/paperC-plan-2026-12.md`
+*Status: **ADOPTED 2026-12-21** (adoption record at the end). Nothing scored. Plan: `docs/paperC-plan-2026-12.md`
 (PI 2026-12-06: do the symmetry analysis).*
 
 ## Question
@@ -51,3 +51,12 @@ the result describes the space, not speakers.
 1. Equivalence margin $m$: 10% of $\Delta$ (proposed)?
 2. Mitigated spaces descriptive only (proposed)?
 3. Adopt.
+
+## Adoption record (2026-12-21)
+
+- PI: adopted as written, with the two proposals: equivalence margin $m$ = 10% of $\Delta$; mitigated
+  spaces descriptive only (reasons given to the PI: mitigation is C1's question, not symmetry's; verdicts
+  on three more spaces per language would multiply tests without a hypothesis; Shift/Hybrid exist only
+  for Spanish and French, so the replication structure would not hold).
+- Italian nouns: `data/inanimates_it_frozen_v1.csv` (sha256 7a289d3d62fe1500…).
+- Scoring script to be committed before any score.

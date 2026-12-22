@@ -1,6 +1,6 @@
 # Paper C, Italian arm: object gender ratings and the Omrani erasure in Italian (pre-registration)
 
-*Status: **DRAFT 2026-12-21**, for PI review. Nothing scored. Plan: `docs/paperC-plan-2026-12.md`
+*Status: **ADOPTED 2026-12-21** (adoption record at the end). Nothing scored. Plan: `docs/paperC-plan-2026-12.md`
 (PI 2026-12-06: Italian where feasible; flag-only list review). Replicates, for Italian, the Gender
 ValNorm study (`gvalnorm-prereg.md`) and the Omrani Sabbaghi & Caliskan reruns; Zhou et al.'s
 mitigations are not run for Italian (they never built Italian inputs; we would be testing our own
@@ -47,3 +47,10 @@ $\beta_H$ reduced or surviving, as in Spanish.
 
 1. Review the 4 flagged nouns (blank = keep).
 2. Adopt.
+
+## Adoption record (2026-12-21)
+
+- PI: prereg adopted as written; flagged nouns: drop *go*, *aa*, *bu* (junk or loans), keep *tè* (tea).
+- Frozen list `data/inanimates_it_frozen_v1.csv` (sha256 7a289d3d62fe1500…; `scripts/it_inanimates_freeze.py`):
+  11,332 nouns, 4,994 in the first 50k (2,217 m / 2,777 f).
+- Scoring scripts to be committed before any score.

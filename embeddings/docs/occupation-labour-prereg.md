@@ -1,6 +1,6 @@
 # Does occupational intrusion track workforce gender composition? (pre-registration)
 
-*Status: **DRAFT 2026-12-21**, for PI review. Nothing has been scored for this question: the per-noun
+*Status: **ADOPTED 2026-12-21** (adoption record at the end). Nothing has been scored for this question: the per-noun
 intrusion values it uses already exist (paper B person-noun studies), but they have never been joined to
 labour statistics. Plan: `docs/paperB-labour-plan-2026-12.md`.*
 
@@ -73,3 +73,17 @@ mean intrusion near 0, as in the mechanism study.
   coauthor with author; designer pooled over the designer rows with published shares; deputy,
   governor, presenter, administrator, painter, worker unmapped; French *dessinateur* unmapped for BLS).
   Not applied until the PI confirms.
+
+## Adoption record (2026-12-21)
+
+- PI adopted the prereg; BLS primary, French own-workforce (INSEE) secondary; floor 25 (primary),
+  20 (French secondary).
+- BLS mapping `data/occupation_mapping_b_v1.csv` (sha256 9ec9a30f50dda6a5…; `scripts/occupation_mapping_b_pi.py`
+  applies the PI's decisions to v0): coauthor → Writers and authors; worker → whole workforce, as
+  employee; designer pooled over graphic, interior and other designers (54.6%); deputy, governor,
+  presenter, administrator, painter and French *dessinateur* unmapped; all other rows as proposed.
+  Mapped: Spanish 94 of 115, French 34 of 41, Italian 41 of 50.
+- French mapping `data/occupation_mapping_fr_v1.csv` (sha256 2ad6f8b371229c47…): all proposals accepted;
+  *ouvrier* and *employé* → the whole French workforce (48.4%), as for BLS. Mapped 28 of 41.
+  Shares from `data/insee_prof_sex_2021.csv` (sha256 a02d84e098bd9710…).
+- Scoring script to be committed before any score.

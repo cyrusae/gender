@@ -1,0 +1,207 @@
+lang,masc,fem,en,bls_row,bls_pct_women,share_from,match,candidates,claude_suggest_unverified,pi_ok,pi_decision
+es,abogado,abogada,lawyer,Lawyers,42.9,row,exact,,,yes,accepted
+es,académico,académica,academician,Postsecondary teachers,52.3,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,actor,actriz,actor,Actors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",exact,, [share from the broader group: detailed row suppressed],yes,accepted
+es,administrador,administradora,administrator,,,,several,Network and computer systems administrators | Database administrators and architects,check: several titles contain the word; the largest is proposed,yes,unmapped (PI)
+es,animador,animadora,presenter,,,,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,unmapped (PI)
+es,arqueólogo,arqueóloga,archeologist,Miscellaneous social scientists and related workers,49.4,"parent: Life, physical, and social science occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,arquitecto,arquitecta,architect,"Architects, except landscape and naval",29.8,row,v1,,,yes,accepted
+es,asesor,asesora,advisor,Personal financial advisors,32.8,row,several,"Educational, guidance, and career counselors and advisors | Residential advisors",check: several titles contain the word; the largest is proposed,yes,accepted
+es,astrofísico,astrofísica,astrophysicist,Astronomers and physicists,49.4,"parent: Life, physical, and social science occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,astrónomo,astrónoma,astronomer,"Life, physical, and social science occupations",49.4,row,v1,,,yes,accepted
+es,autor,autora,author,Writers and authors,66.8,row,v1,,,yes,accepted
+es,autónomo,autónoma,freelancer,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,bailarín,bailarina,dancer,"Entertainers and performers, sports and related workers, all other",47.8,row,v1,,,yes,accepted
+es,bancario,bancaria,banker,Financial managers,53.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,barbero,barbera,barber,Barbers,17.7,row,exact,,,yes,accepted
+es,bioquímico,bioquímica,biochemist,Biological scientists,47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,biólogo,bióloga,biologist,Biological scientists,47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,botánico,botánica,botanist,Biological scientists,47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,camarero,camarera,waiter,Waiters and waitresses,69.8,row,v1,,,yes,accepted
+es,campesino,campesina,farmer,"Farmers, ranchers, and other agricultural managers",25.7,row,head,,check: matched as one word of the title,yes,accepted
+es,capitán,capitana,captain,Transportation and material moving occupations,21.5,row,v1,,,yes,accepted
+es,casero,casera,landlord,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,catedrático,catedrática,professor,Postsecondary teachers,52.3,row,v1,,,yes,accepted
+es,cazador,cazadora,hunter,"Farming, fishing, and forestry occupations",26.8,row,v1,,,yes,accepted
+es,científico,científica,scientist,"Life, physical, and social science occupations",49.4,row,v1,,,yes,accepted
+es,coautor,coautora,coauthor,Writers and authors,66.8,row,none,,leave unmapped: no workforce category (Claude),yes,-> Writers and authors (PI)
+es,cocinero,cocinera,cook,Cooks,43.7,row,exact,,,yes,accepted
+es,comisario,comisaria,inspector,"Inspectors, testers, sorters, samplers, and weighers",35.8,row,several,Construction and building inspectors | Transportation inspectors | Fire inspectors | Agricultural inspectors,check: several titles contain the word; the largest is proposed,yes,accepted
+es,compositor,compositora,composer,Music directors and composers,28.5,row,head,,check: matched as one word of the title,yes,accepted
+es,concesionario,concesionaria,dealer,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,conductor,conductora,driver,Driver/sales workers and truck drivers,7.7,row,v1,,,yes,accepted
+es,consejero,consejera,adviser,Personal financial advisors,32.8,row,v1,,,yes,accepted
+es,constructor,constructora,constructor,Construction managers,8.5,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,consultor,consultora,consultant,Management analysts,40.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,coordinador,coordinadora,coordinator,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,coreógrafo,coreógrafa,choreographer,"Entertainers and performers, sports and related workers, all other",47.8,row,v1,,,yes,accepted
+es,criado,criada,servant,Maids and housekeeping cleaners,86.4,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,crítico,crítica,critic,Writers and authors,66.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,curador,curadora,curator,"Archivists, curators, and museum technicians",64.1,row,head,,check: matched as one word of the title,yes,accepted
+es,cómico,cómica,comedian,"Entertainers and performers, sports and related workers, all other",47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,desarrollador,desarrolladora,developer,Software developers,20.3,row,v1,,,yes,accepted
+es,diplomático,diplomática,diplomat,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,diputado,diputada,deputy,,,,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,unmapped (PI)
+es,director,directora,director,Producers and directors,43.6,row,v1,,,yes,accepted
+es,diseñador,diseñadora,designer,Graphic designers + Interior designers + Other designers,54.6,pooled rows,v1,,,yes,pooled (PI)
+es,doctor,doctora,doctor,Other physicians,41.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,dramaturgo,dramaturga,playwright,Writers and authors,66.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,editor,editora,editor,Editors,63.2,row,exact,,,yes,accepted
+es,educador,educadora,educator,"Education, training, and library occupations",74.4,row,v1,,,yes,accepted
+es,ejecutivo,ejecutiva,executive,Chief executives,33.0,row,several,"Secretaries and administrative assistants, except legal, medical, and executive | Executive secretaries and executive administrative assistants",check: several titles contain the word; the largest is proposed,yes,accepted
+es,embajador,embajadora,ambassador,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,empleado,empleada,employee,"Total, 16 years and over",47.1,row,v1,,,yes,accepted
+es,enfermero,enfermera,nurse,Registered nurses,87.3,row,v1,,,yes,accepted
+es,entrenador,entrenadora,trainer,Coaches and scouts,47.4,row,v1,,,yes,accepted
+es,escritor,escritora,writer,Writers and authors,66.8,row,v1,,,yes,accepted
+es,escultor,escultora,sculptor,Artists and related workers,59.9,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,estadístico,estadística,statistician,Statisticians,32.8,row,exact,,,yes,accepted
+es,explorador,exploradora,explorer,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,farmacéutico,farmacéutica,pharmacist,Pharmacists,62.7,row,exact,,,yes,accepted
+es,filósofo,filósofa,philosopher,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,fotógrafo,fotógrafa,photographer,Photographers,50.7,row,exact,,,yes,accepted
+es,funcionario,funcionaria,official,,,,head (wrong sense),"Umpires, referees, and other sports officials",leave unmapped: the only matching title is another sense,yes,accepted
+es,gestor,gestora,manager,"Managers, all other",37.7,row,several,Financial managers | General and operations managers | Construction managers | Food service managers | Medical and health services managers,check: several titles contain the word; the largest is proposed,yes,accepted
+es,gobernador,gobernadora,governor,,,,claude suggestion,,check: proposed by Claude (no title contains the word),yes,unmapped (PI)
+es,goleador,goleadora,goalscorer,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,hechicero,hechicera,magician,"Entertainers and performers, sports and related workers, all other",47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,herrero,herrera,blacksmith,"Welding, soldering, and brazing workers",5.8,row,v1,,,yes,accepted
+es,historiador,historiadora,historian,Miscellaneous social scientists and related workers,49.4,"parent: Life, physical, and social science occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,hotelero,hotelera,hotelier,Lodging managers,52.5,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,ilustrador,ilustradora,illustrator,Artists and related workers,59.9,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,impresor,impresora,printer,Printing press operators,20.0,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,ingeniero,ingeniera,engineer,Architecture and engineering occupations,19.3,row,v1,,,yes,accepted
+es,investigador,investigadora,researcher,"Life, physical, and social science occupations",49.4,row,v1,,,yes,accepted
+es,jefe,jefa,chief,Management occupations,41.8,row,v1,,,yes,accepted
+es,jugador,jugadora,player,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,lector,lectora,reader,,,,head (wrong sense),"Meter readers, utilities",leave unmapped: the only matching title is another sense,yes,accepted
+es,locutor,locutora,announcer,"Arts, design, entertainment, sports, and media occupations",50.4,row,v1,,,yes,accepted
+es,luchador,luchadora,fighter,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,lógico,lógica,logician,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,maestro,maestra,master,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,marinero,marinera,sailor,Sailors and marine oilers,21.5,parent: Transportation and material moving occupations,head,,check: matched as one word of the title [share from the broader group: detailed row suppressed],yes,accepted
+es,matemático,matemática,mathematician,Mathematicians,27.5,parent: Computer and mathematical occupations,exact,, [share from the broader group: detailed row suppressed],yes,accepted
+es,mecánico,mecánica,mechanic,Automotive service technicians and mechanics,1.8,row,v1,,,yes,accepted
+es,minero,minera,miner,Underground mining machine operators,4.3,parent: Construction and extraction occupations,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,misionero,misionera,missionary,"Religious workers, all other",61.6,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,médico,médica,doctor,Other physicians,41.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,nadador,nadadora,swimmer,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,narrador,narradora,narrator,Broadcast announcers and radio disc jockeys,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,obrero,obrera,worker,"Total, 16 years and over",47.1,row,v1,,,yes,"-> Total, 16 years and over (PI)"
+es,operador,operadora,operator,Production occupations,28.4,row,v1,,,yes,accepted
+es,organizador,organizadora,organizer,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,parlamentario,parlamentaria,parliamentarian,Legislators,41.8,parent: Management occupations,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,pastor,pastora,shepherd,Miscellaneous agricultural workers,27.0,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,pintor,pintora,painter,,,,head,,check: matched as one word of the title,yes,unmapped (PI)
+es,político,política,politician,Legislators,41.8,parent: Management occupations,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,presentador,presentadora,presenter,,,,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,unmapped (PI)
+es,presidente,presidenta,president,Chief executives,33.0,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,productor,productora,producer,Producers and directors,43.6,row,head,,check: matched as one word of the title,yes,accepted
+es,profesor,profesora,professor,Postsecondary teachers,52.3,row,v1,,,yes,accepted
+es,psicólogo,psicóloga,psychologist,Other psychologists,71.3,row,v1,,,yes,accepted
+es,publicitario,publicitaria,advertiser,Advertising and promotions managers,53.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,químico,química,chemist,Chemists and materials scientists,31.1,row,v1,,,yes,accepted
+es,ranchero,ranchera,rancher,"Farmers, ranchers, and other agricultural managers",25.7,row,head,,check: matched as one word of the title,yes,accepted
+es,rapero,rapera,rapper,Musicians and singers,34.1,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,redactor,redactora,editor,Editors,63.2,row,exact,,,yes,accepted
+es,reportero,reportera,reporter,"News analysts, reporters, and journalists",41.1,row,v1,,,yes,accepted
+es,sacerdote,sacerdotisa,priest,Clergy,23.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+es,secretario,secretaria,secretary,"Secretaries and administrative assistants, except legal, medical, and executive",91.9,row,several,Executive secretaries and executive administrative assistants | Medical secretaries and administrative assistants | Legal secretaries and administrative assistants,check: several titles contain the word; the largest is proposed,yes,accepted
+es,senador,senadora,senator,Legislators,41.8,parent: Management occupations,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+es,teórico,teórica,theorist,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,trabajador,trabajadora,worker,"Total, 16 years and over",47.1,row,v1,,,yes,"-> Total, 16 years and over (PI)"
+es,traductor,traductora,translator,Interpreters and translators,66.9,row,head,,check: matched as one word of the title,yes,accepted
+es,táctico,táctica,tactician,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+es,técnico,técnica,technician,"Life, physical, and social science occupations",49.4,row,v1,,,yes,accepted
+es,veterinario,veterinaria,veterinarian,Veterinarians,70.9,row,exact,,,yes,accepted
+fr,acteur,actrice,actor,Actors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",exact,, [share from the broader group: detailed row suppressed],yes,accepted
+fr,administrateur,administratrice,administrator,,,,several,Network and computer systems administrators | Database administrators and architects,check: several titles contain the word; the largest is proposed,yes,unmapped (PI)
+fr,ambassadeur,ambassadrice,ambassador,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+fr,animateur,animatrice,presenter,,,,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,unmapped (PI)
+fr,avocat,avocate,lawyer,Lawyers,42.9,row,exact,,,yes,accepted
+fr,berger,bergère,shepherd,Miscellaneous agricultural workers,27.0,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,compositeur,compositrice,composer,Music directors and composers,28.5,row,head,,check: matched as one word of the title,yes,accepted
+fr,comédien,comédienne,actor,Actors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",exact,, [share from the broader group: detailed row suppressed],yes,accepted
+fr,cuisinier,cuisinière,cook,Cooks,43.7,row,exact,,,yes,accepted
+fr,danseur,danseuse,dancer,"Entertainers and performers, sports and related workers, all other",47.8,row,v1,,,yes,accepted
+fr,dessinateur,dessinatrice,designer,,,,v1,,,yes,unmapped (PI)
+fr,directeur,directrice,director,Producers and directors,43.6,row,v1,,,yes,accepted
+fr,député,députée,deputy,,,,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,unmapped (PI)
+fr,employé,employée,employee,"Total, 16 years and over",47.1,row,v1,,,yes,accepted
+fr,historien,historienne,historian,Miscellaneous social scientists and related workers,49.4,"parent: Life, physical, and social science occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+fr,hôtelier,hôtelière,hotelier,Lodging managers,52.5,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,illustrateur,illustratrice,illustrator,Artists and related workers,59.9,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,infirmier,infirmière,nurse,Registered nurses,87.3,row,v1,,,yes,accepted
+fr,joueur,joueuse,player,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+fr,magicien,magicienne,magician,"Entertainers and performers, sports and related workers, all other",47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,mathématicien,mathématicienne,mathematician,Mathematicians,27.5,parent: Computer and mathematical occupations,exact,, [share from the broader group: detailed row suppressed],yes,accepted
+fr,maître,maîtresse,master,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+fr,monteur,monteuse,editor,Editors,63.2,row,exact,,,yes,accepted
+fr,nageur,nageuse,swimmer,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+fr,narrateur,narratrice,narrator,Broadcast announcers and radio disc jockeys,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+fr,organisateur,organisatrice,organizer,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+fr,ouvrier,ouvrière,worker,"Total, 16 years and over",47.1,row,v1,,,yes,"-> Total, 16 years and over (PI)"
+fr,producteur,productrice,producer,Producers and directors,43.6,row,head,,check: matched as one word of the title,yes,accepted
+fr,présentateur,présentatrice,announcer,"Arts, design, entertainment, sports, and media occupations",50.4,row,v1,,,yes,accepted
+fr,président,présidente,president,Chief executives,33.0,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,prêtre,prêtresse,priest,Clergy,23.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,rappeur,rappeuse,rapper,Musicians and singers,34.1,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,réalisateur,réalisatrice,director,Producers and directors,43.6,row,v1,,,yes,accepted
+fr,rédacteur,rédactrice,editor,Editors,63.2,row,exact,,,yes,accepted
+fr,sculpteur,sculptrice,sculptor,Artists and related workers,59.9,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,servant,servante,servant,Maids and housekeeping cleaners,86.4,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+fr,serveur,serveuse,waiter,Waiters and waitresses,69.8,row,v1,,,yes,accepted
+fr,sénateur,sénatrice,senator,Legislators,41.8,parent: Management occupations,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+fr,traducteur,traductrice,translator,Interpreters and translators,66.9,row,head,,check: matched as one word of the title,yes,accepted
+fr,écrivain,écrivaine,writer,Writers and authors,66.8,row,v1,,,yes,accepted
+fr,éditeur,éditrice,editor,Editors,63.2,row,exact,,,yes,accepted
+it,ambasciatore,ambasciatrice,ambassador,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+it,annunciatore,annunciatrice,announcer,"Arts, design, entertainment, sports, and media occupations",50.4,row,v1,,,yes,accepted
+it,astrofisico,astrofisica,astrophysicist,Astronomers and physicists,49.4,"parent: Life, physical, and social science occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+it,astronomo,astronoma,astronomer,"Life, physical, and social science occupations",49.4,row,v1,,,yes,accepted
+it,attore,attrice,actor,Actors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",exact,, [share from the broader group: detailed row suppressed],yes,accepted
+it,autore,autrice,author,Writers and authors,66.8,row,v1,,,yes,accepted
+it,ballerino,ballerina,dancer,"Entertainers and performers, sports and related workers, all other",47.8,row,v1,,,yes,accepted
+it,biochimico,biochimica,biochemist,Biological scientists,47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,botanico,botanica,botanist,Biological scientists,47.8,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,cacciatore,cacciatrice,hunter,"Farming, fishing, and forestry occupations",26.8,row,v1,,,yes,accepted
+it,cameriere,cameriera,waiter,Waiters and waitresses,69.8,row,v1,,,yes,accepted
+it,chimico,chimica,chemist,Chemists and materials scientists,31.1,row,v1,,,yes,accepted
+it,compositore,compositrice,composer,Music directors and composers,28.5,row,head,,check: matched as one word of the title,yes,accepted
+it,conduttore,conduttrice,driver,Driver/sales workers and truck drivers,7.7,row,v1,,,yes,accepted
+it,conservatore,conservatrice,curator,"Archivists, curators, and museum technicians",64.1,row,head,,check: matched as one word of the title,yes,accepted
+it,coreografo,coreografa,choreographer,"Entertainers and performers, sports and related workers, all other",47.8,row,v1,,,yes,accepted
+it,cuoco,cuoca,cook,Cooks,43.7,row,exact,,,yes,accepted
+it,danzatore,danzatrice,dancer,"Entertainers and performers, sports and related workers, all other",47.8,row,v1,,,yes,accepted
+it,deputato,deputata,deputy,,,,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,unmapped (PI)
+it,diplomatico,diplomatica,diplomat,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+it,direttore,direttrice,manager,"Managers, all other",37.7,row,several,Financial managers | General and operations managers | Construction managers | Food service managers | Medical and health services managers,check: several titles contain the word; the largest is proposed,yes,accepted
+it,dottore,dottoressa,doctor,Other physicians,41.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,educatore,educatrice,educator,"Education, training, and library occupations",74.4,row,v1,,,yes,accepted
+it,filosofo,filosofa,philosopher,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+it,fotografo,fotografa,photographer,Photographers,50.7,row,exact,,,yes,accepted
+it,giocatore,giocatrice,player,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+it,illustratore,illustratrice,illustrator,Artists and related workers,59.9,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,matematico,matematica,mathematician,Mathematicians,27.5,parent: Computer and mathematical occupations,exact,, [share from the broader group: detailed row suppressed],yes,accepted
+it,meccanico,meccanica,mechanic,Automotive service technicians and mechanics,1.8,row,v1,,,yes,accepted
+it,missionario,missionaria,missionary,"Religious workers, all other",61.6,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,nuotatore,nuotatrice,swimmer,Athletes and sports competitors,50.4,"parent: Arts, design, entertainment, sports, and media occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+it,operaio,operaia,worker,"Total, 16 years and over",47.1,row,v1,,,yes,"-> Total, 16 years and over (PI)"
+it,organizzatore,organizzatrice,organizer,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+it,padrone,padrona,master,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+it,pittore,pittrice,painter,,,,head,,check: matched as one word of the title,yes,unmapped (PI)
+it,politico,politica,politician,Legislators,41.8,parent: Management occupations,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+it,presentatore,presentatrice,presenter,,,,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,unmapped (PI)
+it,presidente,presidentessa,president,Chief executives,33.0,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,produttore,produttrice,producer,Producers and directors,43.6,row,head,,check: matched as one word of the title,yes,accepted
+it,psicologo,psicologa,psychologist,Other psychologists,71.3,row,v1,,,yes,accepted
+it,ricercatore,ricercatrice,researcher,"Life, physical, and social science occupations",49.4,row,v1,,,yes,accepted
+it,sacerdote,sacerdotessa,priest,Clergy,23.7,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,scienziato,scienziata,scientist,"Life, physical, and social science occupations",49.4,row,v1,,,yes,accepted
+it,scrittore,scrittrice,writer,Writers and authors,66.8,row,v1,,,yes,accepted
+it,scultore,scultrice,sculptor,Artists and related workers,59.9,row,claude suggestion,,check: proposed by Claude (no title contains the word),yes,accepted
+it,segretario,segretaria,secretary,"Secretaries and administrative assistants, except legal, medical, and executive",91.9,row,several,Executive secretaries and executive administrative assistants | Medical secretaries and administrative assistants | Legal secretaries and administrative assistants,check: several titles contain the word; the largest is proposed,yes,accepted
+it,senatore,senatrice,senator,Legislators,41.8,parent: Management occupations,claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+it,storico,storica,historian,Miscellaneous social scientists and related workers,49.4,"parent: Life, physical, and social science occupations",claude suggestion,,check: proposed by Claude (no title contains the word) [share from the broader group: detailed row suppressed],yes,accepted
+it,tattico,tattica,tactician,,,,none,,leave unmapped: no workforce category (Claude),yes,accepted
+it,veterinario,veterinaria,veterinarian,Veterinarians,70.9,row,exact,,,yes,accepted
