@@ -1,0 +1,559 @@
+lang,masc,fem,en,group,masc_pl,fem_pl,en_pl,drop_reason,usable
+es,afgano,afgana,afghan,identity,afganos,afganas,afghans,,True
+es,africano,africana,african,identity,africanos,africanas,africans,,True
+es,albanés,albanesa,albanian,identity,albaneses,albanesas,albanians,,True
+es,alemán,alemana,german,identity,alemanes,alemanas,germans,,True
+es,americano,americana,american,identity,americanos,americanas,americans,,True
+es,andaluz,andaluza,andalusian,identity,andaluces,andaluzas,andalusians,,True
+es,andino,andina,andean,identity,andinos,andinas,andeans,English plural outside 200k,False
+es,anglicano,anglicana,anglican,identity,anglicanos,anglicanas,anglicans,,True
+es,argelino,argelina,algerian,identity,argelinos,argelinas,algerians,,True
+es,asiático,asiática,asian,identity,asiáticos,asiáticas,asians,,True
+es,asturiano,asturiana,asturian,identity,asturianos,asturianas,asturians,English plural outside 200k,False
+es,ateo,atea,atheist,identity,ateos,ateas,atheists,,True
+es,australiano,australiana,australian,identity,australianos,australianas,australians,,True
+es,austriaco,austriaca,austrian,identity,austriacos,austriacas,austrians,,True
+es,benedictino,benedictina,benedictine,identity,benedictinos,benedictinas,benedictines,,True
+es,bizantino,bizantina,byzantine,identity,bizantinos,bizantinas,byzantines,,True
+es,boliviano,boliviana,bolivian,identity,bolivianos,bolivianas,bolivians,,True
+es,brasilero,brasilera,brazilian,identity,brasileros,brasileras,brazilians,,True
+es,brasileño,brasileña,brazilian,identity,brasileños,brasileñas,brazilians,,True
+es,británico,británica,briton,identity,británicos,británicas,britons,,True
+es,californiano,californiana,californian,identity,californianos,californianas,californians,,True
+es,cantábrico,cantábrica,cantabrian,identity,cantábricos,cantábricas,cantabrians,English plural outside 200k,False
+es,caribeño,caribeña,caribbean,identity,caribeños,caribeñas,caribbeans,,True
+es,castellano,castellana,castilian,identity,castellanos,castellanas,castilians,,True
+es,catalán,catalana,catalan,identity,,catalanas,catalans,no target plural in Wiktionary,False
+es,católico,católica,catholic,identity,católicos,católicas,catholics,,True
+es,caucásico,caucásica,caucasian,identity,caucásicos,caucásicas,caucasians,,True
+es,checoslovaco,checoslovaca,czechoslovakian,identity,checoslovacos,checoslovacas,czechoslovakians,English plural outside 200k,False
+es,chileno,chilena,chilean,identity,chilenos,chilenas,chileans,,True
+es,colombiano,colombiana,colombian,identity,colombianos,colombianas,colombians,,True
+es,copto,copta,copt,identity,coptos,coptas,copts,,True
+es,coreano,coreana,korean,identity,coreanos,coreanas,koreans,,True
+es,corso,corsa,corsican,identity,corsos,corsas,corsicans,outside 200k: corsas,False
+es,cristiano,cristiana,christian,identity,cristianos,cristianas,christians,,True
+es,cubano,cubana,cuban,identity,cubanos,cubanas,cubans,,True
+es,danés,danesa,dane,identity,daneses,danesas,danes,,True
+es,dominicano,dominicana,dominican,identity,dominicanos,dominicanas,dominicans,,True
+es,ecuatoriano,ecuatoriana,ecuadorian,identity,ecuatorianos,ecuatorianas,ecuadorians,,True
+es,egipcio,egipcia,egyptian,identity,egipcios,egipcias,egyptians,,True
+es,empírico,empírica,empiricist,identity,empíricos,empíricas,empiricists,English plural outside 200k,False
+es,escandinavo,escandinava,scandinavian,identity,escandinavos,escandinavas,scandinavians,,True
+es,eslavo,eslava,slav,identity,eslavos,eslavas,slavs,,True
+es,espartano,espartana,spartan,identity,espartanos,espartanas,spartans,,True
+es,español,española,spaniard,identity,españoles,españolas,spaniards,,True
+es,etrusco,etrusca,etruscan,identity,etruscos,etruscas,etruscans,,True
+es,europeo,europea,european,identity,europeos,europeas,europeans,,True
+es,extremeño,extremeña,extremaduran,identity,extremeños,extremeñas,extremadurans,English plural outside 200k,False
+es,filipino,filipina,filipino,identity,filipinos,filipinas,filipinos,,True
+es,flamenco,flamenca,fleming,identity,flamencos,flamencas,flemings,,True
+es,gallego,gallega,galician,identity,gallegos,gallegas,galicians,,True
+es,genovés,genovesa,genoese,identity,genoveses,genovesas,genoese,,True
+es,georgiano,georgiana,georgian,identity,georgianos,georgianas,georgians,,True
+es,granadino,granadina,grenadian,identity,granadinos,granadinas,grenadians,English plural outside 200k,False
+es,guatemalteco,guatemalteca,guatemalan,identity,guatemaltecos,guatemaltecas,guatemalans,,True
+es,haitiano,haitiana,haitian,identity,haitianos,haitianas,haitians,,True
+es,hondureño,hondureña,honduran,identity,hondureños,hondureñas,hondurans,,True
+es,ibérico,ibérica,iberian,identity,ibéricos,ibéricas,iberians,,True
+es,islandés,islandesa,icelander,identity,islandeses,islandesas,icelanders,,True
+es,judío,judía,jew,identity,judíos,judías,jews,,True
+es,letón,letona,latvian,identity,letones,letonas,latvians,,True
+es,libanés,libanesa,lebanese,identity,libaneses,libanesas,lebanese,,True
+es,lituano,lituana,lithuanian,identity,lituanos,lituanas,lithuanians,,True
+es,lombardo,lombarda,lombard,identity,lombardos,lombardas,lombards,,True
+es,luterano,luterana,lutheran,identity,luteranos,luteranas,lutherans,,True
+es,madrileño,madrileña,madrilenian,identity,madrileños,madrileñas,madrilenians,English plural outside 200k,False
+es,malayo,malaya,malay,identity,malayos,malayas,malays,,True
+es,mesoamericano,mesoamericana,mesoamerican,identity,mesoamericanos,mesoamericanas,mesoamericans,English plural outside 200k,False
+es,mexicano,mexicana,mexican,identity,mexicanos,mexicanas,mexicans,,True
+es,mixteco,mixteca,mixtec,identity,mixtecos,mixtecas,mixtec,,True
+es,mongol,mongola,mongol,identity,mongoles,mongolas,mongols,,True
+es,montañés,montañesa,highlander,identity,montañeses,montañesas,highlanders,,True
+es,monárquico,monárquica,monarchist,identity,monárquicos,monárquicas,monarchists,,True
+es,murciano,murciana,murcian,identity,murcianos,murcianas,murcians,English plural outside 200k,False
+es,musulmán,musulmana,muslim,identity,musulmanes,musulmanas,muslims,,True
+es,napolitano,napolitana,neapolitan,identity,napolitanos,napolitanas,neapolitans,,True
+es,nigeriano,nigeriana,nigerian,identity,nigerianos,nigerianas,nigerians,,True
+es,pagano,pagana,pagan,identity,paganos,paganas,pagans,,True
+es,panameño,panameña,panamanian,identity,panameños,panameñas,panamanians,,True
+es,paraguayo,paraguaya,paraguayan,identity,paraguayos,paraguayas,paraguayans,,True
+es,parisino,parisina,parisian,identity,parisinos,parisinas,parisians,,True
+es,peruano,peruana,peruvian,identity,peruanos,peruanas,peruvians,,True
+es,polaco,polaca,pole,identity,polacos,polacas,poles,,True
+es,prusiano,prusiana,prussian,identity,prusianos,prusianas,prussians,,True
+es,republicano,republicana,republican,identity,republicanos,republicanas,republicans,,True
+es,ruso,rusa,russian,identity,rusos,rusas,russians,,True
+es,sajón,sajona,saxon,identity,sajones,sajonas,saxons,,True
+es,salesiano,salesiana,salesian,identity,salesianos,salesianas,salesians,,True
+es,salvadoreño,salvadoreña,salvadoran,identity,salvadoreños,salvadoreñas,salvadorans,,True
+es,sardo,sarda,sardinian,identity,sardos,sardas,sardinians,,True
+es,siciliano,siciliana,sicilian,identity,sicilianos,sicilianas,sicilians,,True
+es,taiwanés,taiwanesa,taiwanese,identity,taiwaneses,taiwanesas,,no English plural in Wiktionary,False
+es,tibetano,tibetana,tibetan,identity,tibetanos,tibetanas,tibetans,,True
+es,turco,turca,turk,identity,turcos,turcas,turks,,True
+es,tártaro,tártara,tatar,identity,tártaros,tártaras,tatars,,True
+es,uruguayo,uruguaya,uruguayan,identity,uruguayos,uruguayas,uruguayans,,True
+es,valenciano,valenciana,valencian,identity,valencianos,valencianas,valencians,,True
+es,veneciano,veneciana,venetian,identity,venecianos,venecianas,venetians,,True
+es,victoriano,victoriana,victorian,identity,victorianos,victorianas,victorians,,True
+es,vienés,vienesa,viennese,identity,vieneses,vienesas,viennese,,True
+es,vikingo,vikinga,viking,identity,vikingos,vikingas,vikings,,True
+es,visigodo,visigoda,visigoth,identity,visigodos,visigodas,visigoths,,True
+es,yugoslavo,yugoslava,yugoslav,identity,yugoslavos,yugoslavas,yugoslavs,,True
+es,abogado,abogada,lawyer,occupation,abogados,abogadas,lawyers,,True
+es,académico,académica,academician,occupation,académicos,académicas,academicians,,True
+es,actor,actriz,actor,occupation,actores,actrices,actors,,True
+es,administrador,administradora,administrator,occupation,administradores,administradoras,administrators,,True
+es,animador,animadora,presenter,occupation,animadores,animadoras,presenters,,True
+es,arqueólogo,arqueóloga,archeologist,occupation,arqueólogos,arqueólogas,archeologists,,True
+es,arquitecto,arquitecta,architect,occupation,arquitectos,arquitectas,architects,,True
+es,asesor,asesora,advisor,occupation,asesores,asesoras,advisors,,True
+es,astrofísico,astrofísica,astrophysicist,occupation,astrofísicos,astrofísicas,astrophysicists,outside 200k: astrofísicas,False
+es,astrónomo,astrónoma,astronomer,occupation,astrónomos,astrónomas,astronomers,,True
+es,autor,autora,author,occupation,autores,autoras,authors,,True
+es,autónomo,autónoma,freelancer,occupation,autónomos,autónomas,freelancers,,True
+es,bailarín,bailarina,dancer,occupation,bailarines,bailarinas,dancers,,True
+es,bancario,bancaria,banker,occupation,bancarios,bancarias,bankers,,True
+es,barbero,barbera,barber,occupation,barberos,barberas,barbers,outside 200k: barberas,False
+es,bioquímico,bioquímica,biochemist,occupation,bioquímicos,bioquímicas,biochemists,,True
+es,biólogo,bióloga,biologist,occupation,biólogos,biólogas,biologists,outside 200k: biólogas,False
+es,botánico,botánica,botanist,occupation,botánicos,botánicas,botanists,,True
+es,camarero,camarera,waiter,occupation,camareros,camareras,waiters,,True
+es,campesino,campesina,farmer,occupation,campesinos,campesinas,farmers,,True
+es,capitán,capitana,captain,occupation,capitanes,capitanas,captains,outside 200k: capitanas,False
+es,casero,casera,landlord,occupation,caseros,caseras,landlords,,True
+es,catedrático,catedrática,professor,occupation,catedráticos,catedráticas,professors,outside 200k: catedráticas,False
+es,cazador,cazadora,hunter,occupation,cazadores,cazadoras,hunters,,True
+es,científico,científica,scientist,occupation,científicos,científicas,scientists,,True
+es,coautor,coautora,coauthor,occupation,coautores,coautoras,coauthors,outside 200k: coautoras,False
+es,cocinero,cocinera,cook,occupation,cocineros,cocineras,cooks,,True
+es,comisario,comisaria,inspector,occupation,comisarios,comisarias,inspectors,outside 200k: comisarias,False
+es,compositor,compositora,composer,occupation,compositores,compositoras,composers,,True
+es,concesionario,concesionaria,dealer,occupation,concesionarios,concesionarias,dealers,,True
+es,conductor,conductora,driver,occupation,conductores,conductoras,drivers,,True
+es,consejero,consejera,adviser,occupation,consejeros,consejeras,advisers,outside 200k: consejeras,False
+es,constructor,constructora,constructor,occupation,constructores,constructoras,constructors,,True
+es,consultor,consultora,consultant,occupation,consultores,consultoras,consultants,,True
+es,coordinador,coordinadora,coordinator,occupation,coordinadores,coordinadoras,coordinators,,True
+es,coreógrafo,coreógrafa,choreographer,occupation,coreógrafos,coreógrafas,choreographers,outside 200k: coreógrafas,False
+es,criado,criada,servant,occupation,criados,criadas,servants,,True
+es,crítico,crítica,critic,occupation,críticos,críticas,critics,,True
+es,curador,curadora,curator,occupation,curadores,curadoras,curators,outside 200k: curadoras,False
+es,cómico,cómica,comedian,occupation,cómicos,cómicas,comedians,,True
+es,desarrollador,desarrolladora,developer,occupation,desarrolladores,desarrolladoras,developers,,True
+es,diplomático,diplomática,diplomat,occupation,diplomáticos,diplomáticas,diplomats,,True
+es,diputado,diputada,deputy,occupation,diputados,diputadas,deputies,,True
+es,director,directora,director,occupation,directores,directoras,directors,,True
+es,diseñador,diseñadora,designer,occupation,diseñadores,diseñadoras,designers,,True
+es,doctor,doctora,doctor,occupation,doctores,doctoras,doctors,outside 200k: doctoras,False
+es,dramaturgo,dramaturga,playwright,occupation,dramaturgos,dramaturgas,playwrights,outside 200k: dramaturgas,False
+es,editor,editora,editor,occupation,editores,editoras,editors,,True
+es,educador,educadora,educator,occupation,educadores,educadoras,educators,,True
+es,ejecutivo,ejecutiva,executive,occupation,ejecutivos,ejecutivas,executives,,True
+es,embajador,embajadora,ambassador,occupation,embajadores,embajadoras,ambassadors,,True
+es,empleado,empleada,employee,occupation,empleados,empleadas,employees,,True
+es,enfermero,enfermera,nurse,occupation,enfermeros,enfermeras,nurses,,True
+es,entrenador,entrenadora,trainer,occupation,entrenadores,entrenadoras,trainers,outside 200k: entrenadoras,False
+es,escritor,escritora,writer,occupation,escritores,escritoras,writers,,True
+es,escultor,escultora,sculptor,occupation,escultores,escultoras,sculptors,,True
+es,estadístico,estadística,statistician,occupation,estadísticos,estadísticas,statisticians,,True
+es,explorador,exploradora,explorer,occupation,exploradores,exploradoras,explorers,,True
+es,farmacéutico,farmacéutica,pharmacist,occupation,farmacéuticos,farmacéuticas,pharmacists,,True
+es,filósofo,filósofa,philosopher,occupation,filósofos,filósofas,philosophers,,True
+es,fotógrafo,fotógrafa,photographer,occupation,fotógrafos,fotógrafas,photographers,,True
+es,funcionario,funcionaria,official,occupation,funcionarios,funcionarias,officials,outside 200k: funcionarias,False
+es,gestor,gestora,manager,occupation,gestores,gestoras,managers,,True
+es,gobernador,gobernadora,governor,occupation,gobernadores,gobernadoras,governors,outside 200k: gobernadoras,False
+es,goleador,goleadora,goalscorer,occupation,goleadores,goleadoras,goalscorers,,True
+es,hechicero,hechicera,magician,occupation,hechiceros,hechiceras,magicians,,True
+es,herrero,herrera,blacksmith,occupation,herreros,herreras,blacksmiths,outside 200k: herreras,False
+es,historiador,historiadora,historian,occupation,historiadores,historiadoras,historians,,True
+es,hotelero,hotelera,hotelier,occupation,hoteleros,hoteleras,hoteliers,,True
+es,ilustrador,ilustradora,illustrator,occupation,ilustradores,ilustradoras,illustrators,outside 200k: ilustradoras,False
+es,impresor,impresora,printer,occupation,impresores,impresoras,printers,,True
+es,ingeniero,ingeniera,engineer,occupation,ingenieros,ingenieras,engineers,outside 200k: ingenieras,False
+es,investigador,investigadora,researcher,occupation,investigadores,investigadoras,researchers,,True
+es,jefe,jefa,chief,occupation,jefes,jefas,chiefs,,True
+es,jugador,jugadora,player,occupation,jugadores,jugadoras,players,,True
+es,lector,lectora,reader,occupation,lectores,lectoras,readers,,True
+es,locutor,locutora,announcer,occupation,locutores,locutoras,announcers,outside 200k: locutoras,False
+es,luchador,luchadora,fighter,occupation,luchadores,luchadoras,fighters,,True
+es,lógico,lógica,logician,occupation,lógicos,lógicas,logicians,,True
+es,maestro,maestra,master,occupation,maestros,maestras,masters,,True
+es,marinero,marinera,sailor,occupation,marineros,marineras,sailors,,True
+es,matemático,matemática,mathematician,occupation,matemáticos,matemáticas,mathematicians,,True
+es,mecánico,mecánica,mechanic,occupation,mecánicos,mecánicas,mechanics,,True
+es,minero,minera,miner,occupation,mineros,mineras,miners,,True
+es,misionero,misionera,missionary,occupation,misioneros,misioneras,missionaries,,True
+es,médico,médica,doctor,occupation,médicos,médicas,doctors,,True
+es,nadador,nadadora,swimmer,occupation,nadadores,nadadoras,swimmers,,True
+es,narrador,narradora,narrator,occupation,narradores,narradoras,narrators,,True
+es,obrero,obrera,worker,occupation,obreros,obreras,workers,,True
+es,operador,operadora,operator,occupation,operadores,operadoras,operators,,True
+es,organizador,organizadora,organizer,occupation,organizadores,organizadoras,organizers,,True
+es,parlamentario,parlamentaria,parliamentarian,occupation,parlamentarios,parlamentarias,parliamentarians,,True
+es,pastor,pastora,shepherd,occupation,pastores,pastoras,shepherds,,True
+es,pintor,pintora,painter,occupation,pintores,pintoras,painters,,True
+es,político,política,politician,occupation,políticos,políticas,politicians,,True
+es,presentador,presentadora,presenter,occupation,presentadores,presentadoras,presenters,,True
+es,presidente,presidenta,president,occupation,presidentes,presidentas,presidents,outside 200k: presidentas,False
+es,productor,productora,producer,occupation,productores,productoras,producers,,True
+es,profesor,profesora,professor,occupation,profesores,profesoras,professors,,True
+es,psicólogo,psicóloga,psychologist,occupation,psicólogos,psicólogas,psychologists,outside 200k: psicólogas,False
+es,publicitario,publicitaria,advertiser,occupation,publicitarios,publicitarias,advertisers,,True
+es,químico,química,chemist,occupation,químicos,químicas,chemists,,True
+es,ranchero,ranchera,rancher,occupation,rancheros,rancheras,ranchers,,True
+es,rapero,rapera,rapper,occupation,raperos,raperas,rappers,outside 200k: raperas,False
+es,redactor,redactora,editor,occupation,redactores,redactoras,editors,outside 200k: redactoras,False
+es,reportero,reportera,reporter,occupation,reporteros,reporteras,reporters,,True
+es,sacerdote,sacerdotisa,priest,occupation,sacerdotes,sacerdotisas,priests,,True
+es,secretario,secretaria,secretary,occupation,secretarios,secretarias,secretaries,,True
+es,senador,senadora,senator,occupation,senadores,senadoras,senators,,True
+es,teórico,teórica,theorist,occupation,teóricos,teóricas,theorists,,True
+es,trabajador,trabajadora,worker,occupation,trabajadores,trabajadoras,workers,,True
+es,traductor,traductora,translator,occupation,traductores,traductoras,translators,outside 200k: traductoras,False
+es,táctico,táctica,tactician,occupation,tácticos,tácticas,tacticians,English plural outside 200k,False
+es,técnico,técnica,technician,occupation,técnicos,técnicas,technicians,,True
+es,veterinario,veterinaria,veterinarian,occupation,veterinarios,veterinarias,veterinarians,,True
+es,acogido,acogida,houseguest,person,acogidos,acogidas,houseguests,,True
+es,acusado,acusada,accused,person,acusados,acusadas,accused,,True
+es,adicto,adicta,addict,person,adictos,adictas,addicts,,True
+es,adoptado,adoptada,adoptee,person,adoptados,adoptadas,adoptees,,True
+es,adulto,adulta,adult,person,adultos,adultas,adults,,True
+es,aficionado,aficionada,fan,person,aficionados,aficionadas,fans,,True
+es,afiliado,afiliada,affiliate,person,afiliados,afiliadas,affiliates,,True
+es,alcohólico,alcohólica,alcoholic,person,alcohólicos,alcohólicas,alcoholics,,True
+es,alumno,alumna,pupil,person,alumnos,alumnas,pupils,,True
+es,amigo,amiga,friend,person,amigos,amigas,friends,,True
+es,antecesor,antecesora,predecessor,person,antecesores,antecesoras,predecessors,,True
+es,asesino,asesina,murderer,person,asesinos,asesinas,murderers,,True
+es,asociado,asociada,associate,person,asociados,asociadas,associates,,True
+es,bruto,bruta,brute,person,brutos,brutas,brutes,,True
+es,burgués,burguesa,bourgeois,person,burgueses,burguesas,bourgeois,,True
+es,campeón,campeona,champion,person,campeones,campeonas,champions,,True
+es,candidato,candidata,candidate,person,candidatos,candidatas,candidates,,True
+es,cautivo,cautiva,captive,person,cautivos,cautivas,captives,,True
+es,ciudadano,ciudadana,citizen,person,ciudadanos,ciudadanas,citizens,,True
+es,colaborador,colaboradora,collaborator,person,colaboradores,colaboradoras,collaborators,,True
+es,compañero,compañera,companion,person,compañeros,compañeras,companions,,True
+es,competidor,competidora,competitor,person,competidores,competidoras,competitors,,True
+es,condenado,condenada,convict,person,condenados,condenadas,convicts,,True
+es,conocido,conocida,acquaintance,person,conocidos,conocidas,acquaintances,,True
+es,converso,conversa,convert,person,conversos,conversas,converts,outside 200k: conversas,False
+es,creador,creadora,creator,person,creadores,creadoras,creators,,True
+es,curioso,curiosa,gawker,person,curiosos,curiosas,gawkers,English plural outside 200k,False
+es,defendido,defendida,defendant,person,defendidos,defendidas,defendants,,True
+es,defensor,defensora,defender,person,defensores,defensoras,defenders,,True
+es,delegado,delegada,delegate,person,delegados,delegadas,delegates,,True
+es,detenido,detenida,detainee,person,detenidos,detenidas,detainees,,True
+es,devoto,devota,devotee,person,devotos,devotas,devotees,,True
+es,dueño,dueña,owner,person,dueños,dueñas,owners,,True
+es,egresado,egresada,graduate,person,egresados,egresadas,graduates,outside 200k: egresadas,False
+es,enamorado,enamorada,lover,person,enamorados,enamoradas,lovers,,True
+es,enano,enana,dwarf,person,enanos,enanas,dwarves,,True
+es,enemigo,enemiga,foe,person,enemigos,enemigas,foes,,True
+es,entendido,entendida,expert,person,entendidos,entendidas,experts,,True
+es,escapado,escapada,runaway,person,escapados,escapadas,runaways,,True
+es,esclavo,esclava,slave,person,esclavos,esclavas,slaves,,True
+es,evacuado,evacuada,evacuee,person,evacuados,evacuadas,evacuees,,True
+es,experto,experta,expert,person,expertos,expertas,experts,,True
+es,extranjero,extranjera,foreigner,person,extranjeros,extranjeras,foreigners,,True
+es,extraño,extraña,stranger,person,extraños,extrañas,strangers,,True
+es,fallecido,fallecida,deceased,person,fallecidos,fallecidas,deceaseds,English plural outside 200k,False
+es,famoso,famosa,celebrity,person,famosos,famosas,celebrities,,True
+es,fanático,fanática,fanatic,person,fanáticos,fanáticas,fanatics,,True
+es,fracasado,fracasada,loser,person,fracasados,fracasadas,losers,,True
+es,fundador,fundadora,founder,person,fundadores,fundadoras,founders,,True
+es,ganador,ganadora,winner,person,ganadores,ganadoras,winners,,True
+es,gemelo,gemela,twin,person,gemelos,gemelas,twins,,True
+es,graduado,graduada,graduate,person,graduados,graduadas,graduates,,True
+es,guardián,guardiana,guardian,person,guardianes,guardianas,guardians,,True
+es,guerrero,guerrera,warrior,person,guerreros,guerreras,warriors,,True
+es,heredado,heredada,inheritor,person,heredados,heredadas,inheritors,,True
+es,humano,humana,human,person,humanos,humanas,humans,,True
+es,huérfano,huérfana,orphan,person,huérfanos,huérfanas,orphans,,True
+es,héroe,heroína,hero,person,héroes,heroínas,heroes,,True
+es,innovador,innovadora,innovator,person,innovadores,innovadoras,innovators,,True
+es,invasor,invasora,invader,person,invasores,invasoras,invaders,,True
+es,invitado,invitada,guest,person,invitados,invitadas,guests,,True
+es,libertador,libertadora,liberator,person,libertadores,libertadoras,liberators,,True
+es,libertario,libertaria,libertarian,person,libertarios,libertarias,libertarians,,True
+es,millonario,millonaria,millionaire,person,millonarios,millonarias,millionaires,,True
+es,motorizado,motorizada,biker,person,motorizados,motorizadas,bikers,,True
+es,mudo,muda,mute,person,mudos,mudas,mutes,,True
+es,místico,mística,mystic,person,místicos,místicas,mystics,,True
+es,nieto,nieta,grandchild,person,nietos,nietas,grandchildren,,True
+es,niño,niña,child,person,niños,niñas,children,,True
+es,nominado,nominada,nominee,person,nominados,nominadas,nominees,,True
+es,norteño,norteña,northerner,person,norteños,norteñas,northerners,,True
+es,olímpico,olímpica,olympian,person,olímpicos,olímpicas,olympians,,True
+es,opositor,opositora,opponent,person,opositores,opositoras,opponents,,True
+es,oriundo,oriunda,native,person,oriundos,oriundas,natives,,True
+es,partidario,partidaria,supporter,person,partidarios,partidarias,supporters,,True
+es,patrón,patrona,patron,person,patrones,patronas,patrons,,True
+es,peregrino,peregrina,pilgrim,person,peregrinos,peregrinas,pilgrims,,True
+es,pionero,pionera,pioneer,person,pioneros,pioneras,pioneers,,True
+es,poseedor,poseedora,owner,person,poseedores,poseedoras,owners,,True
+es,precursor,precursora,precursor,person,precursores,precursoras,precursors,,True
+es,predecesor,predecesora,predecessor,person,predecesores,predecesoras,predecessors,,True
+es,preferido,preferida,favorite,person,preferidos,preferidas,favorites,,True
+es,primogénito,primogénita,firstborn,person,primogénitos,primogénitas,firstborns,outside 200k: primogénitas,False
+es,prisionero,prisionera,prisoner,person,prisioneros,prisioneras,prisoners,,True
+es,profano,profana,amateur,person,profanos,profanas,amateurs,,True
+es,propietario,propietaria,owner,person,propietarios,propietarias,owners,,True
+es,protector,protectora,protector,person,protectores,protectrices,protectors,outside 200k: protectrices,False
+es,querido,querida,sweetheart,person,queridos,queridas,sweethearts,,True
+es,reo,rea,defendant,person,reos,reas,defendants,outside 200k: reas,False
+es,revolucionario,revolucionaria,revolutionary,person,revolucionarios,revolucionarias,revolutionaries,,True
+es,rústico,rústica,rustic,person,rústicos,rústicas,rustics,English plural outside 200k,False
+es,soberano,soberana,sovereign,person,soberanos,soberanas,sovereigns,,True
+es,socio,socia,partner,person,socios,socias,partners,,True
+es,soltero,soltera,single,person,solteros,solteras,singles,,True
+es,sospechoso,sospechosa,suspect,person,sospechosos,sospechosas,suspects,,True
+es,subordinado,subordinada,subordinate,person,subordinados,subordinadas,subordinates,,True
+es,sucesor,sucesora,successor,person,sucesores,sucesoras,successors,,True
+es,sureño,sureña,southerner,person,sureños,sureñas,southerners,,True
+es,sustituto,sustituta,substitute,person,sustitutos,sustitutas,substitutes,,True
+es,tirano,tirana,tyrant,person,tiranos,tiranas,tyrants,outside 200k: tiranas,False
+es,usuario,usuaria,user,person,usuarios,usuarias,users,,True
+es,vago,vaga,wanderer,person,vagos,vagas,wanderers,,True
+es,vecino,vecina,neighbour,person,vecinos,vecinas,neighbours,,True
+es,vegetariano,vegetariana,vegetarian,person,vegetarianos,vegetarianas,vegetarians,,True
+es,veterano,veterana,veteran,person,veteranos,veteranas,veterans,,True
+es,villano,villana,villain,person,villanos,villanas,villains,,True
+es,voluntario,voluntaria,volunteer,person,voluntarios,voluntarias,volunteers,,True
+fr,anglican,anglicane,anglican,identity,anglicans,anglicanes,anglicans,,True
+fr,bénédictin,bénédictine,benedictine,identity,bénédictins,bénédictines,benedictines,,True
+fr,chrétien,chrétienne,christian,identity,chrétiens,chrétiennes,christians,,True
+fr,juif,juive,jew,identity,juifs,juives,jews,,True
+fr,luthérien,luthérienne,lutheran,identity,luthériens,luthériennes,lutherans,,True
+fr,musulman,musulmane,muslim,identity,musulmans,musulmanes,muslims,,True
+fr,païen,païenne,pagan,identity,païens,païennes,pagans,,True
+fr,acteur,actrice,actor,occupation,acteurs,actrices,actors,,True
+fr,administrateur,administratrice,administrator,occupation,administrateurs,administratrices,administrators,outside 200k: administratrices,False
+fr,ambassadeur,ambassadrice,ambassador,occupation,ambassadeurs,ambassadrices,ambassadors,,True
+fr,animateur,animatrice,presenter,occupation,animateurs,animatrices,presenters,,True
+fr,avocat,avocate,lawyer,occupation,avocats,avocates,lawyers,outside 200k: avocates,False
+fr,berger,bergère,shepherd,occupation,bergers,bergères,shepherds,,True
+fr,compositeur,compositrice,composer,occupation,compositeurs,compositrices,composers,,True
+fr,comédien,comédienne,actor,occupation,comédiens,comédiennes,actors,,True
+fr,cuisinier,cuisinière,cook,occupation,cuisiniers,cuisinières,cooks,,True
+fr,danseur,danseuse,dancer,occupation,danseurs,danseuses,dancers,,True
+fr,dessinateur,dessinatrice,designer,occupation,dessinateurs,dessinatrices,designers,outside 200k: dessinatrices,False
+fr,directeur,directrice,director,occupation,directeurs,directrices,directors,,True
+fr,député,députée,deputy,occupation,députés,députées,deputies,,True
+fr,employé,employée,employee,occupation,employés,employées,employees,,True
+fr,historien,historienne,historian,occupation,historiens,historiennes,historians,,True
+fr,hôtelier,hôtelière,hotelier,occupation,hôteliers,hôtelières,hoteliers,,True
+fr,illustrateur,illustratrice,illustrator,occupation,illustrateurs,illustratrices,illustrators,outside 200k: illustratrices,False
+fr,infirmier,infirmière,nurse,occupation,infirmiers,infirmières,nurses,,True
+fr,joueur,joueuse,player,occupation,joueurs,joueuses,players,,True
+fr,magicien,magicienne,magician,occupation,magiciens,magiciennes,magicians,,True
+fr,mathématicien,mathématicienne,mathematician,occupation,mathématiciens,mathématiciennes,mathematicians,outside 200k: mathématiciennes,False
+fr,maître,maîtresse,master,occupation,maîtres,maîtresses,masters,,True
+fr,monteur,monteuse,editor,occupation,monteurs,monteuses,editors,outside 200k: monteuses,False
+fr,nageur,nageuse,swimmer,occupation,nageurs,nageuses,swimmers,,True
+fr,narrateur,narratrice,narrator,occupation,narrateurs,narratrices,narrators,outside 200k: narratrices,False
+fr,organisateur,organisatrice,organizer,occupation,organisateurs,organisatrices,organizers,,True
+fr,ouvrier,ouvrière,worker,occupation,ouvriers,ouvrières,workers,,True
+fr,producteur,productrice,producer,occupation,producteurs,productrices,producers,,True
+fr,présentateur,présentatrice,announcer,occupation,présentateurs,présentatrices,announcers,,True
+fr,président,présidente,president,occupation,présidents,présidentes,presidents,,True
+fr,prêtre,prêtresse,priest,occupation,prêtres,prêtresses,priests,,True
+fr,rappeur,rappeuse,rapper,occupation,rappeurs,rappeuses,rappers,outside 200k: rappeuses,False
+fr,réalisateur,réalisatrice,director,occupation,réalisateurs,réalisatrices,directors,,True
+fr,rédacteur,rédactrice,editor,occupation,rédacteurs,rédactrices,editors,,True
+fr,sculpteur,sculptrice,sculptor,occupation,sculpteurs,sculptrices,sculptors,outside 200k: sculptrices,False
+fr,servant,servante,servant,occupation,servants,servantes,servants,,True
+fr,serveur,serveuse,waiter,occupation,serveurs,serveuses,waiters,,True
+fr,sénateur,sénatrice,senator,occupation,sénateurs,sénatrices,senators,outside 200k: sénatrices,False
+fr,traducteur,traductrice,translator,occupation,traducteurs,traductrices,translators,outside 200k: traductrices,False
+fr,écrivain,écrivaine,writer,occupation,écrivains,écrivaines,writers,,True
+fr,éditeur,éditrice,editor,occupation,éditeurs,éditrices,editors,outside 200k: éditrices,False
+fr,amant,amante,lover,person,amants,amantes,lovers,,True
+fr,ami,amie,friend,person,amis,amies,friends,,True
+fr,amoureux,amoureuse,lover,person,,amoureuses,lovers,no target plural in Wiktionary,False
+fr,candidat,candidate,candidate,person,candidats,candidates,candidates,,True
+fr,captif,captive,captive,person,captifs,captives,captives,,True
+fr,champion,championne,champion,person,champions,championnes,champions,,True
+fr,citoyen,citoyenne,citizen,person,citoyens,citoyennes,citizens,,True
+fr,collaborateur,collaboratrice,collaborator,person,collaborateurs,collaboratrices,collaborators,,True
+fr,concurrent,concurrente,competitor,person,concurrents,concurrentes,competitors,,True
+fr,converti,convertie,convert,person,convertis,converties,converts,,True
+fr,copain,copine,friend,person,copains,copines,friends,,True
+fr,créateur,créatrice,creator,person,créateurs,créatrices,creators,,True
+fr,défunt,défunte,deceased,person,défunts,défuntes,deceaseds,English plural outside 200k,False
+fr,délégué,déléguée,delegate,person,délégués,déléguées,delegates,,True
+fr,détenu,détenue,detainee,person,détenus,détenues,detainees,,True
+fr,expert,experte,expert,person,experts,expertes,experts,,True
+fr,favori,favorite,favorite,person,favoris,favorites,favorites,,True
+fr,fondateur,fondatrice,founder,person,fondateurs,fondatrices,founders,,True
+fr,gagnant,gagnante,winner,person,gagnants,gagnantes,winners,,True
+fr,guerrier,guerrière,warrior,person,guerriers,guerrières,warriors,,True
+fr,héros,héroïne,hero,person,,héroïnes,heroes,no target plural in Wiktionary,False
+fr,invité,invitée,guest,person,invités,invitées,guests,,True
+fr,jumeau,jumelle,twin,person,jumeaux,jumelles,twins,,True
+fr,libéral,libérale,libertarian,person,libéraux,libérales,libertarians,,True
+fr,meurtrier,meurtrière,murderer,person,meurtriers,meurtrières,murderers,,True
+fr,muet,muette,mute,person,muets,muettes,mutes,,True
+fr,nain,naine,dwarf,person,nains,naines,dwarves,,True
+fr,nominé,nominée,nominee,person,nominés,nominées,nominees,,True
+fr,partisan,partisane,supporter,person,partisans,partisanes,supporters,,True
+fr,pionnier,pionnière,pioneer,person,pionniers,pionnières,pioneers,,True
+fr,prisonnier,prisonnière,prisoner,person,prisonniers,prisonnières,prisoners,,True
+fr,protecteur,protectrice,protector,person,protecteurs,protectrices,protectors,,True
+fr,remplaçant,remplaçante,substitute,person,remplaçants,remplaçantes,substitutes,,True
+fr,suppléant,suppléante,substitute,person,suppléants,suppléantes,substitutes,outside 200k: suppléantes,False
+fr,utilisateur,utilisatrice,user,person,utilisateurs,utilisatrices,users,,True
+fr,vaincu,vaincue,loser,person,vaincus,vaincues,losers,,True
+fr,vilain,vilaine,villain,person,vilains,vilaines,villains,,True
+fr,voisin,voisine,neighbour,person,voisins,voisines,neighbours,,True
+fr,végétarien,végétarienne,vegetarian,person,végétariens,végétariennes,vegetarians,,True
+fr,étranger,étrangère,foreigner,person,étrangers,étrangères,foreigners,,True
+it,africano,africana,african,identity,africani,africane,africans,,True
+it,algerino,algerina,algerian,identity,algerini,algerine,algerians,,True
+it,americano,americana,american,identity,americani,americane,americans,,True
+it,anglicano,anglicana,anglican,identity,anglicani,anglicane,anglicans,,True
+it,asiatico,asiatica,asian,identity,asiatici,asiatiche,asians,,True
+it,australiano,australiana,australian,identity,australiani,australiane,australians,,True
+it,austriaco,austriaca,austrian,identity,austriaci,austriache,austrians,,True
+it,benedettino,benedettina,benedictine,identity,benedettini,benedettine,benedictines,,True
+it,boliviano,boliviana,bolivian,identity,boliviani,boliviane,bolivians,,True
+it,brasiliano,brasiliana,brazilian,identity,brasiliani,brasiliane,brazilians,,True
+it,californiano,californiana,californian,identity,californiani,californiane,californians,,True
+it,castigliano,castigliana,castilian,identity,castigliani,castigliane,castilians,,True
+it,catalano,catalana,catalan,identity,catalani,catalane,catalans,,True
+it,cileno,cilena,chilean,identity,cileni,cilene,chileans,,True
+it,colombiano,colombiana,colombian,identity,colombiani,colombiane,colombians,,True
+it,corso,corsa,corsican,identity,corsi,corse,corsicans,,True
+it,cubano,cubana,cuban,identity,cubani,cubane,cubans,,True
+it,dominicano,dominicana,dominican,identity,dominicani,dominicane,dominicans,,True
+it,egiziano,egiziana,egyptian,identity,egiziani,egiziane,egyptians,,True
+it,egizio,egizia,egyptian,identity,egizi,egizie,egyptians,,True
+it,europeo,europea,european,identity,europei,europee,europeans,,True
+it,fiammingo,fiamminga,fleming,identity,fiamminghi,fiamminge,flemings,outside 200k: fiamminge,False
+it,filippino,filippina,filipino,identity,filippini,filippine,filipinos,,True
+it,georgiano,georgiana,georgian,identity,georgiani,georgiane,georgians,,True
+it,giudeo,giudea,jew,identity,giudei,giudee,jews,outside 200k: giudee,False
+it,islamico,islamica,muslim,identity,islamici,islamiche,muslims,,True
+it,lituano,lituana,lithuanian,identity,lituani,lituane,lithuanians,,True
+it,lombardo,lombarda,lombard,identity,lombardi,lombarde,lombards,,True
+it,longobardo,longobarda,lombard,identity,longobardi,longobarde,lombards,,True
+it,luterano,luterana,lutheran,identity,luterani,luterane,lutherans,,True
+it,messicano,messicana,mexican,identity,messicani,messicane,mexicans,,True
+it,monarchico,monarchica,monarchist,identity,monarchici,monarchiche,monarchists,,True
+it,musulmano,musulmana,muslim,identity,musulmani,musulmane,muslims,,True
+it,napoletano,napoletana,neapolitan,identity,napoletani,napoletane,neapolitans,,True
+it,nigeriano,nigeriana,nigerian,identity,nigeriani,nigeriane,nigerians,,True
+it,pagano,pagana,pagan,identity,pagani,pagane,pagans,,True
+it,parigino,parigina,parisian,identity,parigini,parigine,parisians,,True
+it,partenopeo,partenopea,neapolitan,identity,partenopei,partenopee,neapolitans,,True
+it,peruviano,peruviana,peruvian,identity,peruviani,peruviane,peruvians,,True
+it,polacco,polacca,pole,identity,polacchi,polacche,poles,,True
+it,prussiano,prussiana,prussian,identity,prussiani,prussiane,prussians,,True
+it,repubblicano,repubblicana,republican,identity,repubblicani,repubblicane,republicans,,True
+it,sardo,sarda,sardinian,identity,sardi,sarde,sardinians,,True
+it,scandinavo,scandinava,scandinavian,identity,scandinavi,scandinave,scandinavians,,True
+it,slavo,slava,slav,identity,slavi,slave,slavs,,True
+it,spagnolo,spagnola,spaniard,identity,spagnoli,spagnole,spaniards,,True
+it,spartano,spartana,spartan,identity,spartani,spartane,spartans,,True
+it,tedesco,tedesca,german,identity,tedeschi,tedesche,germans,,True
+it,tibetano,tibetana,tibetan,identity,tibetani,tibetane,tibetans,,True
+it,turco,turca,turk,identity,turchi,turche,turks,,True
+it,uruguaiano,uruguaiana,uruguayan,identity,uruguaiani,uruguaiane,uruguayans,outside 200k: uruguaiane,False
+it,veneziano,veneziana,venetian,identity,veneziani,veneziane,venetians,,True
+it,vichingo,vichinga,viking,identity,vichinghi,vichinghe,vikings,,True
+it,ambasciatore,ambasciatrice,ambassador,occupation,ambasciatori,ambasciatrici,ambassadors,outside 200k: ambasciatrici,False
+it,annunciatore,annunciatrice,announcer,occupation,annunciatori,annunciatrici,announcers,,True
+it,astrofisico,astrofisica,astrophysicist,occupation,astrofisici,astrofisice,astrophysicists,outside 200k: astrofisice,False
+it,astronomo,astronoma,astronomer,occupation,astronomi,astronome,astronomers,outside 200k: astronome,False
+it,attore,attrice,actor,occupation,attori,attrici,actors,,True
+it,autore,autrice,author,occupation,autori,autrici,authors,,True
+it,ballerino,ballerina,dancer,occupation,ballerini,ballerine,dancers,,True
+it,biochimico,biochimica,biochemist,occupation,biochimici,biochimiche,biochemists,,True
+it,botanico,botanica,botanist,occupation,botanici,botaniche,botanists,,True
+it,cacciatore,cacciatrice,hunter,occupation,cacciatori,cacciatrici,hunters,,True
+it,cameriere,cameriera,waiter,occupation,camerieri,cameriere,waiters,,True
+it,chimico,chimica,chemist,occupation,chimici,chimiche,chemists,,True
+it,compositore,compositrice,composer,occupation,compositori,compositrici,composers,outside 200k: compositrici,False
+it,conduttore,conduttrice,driver,occupation,conduttori,,drivers,no target plural in Wiktionary,False
+it,conservatore,conservatrice,curator,occupation,conservatori,conservatrici,curators,,True
+it,coreografo,coreografa,choreographer,occupation,coreografi,coreografe,choreographers,outside 200k: coreografe,False
+it,cuoco,cuoca,cook,occupation,cuochi,cuoche,cooks,outside 200k: cuoche,False
+it,danzatore,danzatrice,dancer,occupation,danzatori,danzatrici,dancers,,True
+it,deputato,deputata,deputy,occupation,deputati,deputate,deputies,,True
+it,diplomatico,diplomatica,diplomat,occupation,diplomatici,diplomatiche,diplomats,,True
+it,direttore,direttrice,manager,occupation,direttori,direttrici,managers,,True
+it,dottore,dottoressa,doctor,occupation,dottori,dottoresse,doctors,outside 200k: dottoresse,False
+it,educatore,educatrice,educator,occupation,educatori,educatrici,educators,outside 200k: educatrici,False
+it,filosofo,filosofa,philosopher,occupation,filosofi,filosofe,philosophers,outside 200k: filosofe,False
+it,fotografo,fotografa,photographer,occupation,fotografi,fotografe,photographers,outside 200k: fotografe,False
+it,giocatore,giocatrice,player,occupation,giocatori,giocatrici,players,,True
+it,illustratore,illustratrice,illustrator,occupation,illustratori,illustratrici,illustrators,outside 200k: illustratrici,False
+it,matematico,matematica,mathematician,occupation,matematici,matematiche,mathematicians,,True
+it,meccanico,meccanica,mechanic,occupation,meccanici,meccaniche,mechanics,,True
+it,missionario,missionaria,missionary,occupation,missionari,missionarie,missionaries,,True
+it,nuotatore,nuotatrice,swimmer,occupation,nuotatori,nuotatrici,swimmers,,True
+it,operaio,operaia,worker,occupation,operai,operaie,workers,,True
+it,organizzatore,organizzatrice,organizer,occupation,organizzatori,,organizers,no target plural in Wiktionary,False
+it,padrone,padrona,master,occupation,padroni,padrone,masters,,True
+it,pittore,pittrice,painter,occupation,pittori,pittrici,painters,,True
+it,politico,politica,politician,occupation,politici,politiche,politicians,,True
+it,presentatore,presentatrice,presenter,occupation,presentatori,presentatrici,presenters,outside 200k: presentatrici,False
+it,presidente,presidentessa,president,occupation,presidenti,presidentesse,presidents,outside 200k: presidentesse,False
+it,produttore,produttrice,producer,occupation,produttori,produttrici,producers,,True
+it,psicologo,psicologa,psychologist,occupation,psicologi,psicologhe,psychologists,outside 200k: psicologhe,False
+it,ricercatore,ricercatrice,researcher,occupation,ricercatori,ricercatrici,researchers,outside 200k: ricercatrici,False
+it,sacerdote,sacerdotessa,priest,occupation,sacerdoti,sacerdotesse,priests,,True
+it,scienziato,scienziata,scientist,occupation,scienziati,scienziate,scientists,outside 200k: scienziate,False
+it,scrittore,scrittrice,writer,occupation,scrittori,scrittrici,writers,,True
+it,scultore,scultrice,sculptor,occupation,scultori,scultrici,sculptors,outside 200k: scultrici,False
+it,segretario,segretaria,secretary,occupation,segretari,segretarie,secretaries,,True
+it,senatore,senatrice,senator,occupation,senatori,senatrici,senators,outside 200k: senatrici,False
+it,storico,storica,historian,occupation,storici,storiche,historians,,True
+it,tattico,tattica,tactician,occupation,tattici,tattiche,tacticians,English plural outside 200k,False
+it,veterinario,veterinaria,veterinarian,occupation,veterinari,veterinarie,veterinarians,,True
+it,adulto,adulta,adult,person,adulti,adulte,adults,,True
+it,allievo,allieva,pupil,person,allievi,allieve,pupils,,True
+it,amico,amica,friend,person,amici,amiche,friends,,True
+it,amoroso,amorosa,lover,person,amorosi,amorose,lovers,,True
+it,avversario,avversaria,opponent,person,avversari,avversarie,opponents,,True
+it,bambino,bambina,child,person,bambini,bambine,children,,True
+it,bimbo,bimba,child,person,bimbi,bimbe,children,,True
+it,campione,campionessa,champion,person,campioni,campionesse,champions,,True
+it,candidato,candidata,candidate,person,candidati,candidate,candidates,,True
+it,cattivo,cattiva,villain,person,cattivi,cattive,villains,,True
+it,cittadino,cittadina,citizen,person,cittadini,cittadine,citizens,,True
+it,collaboratore,collaboratrice,collaborator,person,collaboratori,collaboratrici,collaborators,,True
+it,condannato,condannata,prisoner,person,condannati,condannate,prisoners,,True
+it,convertito,convertita,convert,person,convertiti,convertite,converts,,True
+it,creatore,creatrice,creator,person,creatori,creatrici,creators,outside 200k: creatrici,False
+it,defunto,defunta,deceased,person,defunti,defunte,deceaseds,English plural outside 200k,False
+it,detenuto,detenuta,prisoner,person,detenuti,detenute,prisoners,,True
+it,eroe,eroina,hero,person,eroi,eroine,heroes,,True
+it,esperto,esperta,expert,person,esperti,esperte,experts,,True
+it,fondatore,fondatrice,founder,person,fondatori,fondatrici,founders,,True
+it,gemello,gemella,twin,person,gemelli,gemelle,twins,,True
+it,guerriero,guerriera,warrior,person,guerrieri,guerriere,warriors,,True
+it,indigeno,indigena,native,person,indigeni,indigene,natives,,True
+it,innamorato,innamorata,lover,person,innamorati,innamorate,lovers,,True
+it,invitato,invitata,guest,person,invitati,invitate,guests,,True
+it,laureato,laureata,graduate,person,laureati,laureate,graduates,,True
+it,mistico,mistica,mystic,person,mistici,mistiche,mystics,,True
+it,nano,nana,dwarf,person,nani,nane,dwarves,,True
+it,nativo,nativa,native,person,nativi,native,natives,,True
+it,orfano,orfana,orphan,person,orfani,orfane,orphans,,True
+it,prigioniero,prigioniera,prisoner,person,prigionieri,prigioniere,prisoners,,True
+it,proprietario,proprietaria,owner,person,proprietari,proprietarie,owners,,True
+it,protettore,protettrice,protector,person,protettori,protettrici,protectors,,True
+it,rivoluzionario,rivoluzionaria,revolutionary,person,rivoluzionari,rivoluzionarie,revolutionaries,,True
+it,schiavo,schiava,slave,person,schiavi,schiave,slaves,,True
+it,servo,serva,slave,person,servi,serve,slaves,,True
+it,sospetto,sospetta,suspect,person,sospetti,sospette,suspects,,True
+it,sostenitore,sostenitrice,supporter,person,sostenitori,sostenitrici,supporters,,True
+it,sostituto,sostituta,substitute,person,sostituti,sostitute,substitutes,outside 200k: sostitute,False
+it,straniero,straniera,foreigner,person,stranieri,straniere,foreigners,,True
+it,vegetariano,vegetariana,vegetarian,person,vegetariani,vegetariane,vegetarians,,True
+it,vincitore,vincitrice,winner,person,vincitori,vincitrici,winners,,True
+it,vinto,vinta,loser,person,vinti,vinte,losers,,True
