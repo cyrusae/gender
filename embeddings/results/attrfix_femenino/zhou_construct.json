@@ -1,0 +1,30 @@
+{
+ "es": {
+  "cos_attr_axis_ds": 0.8585679258193075,
+  "cos_attr_axis_d_pca": 0.9359538806410141,
+  "cos_attr_axis_grammatical": 0.37278625038792323,
+  "share_of_attr_axis_along_ds": 0.7371388832456679,
+  "mweat_original": 1.9188656110796103,
+  "mweat_original_ds_part_removed_from_attr_axis": 2.112638192439843,
+  "mweat_after_shift": 2.1126381924398405,
+  "mweat_after_shift_ds_part_removed": 2.1126381924398427,
+  "after_shift_Tm_Tf": [
+   5.8199536698766785,
+   -3.707315477436838
+  ]
+ },
+ "fr": {
+  "cos_attr_axis_ds": 0.7775754997698735,
+  "cos_attr_axis_d_pca": 0.8777020004312015,
+  "cos_attr_axis_grammatical": 0.42201961360807155,
+  "share_of_attr_axis_along_ds": 0.6046236578423686,
+  "mweat_original": 1.672934144714201,
+  "mweat_original_ds_part_removed_from_attr_axis": 0.45301113728705655,
+  "mweat_after_shift": 0.45301113728705644,
+  "mweat_after_shift_ds_part_removed": 0.45301113728705666,
+  "after_shift_Tm_Tf": [
+   2.406888046966252,
+   -1.9538769096791957
+  ]
+ }
+}

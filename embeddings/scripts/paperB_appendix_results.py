@@ -252,11 +252,19 @@ def d8():
         ["Language", "Yardstick", "Check", "n", "Measure", "Value [95% CI]", "Verdict"], rows)  # fmt: skip
 
 
+CORRECTED_CRIME = {"es": "attrfix_femenino/crime_probe_es/results.csv", "fr": "attrfix_sensitivity/crime_probe_fr/results.csv"}
+
+
 def d9():
     rows = []
     for l in LANG:
         for s7 in ("", "_s7"):
             p = R / f"crime_probe_{l}{s7}/results.csv"
+            # Fixed 2026-12-22: crime_probe_{es,fr}/ are frozen published-list (Zhou) outputs; the corrected
+            # lists (primary, deviation D1/D4) are in attrfix_femenino/ (ES, tío + femenino) and
+            # attrfix_sensitivity/ (FR). The S7 and Italian folders were made with corrected lists.
+            if not s7 and l in CORRECTED_CRIME:
+                p = R / CORRECTED_CRIME[l]
             if not p.exists():
                 continue
             for _, r in pd.read_csv(p, keep_default_na=False).iterrows():
