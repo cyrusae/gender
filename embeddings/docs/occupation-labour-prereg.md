@@ -58,3 +58,18 @@ mean intrusion near 0, as in the mechanism study.
 2. French own-workforce mapping: only ~12 of 41 French occupations match a PCS title by word; the rest
    would need proposals reviewed against French titles (glossed). Do it, or BLS only for French?
 3. Floor 25 per language (proposed).
+
+## PI decisions so far (2026-12-21)
+
+- Prereg accepted otherwise ("looks good"); floor 25 stands.
+- **BLS primary; French own-workforce (INSEE) secondary**: do it. INSEE regional files downloaded and
+  aggregated (`scripts/insee_prof_sex_table.py` → `data/insee_prof_sex_2021.csv`: 486 codes, 27.96 M
+  employed, 48.4% women; all regions except Mayotte, which the census individual files do not cover).
+  Mapping proposal `data/occupation_mapping_fr_v0.csv` (`scripts/occupation_mapping_fr_build.py`):
+  26 of 41 French occupations mapped (7 by word, 19 Claude proposals by meaning), 15 unmapped; awaits
+  PI review. With 26 the French secondary is just above the floor of 20 stated above.
+- BLS mapping: PI comments on coauthor, hotelier, deputy, governor, académico, presenter, executive,
+  administrator, painter, worker, psychologist, designer; Claude's proposals in reply (pooling
+  coauthor with author; designer pooled over the designer rows with published shares; deputy,
+  governor, presenter, administrator, painter, worker unmapped; French *dessinateur* unmapped for BLS).
+  Not applied until the PI confirms.
