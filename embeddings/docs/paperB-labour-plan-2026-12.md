@@ -68,3 +68,9 @@ Checked (2026-12-21): the Censo 2021 public persons file's record design (`dr_Ce
 PI (2026-12-21): Spain = BLS primary; no INE custom request.
 
 INSEE download (2026-12-21): the national Parquet (592 MB) cut off three times (57–213 MB) at ~120 kB/s; not retried. If the French own-workforce test is chosen, fetch the five regional CSV zips (114–166 MB each) instead.
+Update (2026-12-21, evening): the national Parquet cut off a fourth time (60 MB). The five regional zips
+(`RP2021_indregz{a..e}.zip`, 120–175 MB each, 0.8–1.2 GB CSV each) all downloaded and pass `unzip -t`,
+after several cut-offs each (INSEE's server drops long transfers and does not support resuming).
+Each has `PROF`, `SEXE`, `IPONDI` and `REGION`; first rows per zone show distinct regions (full coverage
+check when the table is built). Location: `/Volumes/Lexar/gbleed/shared/labor/insee/`. The French
+own-workforce test is therefore feasible if the PI chooses it.
