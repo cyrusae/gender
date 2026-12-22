@@ -1,6 +1,6 @@
 # Plural intrusion for person nouns, and a plural version of P2 (pre-registration, paper B)
 
-*Status: **DRAFT 2026-12-21**, for the PI. Nothing has been scored. Addendum to the adopted plurals
+*Status: **ADOPTED 2026-12-21** (adoption record at the end). Nothing has been scored. Addendum to the adopted plurals
 study (`wordpair-plurals-prereg.md`); everything not stated here is as there.*
 
 ## Why
@@ -67,8 +67,11 @@ the sense that nothing about person plurals has been scored.
 
 ## Predictions (Claude, before scoring)
 
-PQ1 and PQ2 present for persons in Spanish (the singular P1 was present, and plurals add the generic
-masculine plural). PP2a: occupations intrude more, as in the singular (the plural adds little to
+PQ1 inconclusive for persons in Spanish (the singular P1 was inconclusive, −0.005 [−0.077, 0.070], and
+for occupations plurals added little: Q2 0.006). PQ2 present for persons: under plural cues the
+masculine plural is also the generic form, which is where a person-noun masculine default would show.
+*(Corrected before adoption and before any score: the first draft wrongly said the singular P1 was
+present.)* PP2a: occupations intrude more, as in the singular (the plural adds little to
 gender-level intrusion for occupations: Q2 was 0.006). PP2b: less sure; the generic-masculine study
 found the occupation masculine plural moves toward neutral more than the person one (G3 descriptive,
 corrected −0.22 [−0.53, −0.04]), which should make occupation plural intrusion larger, so predicted
@@ -77,15 +80,21 @@ directions, wider intervals.
 
 ## Code
 
-`scripts/wordpair_plurals.py` gains a person-list mode (`PLURALS_NOUNS=persons`, language via
-`B_LANGS`) that reads the list above and reports by group with the shared-draw difference; to be
-committed with the adoption record before any score. Pre-stated check before adoption: in this mode
-the singular intrusion at 50k on the singular person list reproduces `results/wordpair_persons*/p1_p2.csv`
-for the nouns in common (it cannot match exactly, since the plural list is a subset).
+`scripts/wordpair_persons_plurals.py` (a separate script, not a mode of `wordpair_plurals.py`, which
+stays as adopted; it reuses that script's ranking and measures), committed with the adoption record
+before any score.
 
-## Open for the PI
+## Adoption record (2026-12-21)
 
-1. Adopt as written (Spanish primary; French/Italian replications; occupations from the person list,
-   not Zhou's list)?
-2. Keep the floor at 20 (the plurals study's), rather than 25 (the generic-masculine study's)? All
-   cells clear 25 too, so the choice does not change anything here.
+- PI adopted the addendum as written, floor 20, occupations from the person list.
+- One prediction corrected before adoption and before any score (PQ1; marked above).
+- Inputs: `data/wp_persons_plurals_b_v0.csv` (sha256 117cd73633355154…), `data/wp_plural_cues_v0.csv`
+  (da03bffa5009ef4e…), `data/wp_plural_cues_it_v0.csv` (b179ad36c777d5f0…), cues
+  `data/wp_cues_frozen_v1.csv` (4617e638fdb570c3…) and `data/wp_cues_it_frozen_v1.csv` (8c516f19f5cd7d0b…).
+- Pre-stated check run before adoption (`PLURALS_CHECK=1`): singular intrusion at 50k on the
+  singular person lists reproduces `results/wordpair_persons{,_fr,_it}/p1_p2.csv` exactly for all nine
+  language × group cells. The first attempt missed by up to 0.0115 per noun on four Spanish nouns and
+  one French one: the plurals study's ranking scored a target identical to the cue form (*lógica*,
+  *bruta*, *curiosa*, *sospechosa*) by the cue's own rank, whereas the cue is removed from the ranking.
+  Fixed in the new script (such a target gets RR 0, as in the singular study). The adopted plurals
+  study is unaffected (no occupation equals a cue form: it reproduced the cue study exactly).
