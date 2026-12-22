@@ -21,18 +21,18 @@ Newest additions at the bottom of each section.
 Vault `Zhou/Zhou-replication.md` Appendix B table, and `docs/upstream-issues.md`. Mechanical edits are
 Claude's; prose is the PI's.
 
-- [ ] **B8 / Z19:** *tio* is in Project Implicit's own files (19 of 20; Colombia's instructions page has
+- [x] (2026-12-22, vault Appendix B) **B8 / Z19:** *tio* is in Project Implicit's own files (19 of 20; Colombia's instructions page has
       *Tío*), so it originates upstream; the French duplicates/names are separate. Replace the corrected-list
       numbers (2.25 → 1.82) with the *femenino* rerun's.
-- [ ] **B20 / Z23:** *femenina* is the one departure from every Project Implicit Spanish file; Zhou et al.'s
+- [x] (2026-12-22, vault Appendix B) **B20 / Z23:** *femenina* is the one departure from every Project Implicit Spanish file; Zhou et al.'s
       own `ES_definitional_pairs.json` has *femenino* and cell 276 swaps *femenina* in. Our corrected list
       now restores *femenino* (decisions 2026-12-21); *femenina* is a sensitivity.
-- [ ] **B21 / Z24:** name the source: the Spanish list matches Project Implicit's Gender-Science stimuli
+- [x] (2026-12-22, vault Appendix B) **B21 / Z24:** name the source: the Spanish list matches Project Implicit's Gender-Science stimuli
       (Spain/Mexico instructions-page order), not a Caliskan translation; French attributes are the
       definitional pairs.
-- [ ] **B9 / Z1:** downstream consequence: W134 implements LDA "following Zhou et al." and finds it the
+- [x] (2026-12-22, vault Appendix B) **B9 / Z1:** downstream consequence: W134 implements LDA "following Zhou et al." and finds it the
       weakest estimator; W071 and W089 describe an SVC/SVM.
-- [ ] **B5 / Z6:** downstream consequence: W109 repeats as a result that inanimate nouns were measured as
+- [x] (2026-12-22, vault Appendix B) **B5 / Z6:** downstream consequence: W109 repeats as a result that inanimate nouns were measured as
       neutral.
 - [ ] Wording rule for all provenance text (`citation-audit/WORD-LIST-PROVENANCE.md`): say the lists
       "match" Project Implicit's; give no motive; don't say anyone copied; a shared intermediate source
@@ -74,7 +74,30 @@ PI revises. Ask: "check the draft-text list".
       Bolukbasi et al. 2016 / Gonen & Goldberg 2019 for the Shift identity, Artetxe et al. 2016 / Conneau
       et al. 2018 for orthogonal invariance, Czarnowska et al. 2019 / Ruder et al. 2018 for the candidate
       set); `citation-audit/novelty.md`. Never write "first" or "novel".
-- [ ] **Table 1 corrected Spanish, *femenino*: Original 1.92 → Shift Ori 2.11 (+10%: Shift does not reduce it)**;
+- [x] (2026-12-22) Vault, mechanical: Table 3 corrected columns (*tío* + *femenino*: Original 1.9189, Shift Ori
+      2.1126 / 1.8022 midpoint), Table 6 Spanish native column, §4.2 common-gender Δ (−4.41 [−6.65, −2.20]), B7
+      consequence (2.11 vs 1.80), Figure 4 image + caption range (0.04–2.11), Appendix E Spanish list (*femenina* →
+      *femenino*) and caption, Appendix C D3 (separate file and the inline copy). Backups:
+      scratchpad `Zhou-replication.backup1.md`, `Zhou-appendix-C.backup1.md`.
+- [ ] **PI prose, *femenino* (suggested wording; PI decides):**
+      - §3.3, *masculino/femenina* paragraph (line ~135): now that *femenino* is in the corrected list, e.g. "The
+        Spanish list matches Project Implicit's Spanish Gender-Science stimuli, in order, except that *Femenino* has
+        become *femenina* … Our corrected list restores *femenino*; with *femenina* instead, Table 1's Original ES is
+        $2.25$ rather than $1.92$ ($1.75$ without the pair)."
+      - §3.3, *tio* paragraph (line ~137): "With the corrected Spanish list and the released centring as written,
+        Shift Ori's reduction is $2.25$ → $1.82$ (−19%)" → with *tío* + *femenino*: Shift Ori moves $1.92$ → $2.11$
+        (+10%; no reduction) with the released centring, $1.92$ → $1.80$ (−6%) with the described centring.
+        Also: *tio* is already in Project Implicit's files (don't call it Zhou et al.'s misspelling).
+      - §4.1 "Attribute words" (line ~235): "We correct one Spanish misspelling (*tio* for *tío*)" → add that the
+        Spanish list is Project Implicit's and that *femenina* is restored to the source's *femenino* (D3).
+      - Appendix D (Shift identity), "The result is sensitive to the attribute words (B8)": the *tío*-only numbers
+        (2.2455 → 1.8153, −19%) are still true as written; consider adding the *tío* + *femenino* values
+        (1.9189 → 2.1126, +10%).
+      - Wording rule: "matches" Project Implicit; no motive; nobody "copied".
+- [ ] Add to Zotero: Beattie et al. 2023 (W089, "Evaluation Framework for Understanding Sensitive Attribute
+      Association Bias in Latent Factor…", ACM TORS, 10.1145/3777548) and Friðriksdóttir & Einarsson 2024 (W109,
+      LREC, 10.63317/2qudr7em2fho); cited as "[not in Zotero]" in B9 and B5.
+- [x] **Table 1 corrected Spanish, *femenino*: Original 1.92 → Shift Ori 2.11 (+10%: Shift does not reduce it)**;
       was 2.25 → 1.82 (−19%) with *femenina*. B8's "on its own this changes how the mitigation claim reads"
       sentence needs the new numbers and possibly a stronger reading (PI's prose). `results/attrfix_femenino/README.md`.
 - [ ] After the *femenino* rerun: every Spanish corrected-list number in the draft (Table 1 corrected
