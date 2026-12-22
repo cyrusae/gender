@@ -1,0 +1,96 @@
+# To do (embeddings: papers A, B, C)
+
+Kept by Claude at the PI's request (2026-12-22) so nothing is forgotten, and so the PI can ask
+"keep me honest on the draft text". Tick items off with the commit or date; don't delete them.
+Newest additions at the bottom of each section.
+
+## Waiting on runs
+
+- [ ] *femenino* rerun (`scripts/femenino_rerun.sh`, 21 steps) → compare every verdict with
+      `results/femenina_sensitivity/` (`compare_fem.py` in the session scratchpad; recreate if gone) →
+      record the changes as a deviation in each paper (paper B: D4 in vault `Paper-B-Appendices.md` A.2,
+      regenerate Appendices C and D; paper C preregs; paper A: list changed numbers, see below).
+- [ ] Italian Omrani erasure (`scripts/it_gg.py 19 30`) → `gvalnorm_omrani.py it 19 30`, held-out JSONs →
+      Results section in `inanimates-it-prereg.md`.
+- [ ] Omrani Spanish attribute variants (`scripts/gg_attrfix.py 14 28`; as released, *tío*, *femenino*,
+      both, pair dropped) → README in `results/gg_attrfix_es/`; update O19 and `citation-audit/TODO.md`
+      / `WORD-LIST-PROVENANCE.md` "still to do" (the stress test).
+
+## Paper A: Appendix B and upstream issues (do en masse after the *femenino* rerun; PI 2026-12-22)
+
+Vault `Zhou/Zhou-replication.md` Appendix B table, and `docs/upstream-issues.md`. Mechanical edits are
+Claude's; prose is the PI's.
+
+- [ ] **B8 / Z19:** *tio* is in Project Implicit's own files (19 of 20; Colombia's instructions page has
+      *Tío*), so it originates upstream; the French duplicates/names are separate. Replace the corrected-list
+      numbers (2.25 → 1.82) with the *femenino* rerun's.
+- [ ] **B20 / Z23:** *femenina* is the one departure from every Project Implicit Spanish file; Zhou et al.'s
+      own `ES_definitional_pairs.json` has *femenino* and cell 276 swaps *femenina* in. Our corrected list
+      now restores *femenino* (decisions 2026-12-21); *femenina* is a sensitivity.
+- [ ] **B21 / Z24:** name the source: the Spanish list matches Project Implicit's Gender-Science stimuli
+      (Spain/Mexico instructions-page order), not a Caliskan translation; French attributes are the
+      definitional pairs.
+- [ ] **B9 / Z1:** downstream consequence: W134 implements LDA "following Zhou et al." and finds it the
+      weakest estimator; W071 and W089 describe an SVC/SVM.
+- [ ] **B5 / Z6:** downstream consequence: W109 repeats as a result that inanimate nouns were measured as
+      neutral.
+- [ ] Wording rule for all provenance text (`citation-audit/WORD-LIST-PROVENANCE.md`): say the lists
+      "match" Project Implicit's; give no motive; don't say anyone copied; a shared intermediate source
+      can't be ruled out.
+- [ ] Replace `docs/zhou-downstream-reuse.md` with a short summary of the citation audit (132 works read in
+      full; top-10 list; W044's MWEAT figure; W119's reuse of ~6,000 French nouns), keeping the old
+      abstract-screen pass as a short "earlier pass" section. (PI to confirm.)
+- [ ] W044 (Romanian MWEAT 2.57): use the audit's wording: the only outside MWEAT figure, not comparable
+      (formula printed differently, per-pair vs total order, unknown pair count, cosine/dot unstated)
+      (`citation-audit/FOLLOW-UPS.md` §2).
+- [ ] Open question for the PI: where `citation-audit/` lives publicly (`zhou-embeddings-replication`, or
+      monorepo only; the coding JSONs quote citing works).
+
+## Paper A: draft text, keep the PI honest
+
+Points the audit (`citation-audit/novelty.md`, last section; `commentary.md`) found in the draft's own
+wording. The PI writes the prose; Claude's job is to remind and to check each against the source when the
+PI revises. Ask: "check the draft-text list".
+
+- [ ] §3.5 says the paper gives no number of cues; Zhou et al. §4.1 says "we use 7 common adjectives" (it
+      omits which ones and their gender). "Only findable by checking the code" is too strong: the cue file is
+      named in the README. Suggested: "not reported in the paper; visible only in the released cue file".
+- [ ] §3.1 calls the zero point the midpoint of the attribute words; §4.2 calls it the origin of the
+      embedding space. Pick one.
+- [ ] "Never justified" / "without ever establishing it" is too strong: Zhou et al. p. 5278 say inanimate
+      nouns "lie near the origin point" (Figure 1, a different axis).
+- [ ] p = 0 (B1): needs the code's strict "greater than" comparison stated, not only the bound; other splits
+      can share the maximum.
+- [ ] B3 / §3.4 "must equal" holds only for an exactly orthogonal map with no other processing; keep "the
+      source of 3.5748 is undetermined".
+- [ ] Don't say Zhou et al. were silent on Shift's limits (they cite Gonen & Goldberg); "circular
+      evaluation" is the draft's own label.
+- [ ] §3.7 and the summary table: the translation gain appears in Table 2; the paper's text doesn't claim it.
+- [ ] "Replication / reproduction / reconstruction / reanalysis" are undefined; avoid an unqualified
+      "replication" in title/abstract (Cohen et al. 2018's value/finding/conclusion vocabulary fits).
+- [ ] §3.3 cites only Antoniak & Mimno (whose WEAT experiment held attributes fixed); Ethayarajh et al. 2019
+      and Zhang et al. 2020 are closer support.
+- [ ] Novelty: five of eight findings need narrowing (credit Blanton & Jaccard 2006 for the zero point,
+      Bolukbasi et al. 2016 / Gonen & Goldberg 2019 for the Shift identity, Artetxe et al. 2016 / Conneau
+      et al. 2018 for orthogonal invariance, Czarnowska et al. 2019 / Ruder et al. 2018 for the candidate
+      set); `citation-audit/novelty.md`. Never write "first" or "novel".
+- [ ] After the *femenino* rerun: every Spanish corrected-list number in the draft (Table 1 corrected
+      values, B8, zero point, figures) changes; Claude lists them, PI decides wording.
+
+## Paper B
+
+- [ ] Abstract: the demographics sentence is not supported by the primary labour test (Spanish β 0.16
+      [−0.04, 0.34]; frequency ratio strongest). PI rewording (`occupation-labour-prereg.md` Results).
+- [ ] Add the labour test, person-noun plurals and the corrected generic-masculine run to the body; labour
+      test and FR/IT CSLS to Appendix A/D as needed.
+- [ ] Italian attribute words: ours are an 8 + 8 translation of the corrected Spanish list (*maschio/femmina*);
+      Project Implicit Italy has 6 + 6 (*Uomo, Padre, Maschio, Nonno, Marito, Zio* / *Femmina, Zia,
+      Moglie, Donna, Madre, Nonna*; no boy/girl, no son/daughter; `citation-audit/FOLLOW-UPS.md` §1).
+      Say so in Appendix B; optional exploratory sensitivity with the 6 + 6 list (ask PI).
+- [ ] Paper B's own repo (B and C each get one; `gender-embeddings` is interim).
+
+## Paper C
+
+- [ ] Symmetry: mitigated spaces not run (PI); post hoc bound (~⅓ of Δ) labelled descriptive.
+- [ ] Italian ValNorm done; Omrani arm pending (above).
+- [ ] O19 (Omrani lists) goes in paper C as an O-numbered issue.
