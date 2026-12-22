@@ -37,7 +37,7 @@ def attribute_section():
     out = ["#### C.1 Attribute words", "",
            "Male and female attribute words defining the attribute axis $\\overrightarrow{a}$. Spanish and French are "
            "Zhou et al.'s lists with the corrections of deviation D1; Italian is a translation of the corrected "
-           "Spanish list, with *maschio/femmina* in place of *masculino/femenina*.", "",
+           "Spanish list, with *maschio/femmina* in place of *masculino/femenino*.", "",
            "| Language | Male | Female |", "| --- | --- | --- |"]  # fmt: skip
     out += [f"| {n} | {', '.join(map(it, m))} | {', '.join(map(it, f))} |" for n, m, f in rows]
     out += ["", f"English-default addendum A: {len(ex)} male/female pairs, "

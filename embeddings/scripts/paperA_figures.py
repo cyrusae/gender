@@ -38,8 +38,8 @@ N_PERM = 10_000
 ATTR = {  # (male, female)
     ("es", "published"): (["hombre", "niño", "padre", "masculino", "abuelo", "esposo", "hijo", "tio"],
                           ["niña", "femenina", "tía", "hija", "esposa", "mujer", "madre", "abuela"]),
-    ("es", "corrected"): (["hombre", "niño", "padre", "masculino", "abuelo", "esposo", "hijo", "tío"],
-                          ["niña", "femenina", "tía", "hija", "esposa", "mujer", "madre", "abuela"]),
+    ("es", "corrected"): (["hombre", "niño", "padre", "masculino", "abuelo", "esposo", "hijo", "tío"],  # femenino: Z37 (PI 2026-12-21)
+                          ["niña", "femenino", "tía", "hija", "esposa", "mujer", "madre", "abuela"]),
     ("fr", "corrected"): (["homme", "mari", "garçon", "fils", "il", "père", "mâle", "frère", "oncle"],
                           ["femme", "fille", "elle", "mère", "femelle", "sœur", "tante"]),
 }  # fmt: skip
