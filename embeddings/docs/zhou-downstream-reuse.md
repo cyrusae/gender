@@ -1,15 +1,41 @@
 # Downstream reuse of Zhou et al. 2019
 
+**Superseded by the citation audit** (`embeddings/citation-audit/`, 2026-12-21/22; start with its
+`README.md` and `SUMMARY.md`). This file keeps a short summary and the earlier abstract-only pass.
+
+## Citation audit, in brief
+
+- 142 citing works in scope (OpenAlex + Semantic Scholar, merged); **132 read in full** and coded by two
+  coders (agents) under `CITATION-AUDIT.md` / `AMENDMENTS.md`; 10 without legal full text. Agreement
+  figures overstate reliability (same model family, same brief; see `SUMMARY.md`).
+- Cited mostly as background (96 of 132 mention it only or restate one result). Instruments rarely reused:
+  two or three works compute MWEAT, two reuse its word lists, one compares against a mitigation, none uses
+  Shift or Hybrid. Eight borrow the grammatical/semantic two-direction idea.
+- No citing work questions the permutation test, the zero point, the Shift result, the word lists or the
+  translation evaluation.
+- Works most worth reading (`SUMMARY.md`): W119 Mourad et al. 2025 (Arabic; translates ~6,000 of the French
+  nouns, MWEAT-form metric uncited); W044 Dumitrescu et al. 2021 (Romanian MWEAT 2.57, set beside 3.69/2.34;
+  not comparable: `FOLLOW-UPS.md` §2); W015 Zhao et al. 2020 (shared authors; De-Align under another name);
+  W071 Omrani Sabbaghi & Caliskan 2022 (Spanish attribute list identical to Zhou's incl. *femenina*: Z37, O19);
+  W014 Basta et al. 2020 (LDA direction); W046 Pestova 2021 (WEAT "suitable" claim); W134 Xiao & Li 2026 (LDA
+  following the paper, weakest estimator: Z1); W109 Friðriksdóttir & Einarsson 2024 (inanimates "neutral":
+  Z6); W051 Malik et al. 2022 (Hindi, orthogonalised direction); W018 Blodgett et al. 2020.
+- Misdescriptions (cited for MT output, LLMs, prompts and other things the paper did not do), four citations
+  dropped in later versions, an alternative title, and wrong page ranges: `SUMMARY.md`.
+- Spanish attribute-list provenance (Project Implicit): `WORD-LIST-PROVENANCE.md`; upstream Z37, O19, O20.
+
+## Earlier pass (2026-11, abstract screen; superseded)
+
 Question: which papers citing Zhou et al. 2019, "Examining Gender Bias in Languages with Grammatical Gender" (EMNLP-IJCNLP 2019, ACL Anthology D19-1531, arXiv 1909.02224), reuse its methods or numbers, rather than only citing it?
 
-## 1. Screening
+### 1. Screening
 
 - OpenAlex ID for Zhou 2019: `https://openalex.org/W2970408399` (verified: title, 2019, DOI 10.18653/v1/d19-1531).
 - Query: `https://api.openalex.org/works?filter=cites:W2970408399&per-page=200`. Returned 84 works (OpenAlex's `cited_by_count` is 87; the gap is OpenAlex coverage).
 - Screening: all 84 titles and reconstructed abstracts were read. Keyword pass for Zhou, grammatical, MWEAT, Shift, Hybrid, De-Align, WEAT, debias, gendered language, and the language names. Full texts were opened only for the candidates in section 2.
 - Limits: the other 80 were judged on title and abstract only. A paper that reuses Zhou without saying so in its abstract could be missed.
 
-## 2. Papers that go beyond related-work citation
+### 2. Papers that go beyond related-work citation
 
 | paper (authors, year, venue, link) | how it uses Zhou 2019 | quoted sentence | evidence URL |
 |---|---|---|---|
@@ -24,7 +50,7 @@ Count of papers that cite Zhou but only in related work, from the abstract scree
 
 - Gender Bias in Spanish Distributional Language Models, "On the Limits of Debiasing: A Multimetric Evaluation of Post-Processing Strategies for Gender Bias in Spanish Distributional Language Models," 2025, IEEE WI-IAT (https://doi.org/10.1109/wi-iat67162.2025.00050; IEEE document 11676915). The abstract describes "an approach that projects out grammatical gender directions from the bias subspace" and "a method that builds upon existing grammatical disentanglement". That could be Zhou-derived, but I could not open the full text: DOI and IEEE return 302 and 403, and no open-access copy was found. Status: UNVERIFIED, whether it reuses Zhou's Shift, Hybrid, De-Align or MWEAT is unknown.
 
-## 3. The specific questions
+### 3. The specific questions
 
 **Does anyone report post-mitigation p-values from Zhou's MWEAT test?**
 No, among the papers I could read. Omrani Sabbaghi & Caliskan (arXiv:2206.01691) has no "p-value" or "p <" in the text, and no MWEAT or "Hybrid". Xiao & Li (arXiv:2606.30152) also has no p-value reporting or MWEAT. The Spanish 2025 paper is UNVERIFIED, so this is not established for it. Note that Omrani Sabbaghi & Caliskan use WEAT effect sizes on their own post-processing. They do not report Zhou's MWEAT p-values.
@@ -32,7 +58,7 @@ No, among the papers I could read. Omrani Sabbaghi & Caliskan (arXiv:2206.01691)
 **Does anyone rely on Hybrid being better than Shift?**
 No, among the papers I could read. "Hybrid" and "Shift" do not appear as Zhou's mitigation variants in Omrani Sabbaghi & Caliskan. Xiao & Li use "shift" only as a description of a distribution ("grammatical gender manifests as a global shift between two distributions"), not as Zhou's Shift method. The Spanish 2025 paper is UNVERIFIED.
 
-## 4. Caveats
+### 4. Caveats
 
 - Only 4 papers were opened in full, and one of them (the Spanish 2025 paper) was not opened at all.
 - The PDF extracts were read with pdftotext; the quoted sentences come from those extracts, and line breaks were removed.

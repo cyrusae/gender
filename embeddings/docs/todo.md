@@ -37,13 +37,13 @@ Claude's; prose is the PI's.
 - [ ] Wording rule for all provenance text (`citation-audit/WORD-LIST-PROVENANCE.md`): say the lists
       "match" Project Implicit's; give no motive; don't say anyone copied; a shared intermediate source
       can't be ruled out.
-- [ ] Replace `docs/zhou-downstream-reuse.md` with a short summary of the citation audit (132 works read in
+- [x] (2026-12-22) Replace `docs/zhou-downstream-reuse.md` with a short summary of the citation audit (132 works read in
       full; top-10 list; W044's MWEAT figure; W119's reuse of ~6,000 French nouns), keeping the old
       abstract-screen pass as a short "earlier pass" section. (PI to confirm.)
 - [ ] W044 (Romanian MWEAT 2.57): use the audit's wording: the only outside MWEAT figure, not comparable
       (formula printed differently, per-pair vs total order, unknown pair count, cosine/dot unstated)
       (`citation-audit/FOLLOW-UPS.md` §2).
-- [ ] Open question for the PI: where `citation-audit/` lives publicly (`zhou-embeddings-replication`, or
+- [x] (2026-12-22) Open question for the PI: where `citation-audit/` lives publicly (`zhou-embeddings-replication`, or
       monorepo only; the coding JSONs quote citing works).
 
 ## Paper A: draft text, keep the PI honest
@@ -94,7 +94,7 @@ PI revises. Ask: "check the draft-text list".
         (2.2455 → 1.8153, −19%) are still true as written; consider adding the *tío* + *femenino* values
         (1.9189 → 2.1126, +10%).
       - Wording rule: "matches" Project Implicit; no motive; nobody "copied".
-- [ ] Add to Zotero: Beattie et al. 2023 (W089, "Evaluation Framework for Understanding Sensitive Attribute
+- [x] (2026-12-22) Add to Zotero: Beattie et al. 2023 (W089, "Evaluation Framework for Understanding Sensitive Attribute
       Association Bias in Latent Factor…", ACM TORS, 10.1145/3777548) and Friðriksdóttir & Einarsson 2024 (W109,
       LREC, 10.63317/2qudr7em2fho); cited as "[not in Zotero]" in B9 and B5.
 - [x] **Table 1 corrected Spanish, *femenino*: Original 1.92 → Shift Ori 2.11 (+10%: Shift does not reduce it)**;
@@ -128,6 +128,10 @@ PI revises. Ask: "check the draft-text list".
 - [ ] **PI prose:** Italian MWEAT-0 "occupations feminine-further" is not robust to the attribute list (6 + 6:
       inconclusive, −0.050 [−0.114, 0.016]). Hedge wherever paper B states it; Appendix B should say our Italian
       list is an 8 + 8 translation, not Project Implicit's 6 + 6.
+- [ ] Caliskan has a paper saying WEAT-style tests need at least eight words per set (PI, 2026-12-22; source
+      not yet identified). If found, cite it for keeping our 8 + 8 Italian list primary: Project Implicit's 6 + 6
+      is below that minimum. Find the paper (Zotero / Caliskan's WEAT/ValNorm papers) and where the figure
+      comes from.
 
 ## Paper C
 
