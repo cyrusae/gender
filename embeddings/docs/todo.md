@@ -48,6 +48,9 @@ Claude's; prose is the PI's.
 
 ## Paper A: draft text, keep the PI honest
 
+**Targeted checklist for the PI (2026-12-26):** vault `Gender/Embeddings/Draft-fixes.md` (line refs, current
+wording, suggested fixes, sources) consolidates the PI-prose items below for papers A and B.
+
 Points the audit (`citation-audit/novelty.md`, last section; `commentary.md`) found in the draft's own
 wording. The PI writes the prose; Claude's job is to remind and to check each against the source when the
 PI revises. Ask: "check the draft-text list".
