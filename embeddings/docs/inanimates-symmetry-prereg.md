@@ -113,3 +113,9 @@ The prereg stated no predictions for this analysis.
 - Mitigated spaces (descriptive): **not run** (PI, 2026-12-21: skip). Reasons: the primary test is already
   inconclusive and mitigation shrinks leans and the margin together; Shift/Hybrid exist only for ES/FR; the
   Omrani arm would need new notebook runs dumping the anchors. Reported as a planned analysis not carried out.
+- **Update for the *femenino* list (2026-12-27; deviation D3 of paper A, adopted 2026-12-21).** The Results table
+  above was made with the earlier corrected Spanish list (*tío* + *femenina*). With *tío* + *femenino*, now
+  primary (`results/inanimates_symmetry/results.csv`, regenerated in the 2026-12-21 rerun): Spanish native
+  A = −0.0007 [−0.0088, 0.0071], margin 0.0026, **inconclusive** (unchanged verdict); post hoc bound 34% of Δ
+  (was 31%). French and Italian don't use the Spanish list and are unchanged. *femenina* outputs:
+  `results/femenina_sensitivity/inanimates_symmetry/`.
