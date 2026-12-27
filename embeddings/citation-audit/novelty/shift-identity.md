@@ -77,7 +77,7 @@ Closest first. Every passage below was read in the full text saved under `fullte
 
 ## Not accessible
 
-None. Every work above was open access and was read in the saved copy. Not read, so not used as evidence: Karve, Ungar, Sedoc 2019 (arXiv 1906.05993); Ravfogel et al. 2020 (arXiv 2004.07667); arXiv 2606.07964 ("What Does Debiasing Really Remove?"); Wang et al. 2020 (Double-Hard Debias); Hall Maudslay et al. 2019. These surfaced in searches and were downloaded or noted but only grepped; none showed a derivation of a post-debiasing statistic in the grep, and a full read would be needed before saying so in the paper. Their importance is low to moderate: they are places a referee might look for the same point.
+None. Every work above was open access and was read in the saved copy. **Read in full in the follow-up round (2026-12-26):** Karve, Ungar & Sedoc 2019; Ravfogel et al. 2020; Wang et al. 2020 (Double-Hard Debias); Hall Maudslay et al. 2019 (`novelty/followup/shift-identity.md`); and arXiv 2606.07964, Kresin et al. 2026 (`novelty/followup/centring-pzero.md`). None derives a post-debiasing value for WEAT or MWEAT. Hall Maudslay et al. (§2–2.1, p. 5268) and Ravfogel et al. (§4, p. 7239) state that a debiasing step satisfies its own definition by construction and should be credited; Karve, Wang and Hall Maudslay report WEAT staying significant after some debiasing, so the claim should stay specific to Shift. Summary in `novelty.md`, entry 3.
 
 ## Searches run (query, where, date)
 

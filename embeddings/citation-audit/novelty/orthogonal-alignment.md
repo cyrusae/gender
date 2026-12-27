@@ -67,7 +67,7 @@ Closest first. Every passage below was read in the full text saved under `fullte
 
 ## Not accessible
 
-None. All works above were open access. Not read, so not used as evidence: Smith et al. 2017 ("Offline bilingual word vectors, orthogonal transformations and the inverted softmax"), cited by Lauscher and Glavaš and by Conneau et al. for the orthogonal constraint; Xing et al. 2015; Doval et al. 2018; Jawanpuria et al. 2019. These would add further statements of the premise and nothing on bias as far as the search results show; their importance is low. Other agents' copies of Søgaard et al. 2018, Ruder et al. 2019, Glavaš et al. 2019 and Vulić et al. 2019 in `fulltext/leads/` were not read by this agent.
+None. All works above were open access. **Read in full in the follow-up round (2026-12-26):** Smith et al. 2017; Xing et al. 2015; Doval et al. 2018; Jawanpuria et al. 2019; Søgaard et al. 2018; Artetxe et al. 2018 (ACL, VecMap); Joulin et al. 2018 (`novelty/followup/orthogonal-alignment.md`); Glavaš et al. 2019 and Vulić et al. 2019 in full and the Ruder et al. 2019 survey in part (`novelty/followup/candidate-set.md`). They add statements of the premise (most directly Doval et al., §4.2.2, p. 299, and Ruder et al., p. 605) and nothing on bias. Summary in `novelty.md`, entry 4.
 
 ## Searches run (query, where, date)
 

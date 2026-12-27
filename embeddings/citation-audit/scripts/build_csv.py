@@ -72,6 +72,10 @@ def flags(j, key):
     return "; ".join(dict.fromkeys(vals))
 
 
+ORDER = ["mention", "finding", "metric", "lists", "mitigation", "method", "critique", "false_hit"]
+THIRD_NONBLIND = {"W052": ["mention", "critique"]}
+
+
 def main():
     cand = {r["work_id"]: r for r in rd("raw/merged_candidates.csv")}
     access = {r["work_id"]: r for r in rd("raw/access.csv")}
@@ -87,6 +91,16 @@ def main():
         A, B, P = load("coderA", wid), load("coderB", wid), load("pilot", wid)
         sa = {e["code"] for e in A["codes"]} if A else set()
         sb = {e["code"] for e in B["codes"]} if B else set()
+        # Third read (Cyrus's ruling of 2026-12-26: majority of three where the two coders differ).
+        # coderC = blind third coding; THIRD_NONBLIND = a later reader who had seen both coders' codes.
+        C = load("coderC", wid) if os.path.exists(os.path.join(ROOT, "coding", "coderC", wid + ".json")) else None
+        sc = {e["code"] for e in C["codes"]} if C else (set(THIRD_NONBLIND[wid]) if wid in THIRD_NONBLIND else None)
+        third = (summary(C) if C else ("; ".join(sorted(sc)) + " (non-blind linear read, coding/longread/)" if sc else ""))
+        if A and B:
+            maj = sa if sa == sb else ({c for c in sa | sb | sc if (c in sa) + (c in sb) + (c in sc) >= 2} if sc is not None else None)
+            majority = "; ".join(c for c in ORDER if c in maj) if maj is not None else "unresolved (no third read)"
+        else:
+            majority = ""
         authors = c.get("authors", "")
         selfc = "; ".join(n for n in TARGET_AUTHORS if n in authors.lower())
         if base in SELF_EXTRA:
@@ -110,6 +124,7 @@ def main():
             "coderA_model": runlog.get((wid, "A"), ""), "coderB_model": runlog.get((wid, "B"), ""),
             "codes_coderA": summary(A), "codes_coderB": summary(B),
             "coders_same_code_set": ("yes" if sa == sb else "NO") if A and B else "",
+            "codes_third_read": third, "codes_majority": majority,
             "codes_pilot": summary(P),
             "appendix_b_issues_coderA": flags(A, "appendix_b_issue"), "appendix_b_issues_coderB": flags(B, "appendix_b_issue"),
             "depends_coderA": flags(A, "depends"), "depends_coderB": flags(B, "depends"),

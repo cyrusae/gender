@@ -51,7 +51,7 @@ Closest first. Papers were read in the full text saved under `fulltext/leads/`; 
   - Covers: the general point that a PCA-derived gender direction is fragile and that downstream bias numbers depend on how it is computed.
   - Does not cover: centring; any implementation error. Both describe the centring as subtraction of the defining-set mean.
 
-- **Sibling code for Spanish grammatical gender: `amm533/INLP_Gram`, `src/directions.py` L16 to L24 (repository created 2025-01-08; accompanies Morote Martínez, Consuegra-Ayala, Lloret 2025, "Preserving Grammatical Gender when Debiasing Word Embeddings in Spanish", Procesamiento del Lenguaje Natural 75; the paper itself was not read).**
+- **Sibling code for Spanish grammatical gender: `amm533/INLP_Gram`, `src/directions.py` L16 to L24 (repository created 2025-01-08; accompanies Morote Martínez, Consuegra-Ayala, Lloret 2025, "Preserving Grammatical Gender when Debiasing Word Embeddings in Spanish", Procesamiento del Lenguaje Natural 75; the paper itself was read in the follow-up round of 2026-12-26; see `novelty/followup/centring-pzero.md`).**
   - Passage: `center = ((kv_model[a] + kv_model[b])/2)`
   - Covers: a later `doPCA` for Spanish with the same signature as Zhou et al.'s uses the midpoint.
   - Does not cover: any comment on the Zhou et al. line.
@@ -69,7 +69,7 @@ Closest first. Papers were read in the full text saved under `fulltext/leads/`; 
 
 ## Not accessible
 
-None for the papers above. Not read, so not used as evidence: Morote Martínez et al. 2025 (only its code was read); arXiv 2606.07964, "What Does Debiasing Really Remove? A Geometric Study of PCA-Based Gender Debiasing in Word Embeddings" (downloaded and grepped only; a grep shows the sentence "we assume that the difference vectors are zero-mean centered across pairs", so it is a place where centring in this PCA is discussed and should be read in full before the paper says no one has studied centring choices; importance moderate); the ML Reproducibility Challenge report on Double-Hard Debias (arXiv 2104.06973) and a Carleton College student replication of Bolukbasi et al., both surfaced by search as replications of related code (importance low: the search summaries mention no centring issue, but that is a snippet, not a reading).
+None for the papers above. **Read in full in the follow-up round (2026-12-26)**, `novelty/followup/centring-pzero.md`: Morote Martínez et al. 2025 (paper and code; its `doPCA`, adapted from Zhou et al.'s notebook, uses `(a + b)/2` without comment); arXiv 2606.07964, Kresin et al. 2026 (assumes centring across pairs, does not test it); the reproduction report on Double-Hard Debias, Aekula et al. 2021 (arXiv 2104.06973; no centring issue reported); and the Carleton College replication of Bolukbasi et al., Ellis et al. 2022, whose `PCA.py` comments "Did a centering of the dataset not found in the paper but on their github". "No report of the `a + b/2` form was found" stands. It concerns Bolukbasi et al.'s code, not Zhou et al.'s, and a correct centring step, not the bug. It changes nothing in the draft, which claims only the `a + b/2` line in Zhou et al.'s notebook; it would matter only if a sentence were added saying no one had remarked on centring in this family of code. (An earlier version of this note called it a wording change for the draft; Cyrus pointed out on 2026-12-26 that it is not.) Repository code was read, not run. Summary in `novelty.md`, entry 5.
 
 ## Searches run (query, where, date)
 

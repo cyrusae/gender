@@ -64,9 +64,9 @@ Works read that contain nothing on the permutation test: Zhang, Sneyd & Stevenso
 
 ## Not accessible
 
-- Caliskan, Bryson & Narayanan 2017 (Science): not opened in this run. The strict-inequality form of the WEAT p-value is quoted here only as later papers print it (Schröder et al., Dobrzeniecka & Urbaniak). It matters little for B1, which concerns the released code, but any sentence about what the original WEAT definition says should be checked against the Science paper.
-- A search hit titled "Permuting Labels, Changing the Statistic: Floating-point counterexamples for exact enumeration" (alphaXiv link of non-standard form) could not be opened or verified; no claim rests on it. If it exists it would bear on part (d).
-- Textbook treatments (Lehmann & Romano 2005; Pesarin & Salmaso 2010; Good 2004) were not opened. They are the likely place for a general statement that a permutation statistic which is a function of an invariant is degenerate. Importance: moderate, for anyone wanting a statistics-textbook citation for part (b); nothing suggests they discuss this statistic.
+- Caliskan, Bryson & Narayanan 2017 (Science): **read in the follow-up round (2026-12-26)**, arXiv v4 in full (`novelty/followup/centring-pzero.md`). The p-value is defined one-sided with a strict `>` over all partitions (arXiv p. 9), although the prose says "(or greater)". The strict comparison therefore belongs to the WEAT definition and not to Zhou et al.'s code alone.
+- "Permuting Labels, Changing the Statistic: Floating-point counterexamples for exact enumeration": **found and read in the follow-up round (2026-12-26)**. AI-generated, not peer reviewed, and about a different mechanism; not to be cited. No claim rests on it.
+- Textbook treatments (Lehmann & Romano 2005; Pesarin & Salmaso 2010; Good 2004): **not available** (checked 2026-12-26: no legal open copies; not a to-do item). They are the likely place for a general statement that a permutation statistic which is a function of an invariant is degenerate. An open review article by Pesarin & Salmaso, read in part, supports the ≥ convention (p. 488) and not the bound. Added from the follow-up round: Prokosch 2023 (thesis, p. 13) says Zhou et al.'s approach "leads to another interpretation of the p-values" because of gender imbalance in the partitions and uses bootstrapping instead; it does not say p = 0 is guaranteed (`novelty/followup/zero-point-nlp.md`).
 
 ## Searches run (query, where, date)
 

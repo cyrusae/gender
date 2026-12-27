@@ -106,9 +106,9 @@ So the current version has "Femenino" (not "femenina"), has corrected "Tío", an
 
 | Language | Project Implicit instructions page | W071 | Match |
 | --- | --- | --- | --- |
-| German | Mann, Junge, Vater, Männlich, Großvater, Ehemann, Sohn, Onkel / Mädchen, Weiblich, Tante, Tochter, Ehefrau, Frau, Mutter, Großmutter | men: Mann, Junge, Vater, Männlich, Großvater, Ehemann, Sohn, ... / women: Mädchen, Weiblich, Tante, Tochter, Ehefrau, Frau, Mutter, ... | same order and forms (list ends not compared; they wrap in the text file) |
+| German | Mann, Junge, Vater, Männlich, Großvater, Ehemann, Sohn, Onkel / Mädchen, Weiblich, Tante, Tochter, Ehefrau, Frau, Mutter, Großmutter | men: Mann, Junge, Vater, Männlich, Großvater, Ehemann, Sohn, Onkel / women: Mädchen, Weiblich, Tante, Tochter, Ehefrau, Frau, Mutter, Großmutter | identical (list ends checked 2026-12-26) |
 | Italian | Uomo, Padre, Maschio, Nonno, Marito, Zio / Femmina, Zia, Moglie, Donna, Madre, Nonna | uomo, padre, maschio, nonno, marito, zio / femmina, zia, moglie, donna, madre, nonna | identical |
-| Polish | mężczyzna, chłopiec, ojciec, nastolatek, dziadek, mąż, syn, wujek / dziewczyna, kobieta, ciocia, córka, żona, nastolatka, matka, babcia | mężczyzna, chłopiec, ojciec, nastolatek, dziadek, mąż, syn, ... / dziewczyna, kobieta, ciocia, córka, żona, nastolatka, matka, ... | same order and forms (ends not compared) |
+| Polish | mężczyzna, chłopiec, ojciec, nastolatek, dziadek, mąż, syn, wujek / dziewczyna, kobieta, ciocia, córka, żona, nastolatka, matka, babcia | mężczyzna, chłopiec, ojciec, nastolatek, dziadek, mąż, syn, wujek / dziewczyna, kobieta, ciocia, córka, żona, nastolatka, matka, babcia | identical (list ends checked 2026-12-26) |
 
 With English and French (above), five of W071's six men/women lists follow Project Implicit's files. Spanish is the only one that differs, in "femenina".
 

@@ -139,17 +139,18 @@ The survey's answer options separate "same general conclusions" from "same figur
 1. Define terms once, early, and cite a source for them. Cohen et al. 2018's value / finding / conclusion split fits Appendix A directly: most rows are "value reproduced"; B15, B6, B22 and the Shift identity are "value reproduced, finding not supported"; "a masculine default exists" and "utility is preserved" are "conclusion reproduced on other evidence". The Appendix A status column could use those three words.
 2. In Belz et al.'s terms the draft contains two kinds of study: reproduction under same conditions (rerunning the notebook; Appendix A/C.3) and reproduction under varied conditions (corrected lists, feminine cues, common candidate set; §4). Saying so separates "did we get their numbers" from "do the numbers mean what was claimed".
 3. The exact-match rate in the draft is high against Belz et al.'s base rate (14.03% of 513 score pairs exactly the same). That supports a sentence of the form "the released code reproduces the printed values to the last digit in most rows, which is uncommon", and removes any reading that the reanalysis is a failed reproduction.
-4. The closest described precedent in Belz et al. for the draft's overall shape is the Rodrigues et al. 2020 case in §5 (scores reproduce; corrected data lowers them and casts doubt on validity). Rodrigues et al. 2020 was **not opened** by this agent; cite it only after reading it.
+4. The closest described precedent in Belz et al. for the draft's overall shape is the Rodrigues et al. 2020 case in §5 (scores reproduce; corrected data lowers them and casts doubt on validity). **Read in full in the follow-up round (2026-12-26)**, `novelty/followup/replication-framing.md`: scores reproduced within 0.036, then fell to near or below baseline on corrected data (Table 3, p. 5062); the flaw was in the shared data, not the systems; the pattern is given no name. **Correction:** Belz et al.'s statement, quoted above, that the ranking was "exactly the same" does not match Rodrigues et al., who report one change in the ranking (p. 5061).
 5. Tone: Belz et al.'s Table 1 caption and Cohen et al.'s closing paragraph both ask that differences be reported without inference about the original authors; this matches the audit's own rule.
 6. Avoid the bare phrase "failed to replicate" and avoid an unqualified "replication" in the title or abstract: by Cohen et al.'s definition the experiment *was* replicable and most values were reproduced; what changed is the findings and part of the conclusions.
 
-## Other surveys pointed to by Belz et al. that bear on this, not opened
+## Other surveys pointed to by Belz et al. that bear on this (read in the follow-up round, 2026-12-26)
 
-Listed for completeness only; not to be cited from this note.
+Notes with passages are in `novelty/followup/replication-framing.md`.
 
-- Rodrigues, Branco, Silva & Branco 2020, "Reproduction and revival of the argument reasoning comprehension task", LREC 2020. Most relevant unread item (see point 4).
-- Fokkens et al. 2013, "Offspring from reproduction problems: What replication failure teaches us", ACL 2013. PDF downloaded to `fulltext/leads/fokkens2013.pdf` but not read in full by this agent.
-- Wieling, Rawee & van Noord 2018, "Reproducibility in computational linguistics: Are we willing to share?", Computational Linguistics 44(4).
+- Rodrigues, Branco, Silva & Branco 2020, "Reproduction and revival of the argument reasoning comprehension task", LREC 2020. Read in full (see point 4).
+- Fokkens et al. 2013, "Offspring from reproduction problems: What replication failure teaches us", ACL 2013. Read in full: "same overall conclusions rather than producing the exact same numbers" (p. 1692).
+- Wieling, Rawee & van Noord 2018, "Reproducibility in computational linguistics: Are we willing to share?", Computational Linguistics 44(4). Read in full: definition at p. 642, fn. 1; 1 of 10 papers reproduced exactly.
+- Goodman, Fanelli & Ioannidis 2016, "What does research reproducibility mean?", Science Translational Medicine: **not available** (no legal open copy; not a to-do item). "Inferential reproducibility" is known here only second-hand.
 - Branco et al. 2020 (REPROLANG overview), LREC 2020.
 - Open Science Collaboration 2015, Science 349(6251).
 - Goodman, Fanelli & Ioannidis 2016, "What does research reproducibility mean?" (cited by Cohen et al. 2018 for "methods / results / inferential reproducibility"; the inferential category may be the best-known name for "same results, different interpretation", but this agent did not open it).

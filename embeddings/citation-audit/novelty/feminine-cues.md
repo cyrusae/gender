@@ -79,7 +79,7 @@ Closest first. None of these states the finding. Items 1 and 2 are the target pa
 
 None. Every work used was open access.
 
-Not opened, so not used: Savoldi et al. 2021 (TACL; PDF downloaded, grep only), Zhao et al. 2020 (citing work W015; grep only: it cites Zhou et al. at five places, none about the word-pair test; it says "We use paired occupations in each language, reducing the influence of grammatical gender").
+**Read in full in the follow-up round (2026-12-26)**, `novelty/followup/word-lists-cues.md`: Savoldi et al. 2021 (TACL) and Zhao et al. 2020 (citing work W015). Neither says anything about cue words or how the word-pair test was run. Zhao et al. cite Zhou et al. at six places (this note said five before), none about the word-pair test; it says "We use paired occupations in each language, reducing the influence of grammatical gender".
 
 ## Searches run (query, where, date)
 

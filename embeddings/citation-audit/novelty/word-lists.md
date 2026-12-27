@@ -51,7 +51,7 @@ Closest first. No work found reports a defect in Zhou et al.'s released lists.
 - **Dobrzeniecka & Urbaniak, 2024, Computational Linguistics 50(2), 563–617.**
   - §1, p. 564: "Ethayarajh, Duvenaud, and Hirst (2019) draw attention to potential problems with the Word Embedding Association Test (WEAT) in degenerate cases, emphasizing its sensitivity to word frequency and list selection."
   - §6, p. 593: "The word list sizes and sample sizes used in the studies are usually small. Posterior density intervals are fairly wide."
-  - §5.3, pp. 589–590, reporting Husse & Spitz 2022 (not opened here): "minor design and implementation choices or errors have a substantial and often significant impact on the derived bias scores."
+  - §5.3, pp. 589–590, reporting Husse & Spitz 2022 (read in the follow-up round, 2026-12-26; see below): "minor design and implementation choices or errors have a substantial and often significant impact on the derived bias scores."
   - Covers: short lists give wide uncertainty. Does not cover list errors or Zhou et al.
 
 - **Citing works of Zhou et al. (from `fulltext/W*.txt`; read only around the passages found by grep, so no claim is made about the rest of each).**
@@ -66,11 +66,11 @@ Closest first. No work found reports a defect in Zhou et al.'s released lists.
 
 ## Not accessible
 
-- Husse & Spitz 2022 ("Mind ...", Findings of ACL, per Dobrzeniecka & Urbaniak's reference list): not opened in this run; known here only through the sentence quoted above. It is described as showing that implementation "errors" change SEAT-type scores, which is the closest described match to "list errors move results". Worth reading before the draft is final; moderate importance.
-- Spliethöver & Wachsmuth 2021 (Bias Silhouette Analysis, sensitivity of WEAT, ECT and RNSB to word-list subsets): not opened; known only through Dobrzeniecka & Urbaniak's description. Moderate importance for the "how large" question.
-- Lauscher & Glavaš 2019 (translated WEAT lists, XWEAT): not opened. Relevant to B21 as the standard source of translated Spanish/French WEAT lists against which Zhou et al.'s lists could be compared. Low to moderate importance.
-- Antoniak & Mimno's supplementary JSON of 178 seed sets: not checked for Zhou et al.'s lists. Low importance (the paper does not cite Zhou et al.).
-- None of these was attempted, so their access status is unknown; they are listed as not opened, not as paywalled. Every work actually used for this finding was read from an open copy, so there is nothing here the user needs to obtain.
+- Husse & Spitz 2022, "Mind Your Bias: A Critical Review of Bias Detection Methods for Contextual Language Models", Findings of EMNLP 2022 (not Findings of ACL, as this note said before): **read in full in the follow-up round (2026-12-26)**, `novelty/followup/word-lists-cues.md`. A code error, not a list error, moved ELMo gender scores from −0.38 to 1.38 (§5, p. 4219); repairing two word sets changed little (p. 4225). Quote its abstract ("decisions (or errors)"), not Dobrzeniecka & Urbaniak's paraphrase.
+- Spliethöver & Wachsmuth 2021 (Bias Silhouette Analysis, IJCAI): **read in full in the follow-up round (2026-12-26)**. Very short lists vary most (§4.2, p. 556); WEAT's gender words score 0.95 of 1 for robustness on GloVe (Table 1, p. 557), which is evidence against large swings from list choice in that setting.
+- Lauscher & Glavaš 2019 (translated WEAT lists, XWEAT): **paper read in full and repository lists compared in the follow-up round (2026-12-26)**. No French. 12 of Zhou et al.'s 16 Spanish words appear, in another order; *tio*, *femenina*, *esposo*, *esposa* do not; XWEAT has *tío*, and *masculino*/*hembra* for male/female. Relevant to B21 (a translated Spanish version of the WEAT lists was public by April 2019) and a caution for B20 (its own pair mismatches in form).
+- Antoniak & Mimno's supplementary JSON of 178 seed sets: **checked by script in the follow-up round (2026-12-26)**. Nothing from Zhou et al., no Spanish or French gender list; 18 seed sets contain repeated words.
+- All four were open access and are now read or checked; nothing here needs obtaining.
 
 ## Searches run (query, where, date)
 

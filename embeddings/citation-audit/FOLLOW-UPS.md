@@ -40,7 +40,7 @@ What the paper states about the setup:
 
 Whether 2.57 is comparable with 3.69 and 2.34: not established, for four reasons.
 
-1. **The printed formula differs from Zhou et al.'s by one bar.** Zhou et al. print bw = ||s(wm, A, B)| − |s(wf, A, B)||. LiRo prints no absolute value on the second term. This may be a typesetting slip; the text alone cannot tell.
+1. **The printed formula differs from Zhou et al.'s by one bar.** Zhou et al. print bw = ||s(wm, A, B)| − |s(wf, A, B)||. LiRo prints no absolute value on the second term. This may be a typesetting slip; the text alone cannot tell. (Checked on the rendered PDF page on 2026-12-26, after a similar report about another paper turned out to be a text-extraction artefact: the bar is missing in print here.)
 2. **Order of summing.** LiRo describes computing bw per pair and summing. The draft's reading of Zhou et al.'s released code is that Table 1's statistic takes the masculine and feminine totals first and then the absolute difference, S = ||T_m| − |T_f|| (draft section 2.1). The two are different statistics: they agree only when every masculine score has the same sign, every feminine score has the same sign, and every pair's difference points the same way; otherwise either can be the larger.
 3. **A sum scales with the number of pairs.** The paper does not give the number of occupation pairs or attribute words. (Zhou et al.'s released Spanish and French occupation files are themselves of different sizes, so the same caution applies to comparing 3.69 with 2.34.)
 4. **Not stated:** whether s uses cosine or dot product, and whether vectors are normalised.
