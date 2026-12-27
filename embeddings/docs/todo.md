@@ -137,10 +137,13 @@ PI revises. Ask: "check the draft-text list".
 - [ ] **PI prose:** Italian MWEAT-0 "occupations feminine-further" is not robust to the attribute list (6 + 6:
       inconclusive, −0.050 [−0.114, 0.016]). Hedge wherever paper B states it; Appendix B should say our Italian
       list is an 8 + 8 translation, not Project Implicit's 6 + 6.
-- [ ] Caliskan has a paper saying WEAT-style tests need at least eight words per set (PI, 2026-12-22; source
-      not yet identified). If found, cite it for keeping our 8 + 8 Italian list primary: Project Implicit's 6 + 6
-      is below that minimum. Find the paper (Zotero / Caliskan's WEAT/ValNorm papers) and where the figure
-      comes from.
+- [x] Caliskan has a paper saying WEAT-style tests need at least eight words per set (PI, 2026-12-22).
+      Found (2026-12-26): Toney & Caliskan 2021 (ValNorm, §4.1) and Omrani Sabbaghi & Caliskan 2022 (§4, p. near
+      eqs. 6–7) say almost verbatim "Following WEAT, each word set contains at least 8 words to satisfy concept
+      representation significance", pointing to Ethayarajh et al. 2019 for the limitations. No direct source:
+      Ethayarajh et al. state no eight-word rule, and Caliskan et al. 2017's main text has none (grepped the full
+      texts in ../related-work-machine). Most likely an in-house rule taken from WEAT's stimuli sizes. Note: Omrani's
+      printed 6 + 6 Italian list (O20) falls below their own stated minimum.
 
 ## Paper C
 
