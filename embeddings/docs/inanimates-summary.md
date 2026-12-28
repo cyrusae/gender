@@ -32,8 +32,18 @@ The two mitigations each go after one of these and leave the other:
 | **Omrani's erasure** | much reduced (raw gap ES −72%, FR −95%; IT β_G −60 to −71%), not fully removed | untouched in raw size; survives in Italian |
 
 So "debiasing" means different things in the two papers: Zhou removes stereotype and keeps
-grammar, Omrani removes (most of) grammar and keeps stereotype. Neither paper measured the half it wasn't
-aiming at.
+grammar, Omrani removes (most of) grammar and keeps stereotype. Zhou et al. never measured objects' grammatical
+gender after mitigation (b_w is defined and never reported, Z6). Omrani Sabbaghi & Caliskan *do* measure
+social gender after removal, three ways, so don't say they skipped it; what they lack is an across-noun measure
+of objects' stereotyped gender, and any test of grammatical gender as something to keep. (Corrected 2026-12-28
+after the library-reading digest, point 5: the earlier wording, "neither paper measured the half it wasn't
+aiming at", fails for Omrani as worded.)
+
+**Narrow the novelty claim too** (digest point 6): Morote Martínez et al. 2025 (Spanish), Malik et al. 2022
+(Hindi, 18 inanimates) and Zmigrod et al. 2019 (person nouns) scored grammar after debiasing, and Gonen et al.
+2019 showed Bolukbasi-style debiasing leaving most grammatical clustering of Italian inanimates (pairwise
+similarity survived; lean on the gender direction went to zero). What none did: test agreement after debiasing
+word vectors, or on inanimate nouns.
 
 And **masculine and feminine objects sit about equally far from neutral** as far as we can tell: no
 asymmetry in any language, though the data can only rule out one bigger than about a third of the
