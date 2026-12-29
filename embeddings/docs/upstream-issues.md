@@ -126,6 +126,65 @@ stay provisional. Glosses are given for every non-English word; X4's judgments a
 | X12 | **Significance mark inconsistent with the code:** XWEAT's p-value is one-sided (share of re-splits with a *larger* statistic), so a negative effect can't come out significant; Table 5 nevertheless marks TR T7 = −0.88 significant. Our repro p for TR T7 ranges 0.69–0.99. Possibly a two-sided reading in the table; not stated. | Low–Medium | verified (run + code) | `summary.csv`; `weat.py` `weat_p_value_precomputed_sims` |
 | X13 | **RU T8 and TR T8 don't reproduce** under cosine or Euclidean: RU repro −0.13 to 0.08 (Euclidean −0.07 to 0.13) vs paper 0.37; TR 0.87–1.26 (Euclidean 0.88–1.28) vs 1.72. All other cells reproduce. Cause unknown (candidates: a different Russian/Turkish dictionary version than the committed pickles, or different vector files). | Low–Medium | verified (run) | `summary.csv`, `euclidean/summary.csv` |
 
+## Zhao et al. 2020, multilingual embeddings (MSR-LIT/MultilingualBias; stage 1: Tables 1, 3, 12, 13)
+
+Reproduction audit, cloud session 2026-12-28/29: paper vs the notebook's saved output vs a rerun of the
+released code; a fresh agent re-checked every issue. Labelled ZA here (Z is Zhou et al.); the audit
+report labels the same issues Z1–Z13. Scripts named under "evidence" are in the private artifact
+"Zhao 2020 reproduction audit", not in this repo. The biography classifier was not audited.
+
+| # | issue | severity | status | evidence |
+|---|---|---|---|---|
+| ZA1 | The English column of Table 1 comes from differently produced vectors; with the same recipe as the other columns, aligning to English lowers the score | High | verified (rerun) | `extras.py` block I |
+| ZA2 | Independent-samples t-test on the same word pairs before and after alignment | Medium | verified | `score.py` |
+| ZA3 | Table 3's stars for "ENDEB aligned to X" test against original English, not ENDEB | Medium | verified | `score.py` |
+| ZA4 | Eq. 1 as printed is not what the code computes | Medium | verified | `extras.py` block A |
+| ZA5 | Alignment cannot be reproduced exactly from the paper: learning rate unstated, no seed, aligned files unreleased | Medium | verified | `extras.py` block F |
+| ZA6 | French seed word misspelt (*pére* for *père*, "father"); corrected, the French diagonal falls from 0.0940 to 0.0872 | Medium | verified | `extras.py` block D |
+| ZA7 | Turkish seed pairs include pairs with no gender contrast and English words | Medium | from the lists + MUSE dictionary; effect computed in the re-check | `list_checks.py` |
+| ZA8 | Figure 1 plots English words in the Spanish vectors; the caption calls them occupations in ES | Medium | verified (re-check reproduced panel a) | notebook cells 81–84; `recheck/` |
+| ZA9 | "257 pairs" and "10 seed pairs" per language: 251 / 227 / 239 pairs are scored outside English, and every seed file has 9 pairs | Low (tested) | verified | `list_audit.py`, `extras.py` B, H |
+| ZA10 | Untranslated and cross-language entries in the occupation lists | Low (effect not tested) | automatic checks only | `list_checks.py` |
+| ZA11 | Notebook does not run top to bottom (German cell 58; folder name; hard-coded paths; unreleased loader) | Low | verified (static check) | `extras.py` block G |
+| ZA12 | ENDEB recipe not stated | Low | verified | `make_endeb.py` |
+| ZA13 | The cross-language ranking depends on the share of pairs that are one word used twice | Medium | verified | `extras.py` block C |
+
+## Toney & Caliskan 2021, ValNorm (`ValNorm` repo, commit 541551e)
+
+Reproduction audit, cloud session 2026-12-29. Reproduced: the English correlations (0.82–0.88), German in
+Table 5, the historical-embeddings figure, the inter-list correlations. Not reproduced from the released
+lists and public vectors: Polish, Spanish, Portuguese in Table 5 (V1). Chinese and Turkish can't be
+rebuilt (ratings not released). No High issue. Overlaps O9 and O16 above (the same word lists reused
+by Omrani Sabbaghi & Caliskan). Scripts are in the private artifact "ValNorm 2021 reproduction audit".
+
+| # | issue | severity | status | evidence |
+|---|---|---|---|---|
+| V1 | **Three of Table 5's non-English correlations do not come out of the released lists and public vectors:** Polish 0.742 vs 0.79, Spanish 0.803 vs 0.83, Portuguese 0.825 vs 0.85. Readings tested without closing the gap: which duplicate row is kept, repeated attribute words removed, accented attribute words failing lookup, vocabulary cut-offs, English instead of own-language ratings. The claim that the correlation is high in each language survives. | Medium | discrepancy | `results/table5.csv`, `results/table5_variants.csv`, `results/n_explore.txt`; `scripts/table5.py` |
+| V2 | **`ValNorm.py` gives different answers on each run when the two attribute lists differ in length.** It shuffles both without a seed and keeps the first "25 minus the difference" words of each. The printed lists differ in length for Chinese (16/25), Portuguese (25/31), Spanish (22/25) and Turkish (25/23), and for German after lookup (25/24). Over 5,000 seeds the Portuguese score runs 0.67 to 0.87 (middle 98%: 0.73 to 0.85) and the Spanish 0.76 to 0.83, wider than most gaps between languages in Table 5. The rule equalises the lists only when the longer one has at least 25 words found, and it cuts Portuguese to 19 and 19 although only the unpleasant list is too long. The p-values are not repeatable either (unseeded shuffles). Whether the paper's non-English runs used this code path is unknown, since that code was not released. | Medium | error in the code; effect on the paper unknown | `ValNorm.py` lines 112–118; `scripts/vn.py`; `results/table5.csv` |
+| V3 | **The p-value sentence does not support what it says.** The paper reads a rank correlation above 0.99 between p-values and effect sizes as "indicating statistically significant results". Both are computed from the same mean difference, so the correlation follows by construction (rerun with the authors' function: −0.9999). By the paper's own threshold (p ≤ 0.05 or ≥ 0.95), about 127 of 399 Bellezza words are not significant (126 in the re-check; the count varies by one or two with the random shuffles). | Medium | error of inference | `scripts/pvalues.py`, `results/upstream_bellezza_cc_en.csv` |
+| V4 | **Materials needed for several numbers were not released:** Chinese and Turkish ratings (both files hold a word and its translation only), the non-English gender–science lists, and all code except the English scorer. Table 2's Chinese/Turkish cells, Table 5's Chinese/Turkish rows, Table 4's 0.45 and Figures 1 and 3 can't be rebuilt. | Medium | gap in the release | `results/lex_checks.txt` |
+| V5 | The p-value the paper defines (share of permutations) is not what the code computes (a normal curve fitted to 10,000 random shuffles). The same substitution in the original WEAT code has been noted by others (May et al. 2019; seen as a search summary only). | Low | text and code differ; a common choice | `ValNorm.py` lines 28–33, 88 |
+| V6 | Printed word lists: repeated words (German *glücklich*, "happy/lucky", twice; *Gefängnis*, "prison", and *das Gefängnis*, "the prison"; Portuguese unpleasant list has 31 entries, six of them repeats; Turkish *cennet* twice); three Turkish words printed as one entry; English words in the Spanish instrument list (*fiddle*, *flute*); lists shorter than the stated 25 (Chinese pleasant 16, Spanish pleasant 22, Spanish weapons 21, Turkish unpleasant 23). The target lists for Table 4 also contain repeats (for example Polish *skrzypce* twice, Chinese 监狱 twice). Tested: removing repeated attribute words moves a score by less than 0.01. Translation quality was not judged. | Low | list errors | `results/stimuli.json`, `results/table5_variants.csv` |
+| V7 | Counts in the text differ from the files: ANEW "1,034" and "1,035" vs 1,029 rows; "143 common words" vs 249; Table 5's English row uses the 381-word subset while the German and Polish counts fit only the full 399-word list; Table 5's Chinese and Turkish counts (269, 379) are not obtained from the released files (270, 385). The released ANEW file lacks five words that the Spanish and Portuguese versions carry (*false, wish, wit, woman, wonder*); with *woman* present the three-list overlap would be 382, not 381. | Low | inconsistency | `results/lex_checks.txt`, `results/n_explore.txt` |
+| V8 | Code hygiene: unused `wordDimension = 200`; `pleasant = random.shuffle(...)` assigns `None`; the README names a function the script doesn't define; no loader, so the vocabulary size used is unstated; no licence file. | Low | hygiene | `ValNorm.py`, `README.md` |
+
+## Caliskan, Bryson & Narayanan 2017, WEAT (Harvard Dataverse doi:10.7910/DVN/DX4VWP, version 2)
+
+Reproduction audit, cloud session 2026-12-29. **Everything testable reproduces**: all ten effect sizes of
+Table 1 (GloVe; the authors' Java run unmodified, and an independent recomputation), all ten of Table S1
+(word2vec; one printed −.08 computes to −0.090), both WEFAT correlations (0.90, 0.84) and the
+cross-embedding correlations (0.88 / 0.86). Only Low issues. Table 1 had been reproduced independently
+before (Lowe's `cbn` package; May et al. 2019 for three tests), and May et al. had noted C1.
+Scripts are in the private artifact "WEAT 2017 reproduction audit".
+
+| # | issue | severity | status | evidence |
+|---|---|---|---|---|
+| C1 | **The p-value is defined as a permutation probability but computed as a normal approximation.** The released code fits a normal curve to 100,000 random re-partitions (`distribution = "normal"`); an "empirical" option exists but is switched off. Exact or sampled permutation p-values are smaller in all ten GloVe tests, so no conclusion changes. With 8 words per group the smallest possible exact p is 1/12,870 ≈ 7.8e-5. | Low | text and code differ; no effect on conclusions | `results/weat_glove.csv`; `Utils.java` |
+| C2 | **Bookkeeping in Table S1 (word2vec).** (a) Row 4's 1.24 is obtained with the 16-names-per-group lists, row 5's 0.72 with the 18-names lists, but the table prints 18×2 for both; with 18 names row 4 would be 1.31. (b) Row 2 prints 25×2, but word2vec has no lower-case *axe*, so the lookup gives 25 and 24; the value is 1.63 either way, and the released program stops with an error on unequal sets. (c) Row 10 computes to −0.090 and is printed −.08. (d) The attribute labels of rows 4 and 5 are shifted relative to Table 1. (e) Row 5's p of 0.015 is printed as 10⁻², which is not rounded up. | Low | slips in a supplement table | `results/weat_w2v.csv`, `results/w2v_test2_variants.txt` |
+| C3 | **"Eliminate the 20% of vectors that are least name-like"**: the data file has 60 names and the supplement prints 50, which are exactly the 60 minus the 10 least name-like (17%). Removing 12 would give 0.834 where the paper has 0.84. | Low | text and data differ | `scripts/wefat_corr.py` |
+| C4 | **Unstated or unreleased details.** The effect size uses the n−1 standard deviation (with n the ten values would be 0.01 to 0.06 higher); shuffles are unseeded, so p-values move in the second digit between runs; the archive lacks the list of names to test, the name-filter and correlation code, and the text version of word2vec the program reads. The names program matches census rows by substring, so *Chris* takes *Christian*'s row; with its own row the correlation is 0.8400 instead of 0.8392. | Low | gaps in the release | `results/weat_glove.csv` |
+| C5 | **The rule for dropping names is a frequency cut-off that is not stated.** The supplement says African American names were excluded for being too infrequent "to occur in" the GloVe corpus. Of the 18 excluded, 12 do have GloVe vectors, all rare (frequency rank 407,000 to 2,168,000 of 2.2 million; the kept names rank 324,000 or better). Using every listed name that has a vector gives slightly larger effects: test 3 1.42 (paper 1.41), test 4 1.56 (1.50), test 5 1.36 (1.28). | Low | wording; a reasonable choice, cut-off unstated | `results/name_deletions.txt` |
+
 ## Results of checks
 
 - **O1 + O4 (held-out nouns), Spanish, 14 iterations** (`results/gg_heldout_es/scores_iter14.json`;

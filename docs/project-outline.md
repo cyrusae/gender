@@ -390,6 +390,19 @@ second Claude session that read along and flagged problems.*
   also loses more rare and many-token words on the known-check (21% vs ≤ 11%).
 - Waiting on the PI: stage A on Gemma-12B-it and Qwen3-8B/14B (~$1 each).
 
+## 22. Reproduction audits of three embedding-bias papers (Dec 28–29; cloud session)
+
+- Reran the released code or data for Zhao et al. 2020 (word-embedding tables only), ValNorm (Toney &
+  Caliskan 2021) and the original WEAT paper (Caliskan, Bryson & Narayanan 2017), comparing each
+  number in the paper with a rerun; every issue was re-checked by a fresh agent.
+- **Zhao 2020:** one High issue (the English-target column of Table 1 uses differently produced
+  vectors; with one recipe throughout, aligning to English lowers the score), eight Medium, four Low.
+- **ValNorm:** English results and German reproduce; Polish, Spanish and Portuguese in Table 5 do
+  not come out of the released lists; four Medium, four Low.
+- **WEAT 2017:** everything testable reproduces; five Low issues.
+- Issue tables: `embeddings/docs/upstream-issues.md` (ZA, V, C rows). Reports, scripts and result
+  tables are in three private artifacts; nothing was contacted or posted.
+
 ## Where things stand (Nov 7)
 
 - **Phase 1 is closed; experiments paused** (PI usage budget). No pods running.
