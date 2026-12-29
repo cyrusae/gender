@@ -1,5 +1,7 @@
 # Label audit + ending-exception test, Spanish (exploratory, 2026-11-08)
 
+*Corrected 2026-12-28 (raised by another Claude session): the categories partition list entries (word, list), not distinct words, so a word in both lists was counted twice; "listed under both genders" now gives entries and, in brackets, distinct words.*
+
 `embeddings/scripts/label_audit.py`. Gold = our Wiktionary lexicon (`data/lexicon/es_nouns.csv`).
 `word_labels.csv` has every distinct word with its category; `summary.json` the numbers.
 
@@ -7,11 +9,12 @@
 
 | | Omrani Sabbaghi & Caliskan 2022 | Zhou et al. 2019 |
 |---|---|---|
-| distinct words | 10,056 | 12,233 |
+| list entries (masculine + feminine lines) | 10,056 | 12,233 |
+| distinct words | 10,008 | 11,803 |
 | agree with Wiktionary | 5,709 | 6,244 |
 | disagree | **14 (0.2%)** | **56 (0.9%)** |
 | two genders in Wiktionary (*orden*, *capital*…) | 96 | 185 |
-| listed under both genders | 96 | **860** |
+| listed under both genders: entries (distinct words) | 96 (48) | **860 (430)** |
 | not a noun lemma in Wiktionary | 4,141 (**3,021 plurals**; rest adjectives/participles: *heridos, interesado, contrario*) | 4,888 (adjectives/determiners *próximo, mismo, nuevo, otro*; abbreviations *pib, fbi, iva*; numerals; tokens with quotes *«control»*) |
 | animate among the agreeing nouns | 508 (9%) | 587 (9%) |
 
