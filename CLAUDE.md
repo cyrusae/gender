@@ -45,7 +45,7 @@ uv run gbleed classics                # Wiktionary-check data/stimuli/classics_s
 uv run gbleed sample-phase0 --out data/stimuli/phase0_vN.csv
 uv run gbleed phase0 MODEL [MODEL...] --stimuli data/stimuli/phase0_vN.csv
 uv run gbleed phase0-compare [--by freq_bin|set|de_suffix|es_exception]
-uv run gbleed trace [supplement|draft]   # check the write-ups' numbers against result files
+uv run gbleed trace [supplement|draft|facts]   # check the write-ups' numbers against result files
 ```
 
 - Model runs and downloads take minutes: run them in the background, writing to a log.

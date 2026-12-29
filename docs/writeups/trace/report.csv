@@ -421,3 +421,167 @@ draft,642,18,18,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::a
 draft,642,34,34,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::es_on_ru
 draft,642,28,28,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::de_on_ru
 draft,642,one-way,one-way,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::reading
+facts,36,28,28,match,results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender
+facts,36,35,35,match,results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::inner_layers
+facts,36,26,26,match,results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender
+facts,36,39,39,match,results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::inner_layers
+facts,37,3,3,match,results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender
+facts,37,35,35,match,results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::inner_layers
+facts,37,0,0,match,results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender else 0
+facts,37,39,39,match,results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::inner_layers
+facts,39,18,18,match,results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::primary_verdict_layers_noen::gender
+facts,39,35,35,match,results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::inner_layers
+facts,39,22,22,match,results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::primary_verdict_layers_noen::gender
+facts,39,39,39,match,results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::inner_layers
+facts,41,29,29,match,results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::dom_regular_rank2::primary_verdict_layers::gender
+facts,41,35,35,match,results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::dom_regular_rank2::inner_layers
+facts,41,29,29,match,results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::dom_regular_rank2::primary_verdict_layers::gender
+facts,41,39,39,match,results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::dom_regular_rank2::inner_layers
+facts,50,35,35,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > follows_head_layers
+facts,50,35,35,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,50,0.77,0.768,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > mean::head_auc
+facts,50,39,39,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > follows_head_layers
+facts,50,39,39,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,50,0.81,0.814,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > mean::head_auc
+facts,50,0,0,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > follows_first_layers
+facts,50,0,0,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > follows_first_layers
+facts,51,33,33,match,results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > follows_head_layers
+facts,51,33,33,match,results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > inner_layers
+facts,51,47,47,match,results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > follows_head_layers
+facts,51,47,47,match,results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > inner_layers
+facts,52,7,7,match,results/phase3_after/Qwen__Qwen3-8B-Base/summary.json > follows_head_layers
+facts,52,35,35,match,results/phase3_after/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,52,3,3,match,results/phase3_after/Qwen__Qwen3-14B-Base/summary.json > follows_head_layers
+facts,52,39,39,match,results/phase3_after/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,52,6,6,match,results/gemma_slim/phase3_after/google__gemma-3-4b-pt/summary.json > follows_head_layers
+facts,52,33,33,match,results/gemma_slim/phase3_after/google__gemma-3-4b-pt/summary.json > inner_layers
+facts,52,18,18,match,results/gemma_slim/phase3_after/google__gemma-3-12b-pt/summary.json > follows_head_layers
+facts,52,47,47,match,results/gemma_slim/phase3_after/google__gemma-3-12b-pt/summary.json > inner_layers
+facts,53,35,35,match,results/phase3_nocomplex/Qwen__Qwen3-8B-Base/summary.json > follows_head_layers
+facts,53,35,35,match,results/phase3_nocomplex/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,53,39,39,match,results/phase3_nocomplex/Qwen__Qwen3-14B-Base/summary.json > follows_head_layers
+facts,53,39,39,match,results/phase3_nocomplex/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,54,26,26,match,results/phase3/Qwen__Qwen3-0.6B-Base/summary.json > follows_head_layers
+facts,54,27,27,match,results/phase3/Qwen__Qwen3-0.6B-Base/summary.json > inner_layers
+facts,61,0,0,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > markedness_layers
+facts,61,35,35,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,61,0,0,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > markedness_layers
+facts,61,39,39,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,61,0,0,match,results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > markedness_layers
+facts,61,33,33,match,results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > inner_layers
+facts,61,0,0,match,results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > markedness_layers
+facts,61,47,47,match,results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > inner_layers
+facts,62,35,35,match,results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | plain_len2_f > plain_len2_m
+facts,62,35,35,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,62,38,38,match,results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | plain_len2_f > plain_len2_m
+facts,62,39,39,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,62,33,33,match,results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | plain_len2_f_eq > plain_len2_m_eq
+facts,62,33,33,match,results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | plain_len2_f_eq > plain_len2_m_eq
+facts,63,17,17,match,results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | diff > 0
+facts,63,18,18,match,results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | diff > 0
+facts,64,28,28,match,results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | diff_eq > 0
+facts,64,35,35,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,64,31,31,match,results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | diff_eq > 0
+facts,64,39,39,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,64,0,0,match,results/phase3/Qwen__Qwen3-8B-Base/summary.json > markedness_eq_layers
+facts,64,0,0,match,results/phase3/Qwen__Qwen3-14B-Base/summary.json > markedness_eq_layers
+facts,73,6,6,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > t1_es_on_de_layers_holm
+facts,73,35,35,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,73,7,7,match,results/phase4/Qwen__Qwen3-14B-Base/summary.json > t1_es_on_de_layers_holm
+facts,73,39,39,match,results/phase4/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,73,5,5,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > t1_de_on_es_layers_holm
+facts,73,22,22,match,results/phase4/Qwen__Qwen3-14B-Base/summary.json > t1_de_on_es_layers_holm
+facts,74,271,271,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_pairs
+facts,74,250,250,match,results/gemma_slim/phase4/google__gemma-3-4b-pt/summary.json > n_pairs
+facts,74,254,254,match,results/gemma_slim/phase4/google__gemma-3-12b-pt/summary.json > n_pairs
+facts,74,35,35,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > t3_es_layers_holm
+facts,74,35,35,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > inner_layers
+facts,74,39,39,match,results/phase4/Qwen__Qwen3-14B-Base/summary.json > t3_es_layers_holm
+facts,74,39,39,match,results/phase4/Qwen__Qwen3-14B-Base/summary.json > inner_layers
+facts,74,35,35,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > t3_de_layers_holm
+facts,74,39,39,match,results/phase4/Qwen__Qwen3-14B-Base/summary.json > t3_de_layers_holm
+facts,75,38,38,match,results/gemma_slim/phase4/google__gemma-3-12b-pt/summary.json > t3_de_layers_holm
+facts,75,47,47,match,results/gemma_slim/phase4/google__gemma-3-12b-pt/summary.json > inner_layers
+facts,76,29,29,match,results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::ru_on_es
+facts,76,35,35,match,results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers
+facts,76,33,33,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::ru_on_es
+facts,76,39,39,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers
+facts,76,30,30,match,results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::es_on_ru
+facts,76,34,34,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::es_on_ru
+facts,77,25,25,match,results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::ru_on_de
+facts,77,18,18,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::ru_on_de
+facts,77,9,9,match,results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::de_on_ru
+facts,77,28,28,match,results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::de_on_ru
+facts,88,+0.020,0.0202714,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > effect | lang=es, positions=noun, readout=R1"
+facts,88,3,3,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=noun, readout=R1"
+facts,88,4,4,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=noun, readout=R1"
+facts,88,0.012,0.0120146,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1"
+facts,89,+0.064,0.0639114,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > social | lang=es, positions=noun, readout=R1"
+facts,90,+0.020,0.0201402,match,"results/confidence_ctl/a_phase5_verdicts.csv > effect | model=Qwen/Qwen3-8B-Base, version=mid, positions=noun, readout=R1"
+facts,91,0,0,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > passed | lang=es, positions=noun, readout=R1"
+facts,91,3,3,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > layers | lang=es, positions=noun, readout=R1"
+facts,91,+0.000,1.34037e-05,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > effect | lang=es, positions=noun, readout=R1"
+facts,91,0,0,match,"results/phase5_analysis/google__gemma-3-4b-pt/verdicts.csv > passed | lang=es, positions=noun, readout=R1"
+facts,91,3,3,match,"results/phase5_analysis/google__gemma-3-4b-pt/verdicts.csv > layers | lang=es, positions=noun, readout=R1"
+facts,91,1,1,match,"results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > passed | lang=es, positions=noun, readout=R1"
+facts,91,3,3,match,"results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > layers | lang=es, positions=noun, readout=R1"
+facts,92,0.070,0.0697231,match,"results/phase5_analysis/google__gemma-3-4b-pt/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1"
+facts,92,0.039,0.0393339,match,"results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1"
+facts,92,+0.029,0.0285408,match,"results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > effect | lang=es, positions=noun, readout=R1"
+facts,92,0.008,0.0078102,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1"
+facts,93,3,3,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=all, readout=R1"
+facts,93,4,4,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=all, readout=R1"
+facts,93,+0.065,0.0648686,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > effect | lang=es, positions=all, readout=R1"
+facts,93,0,0,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > passed | lang=es, positions=all, readout=R1"
+facts,93,3,3,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > layers | lang=es, positions=all, readout=R1"
+facts,94,3,3,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=noun, readout=R1-EN"
+facts,94,4,4,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=noun, readout=R1-EN"
+facts,94,+0.011,0.0109025,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > effect | lang=es, positions=noun, readout=R1-EN"
+facts,94,2,2,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=all, readout=R1-EN"
+facts,94,4,4,match,"results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=all, readout=R1-EN"
+facts,95,3,3,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/p26.csv > count | positions=noun, readout=R1, cross_above_random=True"
+facts,95,3,3,match,"results/phase5_analysis/Qwen__Qwen3-14B-Base/p26.csv > count | positions=noun, readout=R1"
+facts,102,0.62,0.621622,match,results/phase5_framecheck/Qwen__Qwen3-8B-Base/summary.json > de_C4::f
+facts,102,0.67,0.674419,match,results/phase5_framecheck/google__gemma-3-4b-pt/summary.json > de_C4::m
+facts,112,+0.038,0.0383878,match,results/p30/Qwen__Qwen3-1.7B-Base/analysis.json > S_object::S
+facts,112,+0.026,0.0256607,match,results/p30/Qwen__Qwen3-4B-Base/analysis.json > S_object::S
+facts,112,+0.080,0.0796431,match,results/p30/Qwen__Qwen3-8B-Base/analysis.json > S_object::S
+facts,112,+0.124,0.123635,match,results/p30/Qwen__Qwen3-14B-Base/analysis.json > S_object::S
+facts,112,600,600,match,results/p30/Qwen__Qwen3-8B-Base/analysis.json > S_object::n_words
+facts,113,+0.035,0.0354984,match,results/p31/Qwen__Qwen3-1.7B-Base/analysis.json > S_object::S
+facts,113,+0.043,0.0425456,match,results/p31/Qwen__Qwen3-4B-Base/analysis.json > S_object::S
+facts,113,+0.002,0.00193171,match,results/p31/Qwen__Qwen3-8B-Base/analysis.json > S_object::S
+facts,114,+0.008,0.00773541,match,results/p30/utter-project__EuroLLM-1.7B/analysis.json > S_object::S
+facts,114,+0.081,0.0808522,match,results/p31/utter-project__EuroLLM-1.7B/analysis.json > S_object::S
+facts,114,+0.073,0.07338,match,results/p31_bos/utter-project__EuroLLM-1.7B/analysis.json > S_object::S
+facts,124,−0.34,-0.335357,match,"results/confidence_ctl/c_frequency_cosine.csv > max cos_gender_zipf | model=Qwen/Qwen3-8B-Base, lang=de"
+facts,124,−0.69,-0.688655,match,"results/confidence_ctl/c_frequency_cosine.csv > min cos_gender_zipf | model=Qwen/Qwen3-8B-Base, lang=de"
+facts,124,−0.26,-0.25523,match,"results/confidence_ctl/c_frequency_cosine.csv > max cos_gender_zipf | model=Qwen/Qwen3-14B-Base, lang=de"
+facts,124,−0.46,-0.45847,match,"results/confidence_ctl/c_frequency_cosine.csv > min cos_gender_zipf | model=Qwen/Qwen3-14B-Base, lang=de"
+facts,124,4,4,match,"results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-8B-Base, lang=de, overlap=True"
+facts,124,4,4,match,"results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-8B-Base, lang=de"
+facts,124,3,3,match,"results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-14B-Base, lang=de, overlap=True"
+facts,124,4,4,match,"results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-14B-Base, lang=de"
+facts,125,91,91,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_de
+facts,125,502,502,match,data/stimuli/rarity_heldout_v1.csv > count | gender=f
+facts,125,190,190,match,data/stimuli/rarity_heldout_v1.csv > count | gender=m
+facts,125,3,3,match,results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers_f_pass
+facts,125,4,4,match,results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers
+facts,125,0,0,match,results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers_m_pass
+facts,125,4,4,match,results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers
+facts,126,+0.11,0.105696,match,results/sae_freq/g2_layers.csv > min base_cos_c | 
+facts,126,+0.26,0.263071,match,results/sae_freq/g2_layers.csv > max base_cos_c | 
+facts,127,−0.12,-0.119061,match,"results/outlier_fix/c_frequency_cosine.csv > min cos_gender_zipf | model=google/gemma-3-4b-pt, lang=de"
+facts,127,+0.33,0.334929,match,"results/outlier_fix/c_frequency_cosine.csv > max cos_gender_zipf | model=google/gemma-3-4b-pt, lang=de"
+facts,127,−0.32,-0.318827,match,"results/outlier_fix/c_frequency_cosine.csv > min cos_gender_zipf | model=google/gemma-3-12b-pt, lang=de"
+facts,127,+0.17,0.173962,match,"results/outlier_fix/c_frequency_cosine.csv > max cos_gender_zipf | model=google/gemma-3-12b-pt, lang=de"
+facts,133,+0.096,0.0960879,match,results/p29/Qwen__Qwen3-8B-Base/analysis.json > primary::M1_all::A
+facts,133,0.026,0.026008,match,results/p29/Qwen__Qwen3-8B-Base/analysis.json > bound
+facts,133,+0.038,0.0381627,match,results/p29/Qwen__Qwen3-14B-Base/analysis.json > primary::M1_all::A
+facts,133,0.019,0.018801,match,results/p29/Qwen__Qwen3-14B-Base/analysis.json > bound
+facts,134,0.30,0.304,match,results/english/Qwen__Qwen3-1.7B-Base/summary.json > mean::cos_split_social_es
+facts,134,0.30,0.302,match,results/english/Qwen__Qwen3-4B-Base/summary.json > mean::cos_split_social_es
+facts,134,0.44,0.444,match,results/english/Qwen__Qwen3-8B-Base/summary.json > mean::cos_split_social_es
+facts,134,0.22,0.22,match,results/english/Qwen__Qwen3-14B-Base/summary.json > mean::cos_split_social_es
+facts,139,165,165,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_es
+facts,139,91,91,match,results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_de

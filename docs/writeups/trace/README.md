@@ -1,7 +1,8 @@
 # Number tracing
 
 `uv run gbleed trace` re-reads the numbers in the write-ups from the result files and says which
-ones disagree. `uv run gbleed trace supplement` (or `draft`) checks one document. It exits with an
+ones disagree. `uv run gbleed trace supplement` (or `draft`, or `facts` for
+the rewrite's fact sheet) checks one document. It exits with an
 error if anything needs attention, and writes every check to `report.csv`.
 
 | File | What it is |

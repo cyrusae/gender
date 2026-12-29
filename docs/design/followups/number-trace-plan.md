@@ -42,7 +42,9 @@ including dates and model names.
 
 1. **Script, tests, and the numbers behind the claims table** (main draft section 3.11) and
    `supplement-table.md`. These are needed whichever result leads. Stop and show the PI.
-2. **The rest of the manuscript,** once the PI has chosen one draft or two.
+2. **The new manuscript.** The PI is rewriting the paper from scratch in paper style (2026-12-28), so
+   the rest of the old drafts won't be traced. The lookups in `numbers.toml` carry over; only the
+   quotes change.
 3. **A second reader:** a fresh agent picks 30 rows at random and checks that the file and location
    really are the right source. The script can't catch a number traced to the wrong file.
 

@@ -26,6 +26,12 @@ name = "draft"
 path = "docs/writeups/2026-10-22-methods-results-draft.md"
 complete = false         # stage 1: the numbers behind the claims table (section 3.11) only
 
+[[doc]]
+name = "facts"
+path = "docs/writeups/base-paper-fact-sheet.md"
+complete = true
+skip = ['(?m)^\d\. ', 'bar 0\.70', 'section 4']   # list numbers, the preset pass mark, a cross-reference
+
 # --- Supplement, Phase 3
 
 [[row]]
@@ -947,4 +953,392 @@ values = [
   'Qwen/Qwen3-14B-Base::all::R_A::layers_pass::es_on_ru',
   'Qwen/Qwen3-14B-Base::all::R_A::layers_pass::de_on_ru',
   'Qwen/Qwen3-14B-Base::all::R_A::reading',
+]
+
+# --- Fact sheet for the rewrite
+
+[[row]]
+doc = "facts"
+quote = '''grouped with masculine nouns at {} of {} layers (8B) and {} of {} (14B).'''
+values = [
+  'results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender',
+  'results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::inner_layers',
+  'results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender',
+  'results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''later:** almost gone, at {} of {} and {} of {} layers.'''
+values = [
+  'results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender',
+  'results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::inner_layers',
+  'results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::primary_verdict_layers::gender else 0',
+  'results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''English words, it drops to {} of {} (8B) and {} of {} (14B) layers. Fewer'''
+values = [
+  'results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::primary_verdict_layers_noen::gender',
+  'results/runpod/phase2/Qwen__Qwen3-8B-Base/summary.json > outcome::probe_strat::inner_layers',
+  'results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::primary_verdict_layers_noen::gender',
+  'results/runpod/phase2/Qwen__Qwen3-14B-Base/summary.json > outcome::probe_strat::inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''gender one token later at {} of {} and {} of {} layers. This was a'''
+values = [
+  'results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::dom_regular_rank2::primary_verdict_layers::gender',
+  'results/runpod/phase2_after/Qwen__Qwen3-8B-Base/summary.json > outcome::dom_regular_rank2::inner_layers',
+  'results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::dom_regular_rank2::primary_verdict_layers::gender',
+  'results/runpod/phase2_after/Qwen__Qwen3-14B-Base/summary.json > outcome::dom_regular_rank2::inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''**Qwen3:** {} of {} layers (8B, AUC {}) and {} of {} (14B, AUC {}). The first part's gender wins at {} and {} layers.'''
+values = [
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > follows_head_layers',
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > mean::head_auc',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > follows_head_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > mean::head_auc',
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > follows_first_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > follows_first_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''**Gemma 3:** {} of {} (4B) and {} of {} (12B) layers.'''
+values = [
+  'results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > follows_head_layers',
+  'results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > inner_layers',
+  'results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > follows_head_layers',
+  'results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''**One token later:** weak, at {} of {} (8B), {} of {} (14B), {} of {} (Gemma 4B) and {} of {} (Gemma 12B) layers.'''
+values = [
+  'results/phase3_after/Qwen__Qwen3-8B-Base/summary.json > follows_head_layers',
+  'results/phase3_after/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase3_after/Qwen__Qwen3-14B-Base/summary.json > follows_head_layers',
+  'results/phase3_after/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+  'results/gemma_slim/phase3_after/google__gemma-3-4b-pt/summary.json > follows_head_layers',
+  'results/gemma_slim/phase3_after/google__gemma-3-4b-pt/summary.json > inner_layers',
+  'results/gemma_slim/phase3_after/google__gemma-3-12b-pt/summary.json > follows_head_layers',
+  'results/gemma_slim/phase3_after/google__gemma-3-12b-pt/summary.json > inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''Dropping them changes nothing: {} of {} and {} of {} layers (exploratory'''
+values = [
+  'results/phase3_nocomplex/Qwen__Qwen3-8B-Base/summary.json > follows_head_layers',
+  'results/phase3_nocomplex/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase3_nocomplex/Qwen__Qwen3-14B-Base/summary.json > follows_head_layers',
+  'results/phase3_nocomplex/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''model size". Qwen3-0.6B is {} of {}.'''
+values = [
+  'results/phase3/Qwen__Qwen3-0.6B-Base/summary.json > follows_head_layers',
+  'results/phase3/Qwen__Qwen3-0.6B-Base/summary.json > inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''masculine vector is supported at {} of {} (8B), {} of {} (14B), {} of {} (Gemma 4B) and {} of {} (Gemma 12B) layers.'''
+values = [
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > markedness_layers',
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > markedness_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+  'results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > markedness_layers',
+  'results/gemma_slim/phase3/google__gemma-3-4b-pt/summary.json > inner_layers',
+  'results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > markedness_layers',
+  'results/gemma_slim/phase3/google__gemma-3-12b-pt/summary.json > inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''feminine vector look longer at {} of {} (8B) and {} of {} (14B) layers. Noise adds length, and smaller groups have noisier averages. Group size isn't the whole story: with equal counts the simple measure still favours feminine at {} and {} layers.'''
+values = [
+  'results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | plain_len2_f > plain_len2_m',
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | plain_len2_f > plain_len2_m',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+  'results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | plain_len2_f_eq > plain_len2_m_eq',
+  'results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | plain_len2_f_eq > plain_len2_m_eq',
+]
+
+[[row]]
+doc = "facts"
+quote = '''the corrected measure gives {} and {} layers. The zeros a'''
+values = [
+  'results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | diff > 0',
+  'results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | diff > 0',
+]
+
+[[row]]
+doc = "facts"
+quote = '''measure still leans feminine at {} of {} and {} of {} layers. That set is tiny and none of its layers pass the rule ({} and {}).'''
+values = [
+  'results/phase3/Qwen__Qwen3-8B-Base/layers.csv > count | diff_eq > 0',
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/layers.csv > count | diff_eq > 0',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+  'results/phase3/Qwen__Qwen3-8B-Base/summary.json > markedness_eq_layers',
+  'results/phase3/Qwen__Qwen3-14B-Base/summary.json > markedness_eq_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''Spanish to German passes at {} of {} (8B) and {} of {} (14B) layers; German to Spanish at {} and {}.'''
+values = [
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > t1_es_on_de_layers_holm',
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase4/Qwen__Qwen3-14B-Base/summary.json > t1_es_on_de_layers_holm',
+  'results/phase4/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > t1_de_on_es_layers_holm',
+  'results/phase4/Qwen__Qwen3-14B-Base/summary.json > t1_de_on_es_layers_holm',
+]
+
+[[row]]
+doc = "facts"
+quote = '''**Bridge pairs pass:** across {} pairs with opposite genders (Qwen3; Gemma used {} and {}), each word follows its own language's gender at {} of {} and {} of {} layers with the Spanish direction, and the same with the German one ({} and {}).'''
+values = [
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_pairs',
+  'results/gemma_slim/phase4/google__gemma-3-4b-pt/summary.json > n_pairs',
+  'results/gemma_slim/phase4/google__gemma-3-12b-pt/summary.json > n_pairs',
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > t3_es_layers_holm',
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > inner_layers',
+  'results/phase4/Qwen__Qwen3-14B-Base/summary.json > t3_es_layers_holm',
+  'results/phase4/Qwen__Qwen3-14B-Base/summary.json > inner_layers',
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > t3_de_layers_holm',
+  'results/phase4/Qwen__Qwen3-14B-Base/summary.json > t3_de_layers_holm',
+]
+
+[[row]]
+doc = "facts"
+quote = '''The weakest pair result is {} of {} layers (12B, German'''
+values = [
+  'results/gemma_slim/phase4/google__gemma-3-12b-pt/summary.json > t3_de_layers_holm',
+  'results/gemma_slim/phase4/google__gemma-3-12b-pt/summary.json > inner_layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''nouns:** Russian on Spanish {} of {} (8B) and {} of {} (14B); Spanish on Russian {} and {}.'''
+values = [
+  'results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::ru_on_es',
+  'results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers',
+  'results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::ru_on_es',
+  'results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers',
+  'results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::es_on_ru',
+  'results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::es_on_ru',
+]
+
+[[row]]
+doc = "facts"
+quote = '''weaker:** Russian on German {} and {}; German on Russian {} and {}. Each model misses'''
+values = [
+  'results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::ru_on_de',
+  'results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::ru_on_de',
+  'results/russian_dir/readings.json > Qwen/Qwen3-8B-Base::all::R_A::layers_pass::de_on_ru',
+  'results/russian_dir/readings.json > Qwen/Qwen3-14B-Base::all::R_A::layers_pass::de_on_ru',
+]
+
+[[row]]
+doc = "facts"
+quote = '''**Qwen3-8B:** effect {}, passing at {} of {} layers; random pushes reach {} (95th percentile).'''
+values = [
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > effect | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1',
+]
+
+[[row]]
+doc = "facts"
+quote = '''moves the same readout by {}.'''
+values = [
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > social | lang=es, positions=noun, readout=R1',
+]
+
+[[row]]
+doc = "facts"
+quote = '''artefact:** the effect is {} after controlling f'''
+values = [
+  'results/confidence_ctl/a_phase5_verdicts.csv > effect | model=Qwen/Qwen3-8B-Base, version=mid, positions=noun, readout=R1',
+]
+
+[[row]]
+doc = "facts"
+quote = '''three:** Qwen3-14B passes at {} of {} layers (effect {}), Gemma 4B at {} of {} and Gemma 12B at {} of {}. The rule needs a m'''
+values = [
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > passed | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > layers | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > effect | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/google__gemma-3-4b-pt/verdicts.csv > passed | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/google__gemma-3-4b-pt/verdicts.csv > layers | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > passed | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > layers | lang=es, positions=noun, readout=R1',
+]
+
+[[row]]
+doc = "facts"
+quote = '''random pushes alone reach {}, and on Gemma 12B {}, so an effect the size of 8B's couldn't have passed on either. Gemma 12B's own effect is {}, larger than 8B's but within what random pushes do. Qwen3-14B (random: {}) is the informative'''
+values = [
+  'results/phase5_analysis/google__gemma-3-4b-pt/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/google__gemma-3-12b-pt/verdicts.csv > effect | lang=es, positions=noun, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > random_p95 | lang=es, positions=noun, readout=R1',
+]
+
+[[row]]
+doc = "facts"
+quote = '''noun:** 8B again passes at {} of {} layers ({}); 14B at {} of {}.'''
+values = [
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=all, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=all, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > effect | lang=es, positions=all, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > passed | lang=es, positions=all, readout=R1',
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/verdicts.csv > layers | lang=es, positions=all, readout=R1',
+]
+
+[[row]]
+doc = "facts"
+quote = '''passes for the noun push ({} of {}, {}) but not when every word is pushed ({} of {}, short of a majorit'''
+values = [
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=noun, readout=R1-EN',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=noun, readout=R1-EN',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > effect | lang=es, positions=noun, readout=R1-EN',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > passed | lang=es, positions=all, readout=R1-EN',
+  'results/phase5_analysis/Qwen__Qwen3-8B-Base/verdicts.csv > layers | lang=es, positions=all, readout=R1-EN',
+]
+
+[[row]]
+doc = "facts"
+quote = '''direction beats random at {} of {} layers.'''
+values = [
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/p26.csv > count | positions=noun, readout=R1, cross_above_random=True',
+  'results/phase5_analysis/Qwen__Qwen3-14B-Base/p26.csv > count | positions=noun, readout=R1',
+]
+
+[[row]]
+doc = "facts"
+quote = '''Qwen3-8B (feminine nouns {} right, bar 0.70) and on Gemma 4B (masculine {}). On Qwen3-14B and'''
+values = [
+  'results/phase5_framecheck/Qwen__Qwen3-8B-Base/summary.json > de_C4::f',
+  'results/phase5_framecheck/google__gemma-3-4b-pt/summary.json > de_C4::m',
+]
+
+[[row]]
+doc = "facts"
+quote = '''clearly things:** pull of {} (1.7B), {} (4B), {} (8B) and {} (14B), with {} invented nouns.'''
+values = [
+  'results/p30/Qwen__Qwen3-1.7B-Base/analysis.json > S_object::S',
+  'results/p30/Qwen__Qwen3-4B-Base/analysis.json > S_object::S',
+  'results/p30/Qwen__Qwen3-8B-Base/analysis.json > S_object::S',
+  'results/p30/Qwen__Qwen3-14B-Base/analysis.json > S_object::S',
+  'results/p30/Qwen__Qwen3-8B-Base/analysis.json > S_object::n_words',
+]
+
+[[row]]
+doc = "facts"
+quote = '''**German:** present on 1.7B ({}) and 4B ({}), absent on 8B ({}), and no valid test'''
+values = [
+  'results/p31/Qwen__Qwen3-1.7B-Base/analysis.json > S_object::S',
+  'results/p31/Qwen__Qwen3-4B-Base/analysis.json > S_object::S',
+  'results/p31/Qwen__Qwen3-8B-Base/analysis.json > S_object::S',
+]
+
+[[row]]
+doc = "facts"
+quote = '''Spanish pull to explain ({}), but its Spanish readout doesn't seem able to detect one. In German it shows a pull ({}, or {} with its start toke'''
+values = [
+  'results/p30/utter-project__EuroLLM-1.7B/analysis.json > S_object::S',
+  'results/p31/utter-project__EuroLLM-1.7B/analysis.json > S_object::S',
+  'results/p31_bos/utter-project__EuroLLM-1.7B/analysis.json > S_object::S',
+]
+
+[[row]]
+doc = "facts"
+quote = '''word-frequency direction runs from {} to {} on 8B and from {} to {} on 14B. Negative means feminine points toward rarer. It passes the overlap rule at {} of {} and {} of {} layers.'''
+values = [
+  'results/confidence_ctl/c_frequency_cosine.csv > max cos_gender_zipf | model=Qwen/Qwen3-8B-Base, lang=de',
+  'results/confidence_ctl/c_frequency_cosine.csv > min cos_gender_zipf | model=Qwen/Qwen3-8B-Base, lang=de',
+  'results/confidence_ctl/c_frequency_cosine.csv > max cos_gender_zipf | model=Qwen/Qwen3-14B-Base, lang=de',
+  'results/confidence_ctl/c_frequency_cosine.csv > min cos_gender_zipf | model=Qwen/Qwen3-14B-Base, lang=de',
+  'results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-8B-Base, lang=de, overlap=True',
+  'results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-8B-Base, lang=de',
+  'results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-14B-Base, lang=de, overlap=True',
+  'results/confidence_ctl/c_frequency_cosine.csv > count | model=Qwen/Qwen3-14B-Base, lang=de',
+]
+
+[[row]]
+doc = "facts"
+quote = '''**It's shown only on the {} nouns the direction was built from.** On new nouns ({} feminine, {} masculine), 8B came out "mixed" (feminine {} of {} layers, masculine {} of {}) and 14B had no val'''
+values = [
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_de',
+  'data/stimuli/rarity_heldout_v1.csv > count | gender=f',
+  'data/stimuli/rarity_heldout_v1.csv > count | gender=m',
+  'results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers_f_pass',
+  'results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers',
+  'results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers_m_pass',
+  'results/rarity_heldout/readings.json > Qwen/Qwen3-8B-Base::layers',
+]
+
+[[row]]
+doc = "facts"
+quote = '''compounds (8B):** no lean, {} to {}.'''
+values = [
+  'results/sae_freq/g2_layers.csv > min base_cos_c | ',
+  'results/sae_freq/g2_layers.csv > max base_cos_c | ',
+]
+
+[[row]]
+doc = "facts"
+quote = '''the rule. Values run from {} to {} (4B) and from {} to {} (12B), so this isn''''
+values = [
+  'results/outlier_fix/c_frequency_cosine.csv > min cos_gender_zipf | model=google/gemma-3-4b-pt, lang=de',
+  'results/outlier_fix/c_frequency_cosine.csv > max cos_gender_zipf | model=google/gemma-3-4b-pt, lang=de',
+  'results/outlier_fix/c_frequency_cosine.csv > min cos_gender_zipf | model=google/gemma-3-12b-pt, lang=de',
+  'results/outlier_fix/c_frequency_cosine.csv > max cos_gender_zipf | model=google/gemma-3-12b-pt, lang=de',
+]
+
+[[row]]
+doc = "facts"
+quote = '''meaningless noun moved them by {} on 8B, against an allowed {}. On 14B it was {} against {}. They count as no e'''
+values = [
+  'results/p29/Qwen__Qwen3-8B-Base/analysis.json > primary::M1_all::A',
+  'results/p29/Qwen__Qwen3-8B-Base/analysis.json > bound',
+  'results/p29/Qwen__Qwen3-14B-Base/analysis.json > primary::M1_all::A',
+  'results/p29/Qwen__Qwen3-14B-Base/analysis.json > bound',
+]
+
+[[row]]
+doc = "facts"
+quote = '''The Spanish similarity goes {}, {}, {}, {} from 1.7B to 14B. T'''
+values = [
+  'results/english/Qwen__Qwen3-1.7B-Base/summary.json > mean::cos_split_social_es',
+  'results/english/Qwen__Qwen3-4B-Base/summary.json > mean::cos_split_social_es',
+  'results/english/Qwen__Qwen3-8B-Base/summary.json > mean::cos_split_social_es',
+  'results/english/Qwen__Qwen3-14B-Base/summary.json > mean::cos_split_social_es',
+]
+
+[[row]]
+doc = "facts"
+quote = '''Training lists are small: {} Spanish and {} German nouns.'''
+values = [
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_es',
+  'results/phase4/Qwen__Qwen3-8B-Base/summary.json > n_de',
 ]
