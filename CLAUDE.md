@@ -45,6 +45,7 @@ uv run gbleed classics                # Wiktionary-check data/stimuli/classics_s
 uv run gbleed sample-phase0 --out data/stimuli/phase0_vN.csv
 uv run gbleed phase0 MODEL [MODEL...] --stimuli data/stimuli/phase0_vN.csv
 uv run gbleed phase0-compare [--by freq_bin|set|de_suffix|es_exception]
+uv run gbleed trace [supplement|draft]   # check the write-ups' numbers against result files
 ```
 
 - Model runs and downloads take minutes: run them in the background, writing to a log.
@@ -101,7 +102,9 @@ stand"), explainers `docs/explainers/00–07`, preregs `docs/design/`. Drafts:
   (`GBLEED_STORE`, `GBLEED_ACT_DIR`, …). Qwen 8B/14B activations:
   `GBLEED_ACT_DIR=/Volumes/Lexar/gbleed/gender-s2/activations`; Gemma under
   `/Volumes/Lexar/gbleed/gemma-pod*/extract/`. Old worktrees' results archived in
-  `archive/worktrees/` there; only `worktrees/gender-character` remains.
+  `archive/worktrees/` there; only `worktrees/gender-character` remains. Character-study second
+  copies in `character/` there: `main_v1/` (gzipped raw outputs, coded tables) and
+  `gptoss_replication_v1/` (decisions 2026-12-26).
 - **RunPod:** `runpod/` scripts; HF token file `~/.config/huggingface/gender-token` (pass into the
   pod process env only, never print it).
 

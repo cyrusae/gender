@@ -169,7 +169,7 @@ gendered adjective choice in one model size, weakly, and not in the larger one.*
   Read R2 as "the model connects grammatical gender with man/woman words when it can see the
   noun", not as social association.
 - **Cross-language (P26, exploratory):** the German direction pushed into Spanish nouns moves 14B
-  R1 slightly above random at layers 10/16, while Spanish's own direction doesn't. Small, not
+  R1 slightly above random at all three layers (10, 16, 22), while Spanish's own direction doesn't. Small, not
   pre-registered: a footnote.
 - **Every-position steering** (pushing every token, a different claim): 8B passes R1 at 3/4
   layers, R1-EN 2/4 (not a majority); 14B 0/3 on both.

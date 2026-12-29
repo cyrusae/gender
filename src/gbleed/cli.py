@@ -161,6 +161,8 @@ def main() -> None:
     )
     la.add_argument("--tag", default=None)
     la.add_argument("--cells", default=None, help="alternative cell rule, e.g. suffix (ru)")
+    tr = sub.add_parser("trace", help="Check the write-ups' numbers against the result files")
+    tr.add_argument("doc", nargs="?", default=None, help="one document's name (default: all)")
 
     a = p.parse_args()
     if a.cmd == "lexicon":
@@ -181,6 +183,10 @@ def main() -> None:
 
         cc_main(a.parts, a.models or P5_MODELS, a.out or OUT)
         return
+    if a.cmd == "trace":
+        from .trace import main as trace_main
+
+        raise SystemExit(trace_main(a.doc))
     if a.cmd == "lang-audit":
         from .lang_audit import audit
 

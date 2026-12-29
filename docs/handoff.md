@@ -48,6 +48,7 @@ methods-summary lines.
 - Bulky data on `/Volumes/Lexar/gbleed` (must be mounted). Qwen 8B/14B activations:
   `GBLEED_ACT_DIR=/Volumes/Lexar/gbleed/gender-s2/activations`. Gemma: `gemma-pod*/extract/`.
   Instruct stage A: `instruct-stageA/`. Rarity: `rarity-pod/`. Old worktrees: `archive/worktrees/`.
+  Character-study second copies: `character/main_v1/`, `character/gptoss_replication_v1/`.
 - Only remaining worktree: `worktrees/gender-character` (character study session's, branch `character`).
 - HF token: `~/.config/huggingface/gender-token`, passed into the pod process env only.
 - EDA exports: `eda/` (CC0-safe, no words) and `results/word_level/` (words + Glasgow, not CC0).
