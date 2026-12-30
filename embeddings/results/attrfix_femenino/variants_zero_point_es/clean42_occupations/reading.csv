@@ -1,0 +1,5 @@
+space,yardstick,anchors_agree,primary,verdict_primary,A,A_lo,A_hi,raw,loo_depends_on,S1-S6_depends_on,S4_broad_verdict,label
+original,english,True,epicene_strict,inconclusive,-2.0845378261582574,-4.5840697945686415,0.37132285354699707,-2.935893984224066,[],[],inconclusive,
+original,native,True,epicene_strict,inconclusive,-1.2368674831963116,-4.045858724449053,1.2480486558715633,-1.282618586644812,[],[],inconclusive,
+shift_ori,english,True,epicene_strict,inconclusive,0.6858691370961636,-1.6796687121708196,3.013368601719032,-0.16548702096964485,[],[],inconclusive,algebraically constrained (Z14)
+shift_ori,native,True,epicene_strict,inconclusive,1.6217697850992971,-1.0494842424779154,4.166627251917424,1.5760186816507966,[],[],inconclusive,algebraically constrained (Z14)
