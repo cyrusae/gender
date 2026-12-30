@@ -86,5 +86,12 @@
       "uncertain": 14433,
       "animate": 11330
     }
+  },
+  "en": {
+    "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl",
+    "dump_mtime": "2026-10-12T13:33:44+00:00",
+    "dump_sha256": "9978ce34256e4143c3498387564d293a9a2971ef376c1e038d369a2021c02195",
+    "built": null,
+    "note": "No lexicon is built from this dump. It is read directly for English glosses and gender pairs: src/gbleed/english_pairs.py (KAIKKI_EN) and embeddings/scripts/wp_persons_build.py (english_info). Entry added by hand 2026-12-29; dump_mtime and sha256 computed from the store copy as gbleed lexicon does for the other languages."
   }
 }
