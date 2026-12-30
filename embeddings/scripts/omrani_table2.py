@@ -106,9 +106,13 @@ def main_raw():
             if (lang, n) in EXPECTED:
                 en, eb, ea = EXPECTED[(lang, n)]
                 b, a = r[0], r[1]
-                got = (b["n"], (round(b["gap"], 3), round(b["sd"], 3), round(b["bH_raw"], 4)),
-                       (round(a["gap"], 3), round(a["sd"], 3), round(a["bH_raw"], 4)))  # fmt: skip
-                if got != (en, eb, ea):
+                # tolerance (PI 2026-12-29): the prereg's raw table was hand-rounded in the last digit
+                ok = b["n"] == en and all(
+                    abs(x[k] - e[j]) <= tol
+                    for x, e in ((b, eb), (a, ea))
+                    for j, (k, tol) in enumerate((("gap", 0.001), ("sd", 0.001), ("bH_raw", 0.0001))))  # fmt: skip
+                got = (b["n"], *[tuple(round(float(x[k]), 5) for k in ("gap", "sd", "bH_raw")) for x in (b, a)])
+                if not ok:
                     sys.exit(f"MISMATCH {lang} {n}: expected {(en, eb, ea)}, got {got}. Stopping.")
                 print(f"check ok: {lang} {n} {got}")
             rows += r
