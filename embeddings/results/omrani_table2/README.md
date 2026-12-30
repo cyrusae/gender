@@ -77,3 +77,9 @@ This is a threshold crossing, not a large change:
 - In raw units the two lists tell the same story: erasure removes 72% (released) or 75–76%
   (corrected) of the gap.
 - β_H survives under both lists, and raw β_H is about unchanged under both.
+
+## Reporting (PI 2026-12-30)
+
+Paper C leads with the corrected list, labelled a deviation from the prereg and exploratory. The
+pre-registered released-list result sits beside it in the same table, with after/before ratios and the raw gap
+(`docs/decisions.md`, 2026-12-30).
