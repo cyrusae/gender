@@ -150,3 +150,4 @@ PI revises. Ask: "check the draft-text list".
 - [ ] Symmetry: mitigated spaces not run (PI); post hoc bound (~⅓ of Δ) labelled descriptive.
 - [x] Italian ValNorm and Omrani arm done (a5a4175). Paper C: O19 and O20 (notebook 8 + 8 vs paper 6 + 6 Italian attributes) go in as O-numbered issues.
 - [ ] O19 (Omrani lists) goes in paper C as an O-numbered issue.
+- [ ] Erasure table (exploratory, `results/omrani_table2/`, 2026-12-29): raw gap/SD/raw β_H for es/fr/it, and Spanish with *tío* + *femenino*. Corrected list flips Spanish β_G from "survives" to "reduced" (after/before 0.49 vs 0.59, threshold 0.5); β_H survives under both. Decide how paper C reports the two lists.
