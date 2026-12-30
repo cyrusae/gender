@@ -93,7 +93,7 @@ def main():
         a.annotate(w, (x, y), xytext=(4, 3), textcoords="offset points", fontsize=9)
     a.axhline(0, c="grey", lw=.6)
     a.axvline(0, c="grey", lw=.6)
-    a.set(title="A. As published (their directions, 10 hand-picked words)",
+    a.set(title="A. As published (their directions, their 10 selected words)",
           xlabel="semantic gender direction (male →)", ylabel="grammatical gender direction (masc. →)")
     # B
     b = ax[1]
