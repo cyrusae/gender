@@ -390,6 +390,24 @@ second Claude session that read along and flagged problems.*
   also loses more rare and many-token words on the known-check (21% vs ≤ 11%).
 - Waiting on the PI: stage A on Gemma-12B-it and Qwen3-8B/14B (~$1 each).
 
+## 22. Planning study: human tasks for models (Dec 29–31)
+
+- Question: which human experiments on grammatical gender could be run fairly on a language
+  model? Start: the systematic review by Samuel, Cole & Eacott (2019), 43 studies in 8 task types.
+- Read 34 of the 41 papers in the review's data sheet in full. Seven originals disagree with the
+  review's coding in some respect; none moves its main finding (support mostly where the task
+  asks about sex).
+- Verdicts: voice choice, sex assignment, adjective writing and scale ratings carry over to text;
+  picture-similarity and picture-priming only by replacing pictures with words; response-key
+  interference, memory and child studies do not.
+- Chosen first task: potency ratings (Konishi 1993). Human record: two small positives, one
+  pre-registered null. Runner-up: the reasoning task of Imai et al. (2014).
+- A warning for voice-choice work, from five papers: people who do not know a language still
+  "follow" its gender from what the objects are like. Only the same object with opposite genders
+  in two languages is evidence.
+- Output: draft pre-registration `docs/design/followups/potency-ratings-prereg.md` (not adopted,
+  nothing run), explainer 11. No model was queried and nothing was spent.
+
 ## Where things stand (Nov 7)
 
 - **Phase 1 is closed; experiments paused** (PI usage budget). No pods running.

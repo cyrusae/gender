@@ -226,6 +226,20 @@ software, and says which one. Phase explainers live in [`explainers/`](explainer
 - **Random-subset (size) control.** To tell whether a smaller filtered set looks weaker because
   of *what* was filtered or just because it's smaller, compare it with many random subsets of
   the same size and composition (Russian follow-up S).
+- **Semantic differential** *(standard, Osgood et al. 1957)*. Rating a word on several 7-point
+  scales between opposite adjectives (weak–strong, bad–good). Ratings group into **evaluation**
+  (good/bad), **potency** (strong and large vs weak and small) and **activity** (lively/calm).
+- **Potency rating** *(this project's use of Konishi 1993)*. The mean of a noun's potency scales.
+  Used as an indirect stand-in for masculinity, because *man* is usually rated more potent than
+  *woman*; that assumption is checked per model before any result is read. For a base model the
+  rating is the probability-weighted mean of the digits 1–7. `potency-ratings-prereg.md`.
+- **Equivalence test** *(standard)*. A test for "no effect bigger than X": the result counts as a
+  null only if the whole interval lies inside ±X (here X = 0.10 scale points, the **smallest
+  effect of interest**, taken from the human study). An interval that merely includes 0 is
+  inconclusive, not a null.
+- **Validity gate** *(this project)*. A check a model must pass before its gender contrast is
+  looked at (does it rate like people, does potency track sex, does it use the scale). A model
+  that fails is reported as uninformative.
 
 ## Instruct study (`character/`)
 
