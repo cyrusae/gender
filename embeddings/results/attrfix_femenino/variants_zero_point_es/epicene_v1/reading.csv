@@ -1,0 +1,5 @@
+space,yardstick,anchors_agree,primary,verdict_primary,A,A_lo,A_hi,raw,loo_depends_on,S1-S6_depends_on,S4_broad_verdict,label
+original,english,True,epicene_strict,asymmetry: feminine further,-3.6279950964828713,-6.934205133176662,-0.3839641187499528,-4.324984532107249,[],"['S1', 'S5']",asymmetry: feminine further,
+original,native,True,epicene_strict,inconclusive,-2.212502630849535,-5.856786832557362,1.123910869574217,-1.9188656110796103,[],[],inconclusive,
+shift_ori,english,True,epicene_strict,inconclusive,0.27907850586898064,-2.9115731118726917,3.36538091813863,-0.4179109297553971,['bebé'],[],offset explains raw statistic,algebraically constrained (Z14)
+shift_ori,native,True,epicene_strict,inconclusive,1.8190011726699185,-1.746149002362091,5.291355268300536,2.112638192439843,[],[],inconclusive,algebraically constrained (Z14)

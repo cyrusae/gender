@@ -1,5 +1,7 @@
 # List audit after the 2026-11-11 findings (exploratory)
 
+*Spanish native-attribute cells here use the earlier corrected list (*tío* + *femenina*). Final-list values (*tío* + *femenino*): `../attrfix_femenino/README.md`, section "Added 2026-12-29" (no verdict changes).*
+
 Question (PI, 2026-11-11): do issues found since each study was frozen change any result? New issues:
 Z19 (attribute-word errors), Z21 (occupation glosses: secretario → registrar, maestro → maestro), and
 the masculine-side flags built for the person-noun study (masculine form identical to English: director,

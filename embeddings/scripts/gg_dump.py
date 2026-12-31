@@ -40,8 +40,8 @@ print("dumped", len(_ws), "of", len(_want), "words;", len(_am), "+", len(_af), "
 '''
 
 
-def run(lang: str, n: int, words: list) -> None:
-    out = ROOT / f"embeddings/results/gg_dump_{lang}"
+def run(lang: str, n: int, words: list, out: Path | None = None) -> None:
+    out = out or ROOT / f"embeddings/results/gg_dump_{lang}"  # omrani_table2 passes its own folder
     out.mkdir(parents=True, exist_ok=True)
     work = out / f"work_iter{n}"
     if work.exists():

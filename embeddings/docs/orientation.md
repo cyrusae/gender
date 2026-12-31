@@ -61,7 +61,7 @@ attachment (`drafts/issues-for-authors-v2.md`). Appendix draft: `drafts/zhou-app
 
 | Study | Prereg | Result (short) |
 |---|---|---|
-| C1: inanimates keep grammatical gender after mitigation | `c1-prereg.md` | survives, 16/16 (ES 84%, FR 1.09–1.13×) |
+| C1: inanimates keep grammatical gender after mitigation | `c1-prereg.md` | survives, 16/16 (ES 82%, FR 1.09–1.13×) |
 | Gender ValNorm: object gender ratings in vectors | `gvalnorm-prereg.md` | yes in both languages (β 0.18–0.34) |
 | Zero point for Zhou's asymmetry | `zhou-zero-point-prereg.md` | ES inconclusive; FR borderline; FR with English words: asymmetry |
 | Crime-noun probe | `crime-noun-probe-prereg.md` | ES male-leaning; FR borderline |

@@ -106,7 +106,7 @@ is specific to occupations, not that it is stereotype. French is not included (t
 
 ## Results (2026-11-11, run at 5f887d7; `results/wordpair_persons/`)
 
-**P1, intrusion for non-occupation person nouns: none.** −0.005 [−0.077, 0.070] (107 nouns, 87
+**P1, intrusion for non-occupation person nouns: none detected on average** (wording narrowed 2026-12-29; the interval excludes average intrusion above about a quarter of the occupation effect). −0.005 [−0.077, 0.070] (107 nouns, 87
 feminine cues). With a feminine cue, *vecina, amiga, huérfana* are retrieved as well as their
 masculine forms (mean RR 0.369 vs 0.364).
 
@@ -124,7 +124,7 @@ masculine-rated English noun → more intrusion) β 0.215 [0.026, 0.389].
 feminine nouns such as *la cocina mexicana*), the confound that kept this group descriptive.
 
 **Reading.** The masculine intrusion is not a general property of gendered person nouns: it is
-absent for ordinary person nouns and specific to occupations. That rules out the simple
+not detected on average for ordinary person nouns and specific to occupations. That rules out the simple
 generic-masculine explanation (and the non-blind Gemini notebook's §4 conclusion). Within nouns,
 both a frequency imbalance between the forms and the English noun's gender stereotype contribute.
 What makes occupations different is not settled here: occupations are the nouns whose feminine

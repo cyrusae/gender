@@ -1,5 +1,7 @@
 # Epicene-anchor check (exploratory, 2026-11-23, PI question while writing Appendix E)
 
+*Spanish native-attribute cells here use the earlier corrected list (*tío* + *femenina*). Final-list values (*tío* + *femenino*): `../attrfix_femenino/README.md`, section "Added 2026-12-29" (no verdict changes).*
+
 Writing out the frozen strict-tier epicene lists showed entries that fail the zero-point prereg's own
 strict-tier criteria. Frozen lists untouched; the zero point (`scripts/zhou_zero_point.py`, corrected
 attributes, Zhou's occupation lists) rerun in a sandbox without them.

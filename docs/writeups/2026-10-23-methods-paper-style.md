@@ -435,7 +435,7 @@ Unless stated otherwise: LAST position, inner layers, 95% stratified bootstrap i
 
 - **8B:** R1 and R1-EN pass at a majority of layers. The verdict is **language-specific** (Spanish only). The effect is about one third of the social control's.
 - **14B:** **no effect.** The positive control moves the readout, so the null is informative.
-- **P26 (exploratory, 14B).** The German direction applied to the Spanish nouns moves R1 above random at 2 of 3 layers (k10, k16). The 14B null therefore holds for the Spanish direction only.
+- **P26 (exploratory, 14B).** The German direction applied to the Spanish nouns moves R1 above random at 3 of 3 layers (k10, k16, k22). The 14B null therefore holds for the Spanish direction only.
 - **P14, all-positions steering (secondary; vector-level overlap).** The same vector added at every prompt position, readout included. 8B: R1 passes at 3/4 layers (effect +0.065, about three times the noun-position effect), R1-EN at 2/4 (+0.034; not a majority). 14B: 0/3 for both (R1 +0.001). The confound specific to P14 (the push acts directly on next-token prediction) is addressed by the same random- and number-direction comparisons; the number direction moves R1 by −0.004 on 8B.
 - **R2** passes at every layer (8B 4/4, 14B 3/3). It is non-diagnostic because agreement and social meaning are confounded in that prompt (§2.9.5).
 - **R3** had no valid test on 8B: its readout check failed (median share 0.029 < 0.05).
@@ -473,6 +473,8 @@ Unless stated otherwise: LAST position, inner layers, 95% stratified bootstrap i
 | Qwen3-14B | +0.124 | +0.068 | +0.186 | +0.192 | survives |
 | EuroLLM-1.7B | +0.008 (with `<s>`: +0.009) | −0.000 (−0.002) | – | +0.052 (−0.000) | no neutral pull |
 
+EuroLLM's person sentences failed their check, so its real-person value comes from the neutral sentence; the Qwen3 values come from the person sentences.
+
 **Table 7.** P31 (German, *die* − *der*).
 
 | Model | Verdict | S(object) | Object / neutral |
@@ -499,7 +501,7 @@ Unless stated otherwise: LAST position, inner layers, 95% stratified bootstrap i
 
 - **Confidence control (c).** The cross-fitted cosine between the f−m and Zipf coefficients:
   - Spanish: |cos| ≤ 0.14 at all layers (no overlap);
-  - German: overlap on both models, 8B −0.34 / −0.56 / −0.62 / −0.69 at the four Phase 5 layers, 14B −0.19 to −0.52.
+  - German: overlap on both models, 8B −0.34 / −0.56 / −0.62 / −0.69 at the four Phase 5 layers, 14B −0.26 to −0.46.
 
   The sign means "feminine ↔ rarer". In both training lists the feminine nouns are in fact the *more* frequent ones within cells (Spanish d = +0.52, German +0.45). Across each lexicon the gender difference in frequency is small (Spanish +0.17 Zipf, German −0.05).
 - **Follow-ups (Table 8).**

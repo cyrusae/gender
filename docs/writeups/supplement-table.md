@@ -2,7 +2,8 @@
 
 Compiled 2026-11-07 from the result files named in each section (not from the drafts), for the
 write-up's supplementary table. Layer counts are "layers passing / inner layers". Primary
-position LAST throughout. Device: Mac = Apple MPS fp16; pod = CUDA L40S bf16.
+position LAST throughout. Device: Mac = Apple MPS fp16; pod = CUDA bf16, on an A100 for the
+Phase 3 Qwen3 runs and an L40S otherwise.
 
 ## Phase 3 (German; `results/phase3/<model>/summary.json`, Gemma `results/gemma_slim/phase3/`)
 

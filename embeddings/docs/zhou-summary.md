@@ -29,7 +29,7 @@ effect, which comes from Bolukbasi's English debiasing.
 |---|---|---|
 | Semantic and grammatical directions, cos 0.389 (§2.1) | Reproduces, but with a linear SVM (paper says LDA, whose cells crashed) and a centring slip `a + b/2` | Z1, Z3 |
 | Inanimate nouns sit near zero on the semantic axis (Fig. 1) | Holds: masc −0.011, fem −0.012 on 2,000 Wiktionary-labelled nouns | `results/zhou_figures/` |
-| Feminine occupation forms lean further (Fig. 1, MWEAT 3.69) | Number reproduces exactly, but depends on errors in their attribute words (Z19: correcting *tío* alone gives 2.25). Against an epicene zero point with corrected attribute words, resampled: ES −1.90 [−5.51, 1.39], FR −1.53 [−3.25, 0.41], both inconclusive; French is borderline (restricted to the cleaned occupation list, i.e. without *conservateur* 'tory', it reads −1.91 [−3.34, −0.39]; `results/list_audit/`). With English attribute words (unaffected by the fix): FR −2.03 [−3.39, −0.63], asymmetry; ES −3.15 [−6.35, 0.17], inconclusive and dependent on two anchors (*bebé, hada*). (With their uncorrected lists French had held, −1.91 [−3.42, −0.30].) | `zhou-zero-point-prereg.md` deviation, Z19 |
+| Feminine occupation forms lean further (Fig. 1, MWEAT 3.69) | Number reproduces exactly, but depends on errors in their attribute words (Z19: correcting *tío* alone gives 2.25). Against an epicene zero point with corrected attribute words (*tío* + *femenino*), resampled: ES −1.86 [−5.42, 1.45], FR −1.53 [−3.25, 0.41], both inconclusive; French is borderline (restricted to the cleaned occupation list, i.e. without *conservateur* 'tory', it reads −1.91 [−3.34, −0.39]; `results/list_audit/`). With English attribute words (unaffected by the fix): FR −2.03 [−3.39, −0.63], asymmetry; ES −3.15 [−6.35, 0.17], inconclusive and dependent on two anchors (*bebé, hada*). (With their uncorrected lists French had held, −1.91 [−3.42, −0.30].) | `zhou-zero-point-prereg.md` deviation, Z19 |
 | p = 0.000 (Table 1) | Guaranteed: with opposite-sign totals the observed statistic is the permutation maximum. After Shift, most permutations tie, so the p-values reflect rounding | Z10, Z2 |
 | Shift Ori cuts MWEAT 3.69 → 0.31 | Identity: the post-shift value equals the original with the attribute axis's d_s component deleted (0.308748 = 0.308748) | Z14, `zhou-shift-identity.md` |
 | Shift preserves inanimate nouns' grammatical gender (aim) | Never evaluated in the paper; Eq. 2 is in no released cell. Our C1: grammatical gender survives every arm | Z6, Z15, `c1-prereg.md` |
@@ -47,7 +47,7 @@ effect, which comes from Bolukbasi's English debiasing.
   inconclusive because its masculine singular is already near neutral).
   `generic-masculine-prereg.md`
 - **Why English "doctor" lands on *médico* (cross-lingual).** It is specific to occupations: for
-  107 ordinary person nouns (*vecino/vecina, amigo/amiga*) there is no intrusion (−0.005 [−0.077,
+  107 ordinary person nouns (*vecino/vecina, amigo/amiga*) no masculine intrusion is detected on average (−0.005 [−0.077,
   0.070]) against 0.290 [0.221, 0.357] for occupations (pre-registered, robust to every homograph
   flag), so the generic masculine alone doesn't explain it. Without a cue the masculine form is the default
   translation for both groups, about twice as strongly for occupations (0.51 vs 0.28); a feminine

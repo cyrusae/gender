@@ -83,11 +83,18 @@ the result describes the space, not speakers.
 Native attribute words, 50k, strict epicene zero point (primary); $A$ = masculine − feminine distance
 from neutral, negative = feminine further.
 
+*Spanish row made with the earlier corrected list (*tío* + *femenina*); the current value is in the update note
+under "After the results" (verdict unchanged).*
+
 | | Pairs | $A$ [95% CI] | Margin $m$ (10% of Δ) | Verdict |
 |---|---|---|---|---|
 | **Spanish (primary)** | 1,002 | 0.0007 [−0.0082, 0.0091] | 0.0029 | **inconclusive** |
 | French (replication) | 1,483 | −0.0012 [−0.0073, 0.0052] | 0.0024 | inconclusive |
 | Italian (replication) | 2,217 | 0.0029 [−0.0048, 0.0113] | 0.0035 | inconclusive |
+
+**Precision (note added 2026-12-29).** The 95% intervals are 3.1 (Spanish, current list), 2.6 (French) and
+2.3 (Italian) times as wide as the ±10%-of-Δ equivalence range, so no estimate, not even exactly zero, could
+have met it. "Inconclusive" is the right verdict and reflects precision, not evidence of asymmetry.
 
 **Reading.** No asymmetry is shown in any language: every interval includes 0, and the point estimates
 are tiny next to the masculine–feminine gap (Δ ≈ 0.024–0.035). But symmetry is not shown either: the

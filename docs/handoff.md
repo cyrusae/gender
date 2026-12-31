@@ -45,8 +45,9 @@ methods-summary lines.
 2. Citations still unverified: Elpers Exp 2 n, Samuel 2019 primary figures; no references yet for
    cross-fitting estimators, LEACE limits, anisotropy, outlier dimensions (find and verify before
    citing).
-3. The paper-style draft (`2026-10-23-methods-paper-style.md`) has no abstract/intro/discussion of
-   its own; decide whether it gets the same ones or is merged.
+3. **Settled (PI, 2026-12-28): the base-model paper is a complete rewrite, paper-style.** Neither
+   existing draft is developed further; they stay as source material (don't delete them).
+   Write from `docs/writeups/base-paper-fact-sheet.md` (claims, traced numbers, caveats, open choices).
 4. Instruct results stay out of the phase-1 write-up unless the PI says otherwise.
 
 ## 4. Where things live
@@ -56,6 +57,7 @@ methods-summary lines.
 - Bulky data on `/Volumes/Lexar/gbleed` (must be mounted). Qwen 8B/14B activations:
   `GBLEED_ACT_DIR=/Volumes/Lexar/gbleed/gender-s2/activations`. Gemma: `gemma-pod*/extract/`.
   Instruct stage A: `instruct-stageA/`. Rarity: `rarity-pod/`. Old worktrees: `archive/worktrees/`.
+  Character-study second copies: `character/main_v1/`, `character/gptoss_replication_v1/`.
 - Only remaining worktree: `worktrees/gender-character` (character study session's, branch `character`).
 - HF token: `~/.config/huggingface/gender-token`, passed into the pod process env only.
 - EDA exports: `eda/` (CC0-safe, no words) and `results/word_level/` (words + Glasgow, not CC0).

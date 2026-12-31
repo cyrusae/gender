@@ -19,7 +19,7 @@ interval above 0 with Zhou's 3 cues and just touching 0 with 87 cues.
   (`results/wordpair_persons{,_fr,_it}/per_noun.csv`, column `intrusion`): mean over the frozen feminine cues
   of 1/rank(masculine form) − 1/rank(feminine form), original space, 50k vocabulary. Nothing is rescored.
 - **Workforce composition:** $S_{BLS}$ = 100 − % women in the US BLS CPS Table 11 row the occupation's
-  English gloss maps to (2025 annual averages). Mapping: `data/occupation_mapping_b_v0.csv`, built by
+  English gloss maps to (2025 annual averages; *note added 2026-12-29:* the 2025 averages cover 11 months, without October, which BLS did not collect because of the government shutdown, and BLS calls them not strictly comparable with other years (from the table's own note, as read on 2026-12-27; not re-checked here). Of the 169 mapped words, 31 use a broader group's share and 1 pools rows (`data/occupation_mapping_b_v1.csv`, `share_from`)). Mapping: `data/occupation_mapping_b_v0.csv`, built by
   rule (`scripts/occupation_mapping_b_build.py`) and reviewed by the PI; unmapped occupations are left out
   and counted. Where BLS suppresses a detailed row's share, the broader group's share is used and flagged.
 - **French, own workforce (secondary):** $S_{INSEE}$ = 100 − % women in the French census 2021 detailed

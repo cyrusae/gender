@@ -1,0 +1,5 @@
+space,yardstick,anchors_agree,primary,verdict_primary,A,A_lo,A_hi,raw,loo_depends_on,S1-S6_depends_on,S4_broad_verdict,label
+original,english,True,inanimate,inconclusive,-3.375473737999358,-7.142958693003388,0.6040983742402332,-4.324984532107249,[],[],asymmetry: feminine further,
+original,native,True,inanimate,inconclusive,-1.486283293489148,-5.858745122412329,2.739480465706419,-1.9188656110796103,[],[],inconclusive,
+shift_ori,english,True,inanimate,inconclusive,0.5315998643524935,-3.06390285724925,4.2397064716634665,-0.4179109297553971,[],[],inconclusive,algebraically constrained (Z14)
+shift_ori,native,True,inanimate,inconclusive,2.5452205100303056,-1.6094350163619044,6.50419048276048,2.112638192439843,[],[],inconclusive,algebraically constrained (Z14)

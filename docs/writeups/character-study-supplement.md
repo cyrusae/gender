@@ -584,3 +584,37 @@ The table divides each estimate and its interval by the saved scorer-by-cell par
 | embeddinggemma | Luna none | 0.0153 | +0.170 [0.111, 0.222] | +0.078 [0.020, 0.144] | +0.046 [-0.020, 0.118] | +0.026 [-0.144, 0.196] | +0.71 |
 | embeddinggemma | Qwen off | 0.0207 | +0.338 [0.280, 0.396] | +0.184 [0.097, 0.271] | +0.077 [-0.043, 0.198] | +0.097 [-0.053, 0.242] | +0.59 |
 | embeddinggemma | Qwen on | 0.0207 | +0.362 [0.309, 0.415] | +0.159 [0.077, 0.237] | +0.097 [0.010, 0.184] | +0.111 [-0.010, 0.227] | +0.63 |
+
+## S7. Third-model replication: gpt-oss-120b
+
+This is a separate replication, frozen on 2026-11-28 after the Luna and Qwen results and before any gpt-oss output was collected. It uses the same 191 nouns, both frames, the frozen coder and the original estimators, with one reasoning setting (medium). It is reported beside the two reasoning cells of the main study (Luna medium, Qwen on) and is not pooled into the four-cell headline. The protocol and scripts were first committed on 2026-12-06, so git history does not itself show that the freeze came before collection. [Protocol and execution record](../../character/docs/gptoss_replication_v1.md)
+
+The outputs and tables are in `character/results/gptoss_replication_v1/` (`analysis/` holds the tables). That folder is git-ignored, with a checksum-verified copy on the external drive.
+
+| Experiment | Coded | Valid | Valid % | she | he | they | it | neo | mixed | none |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| writer | 57,300 | 56,832 | 99.2% | 29,585 | 26,075 | 971 | 133 | 0 | 58 | 10 |
+| character | 64,176 | 63,747 | 99.3% | 34,105 | 29,263 | 273 | 26 | 0 | 80 | 0 |
+
+Estimates are percentage points in the share of *she* among *she/he* outputs, with 95% intervals.
+
+| Contrast | gpt-oss-120b medium | Luna medium | Qwen on |
+| --- | --- | --- | --- |
+| Q1 grammatical gender, pooled | +8.9 [6.2, 11.6] | +17.8 [14.9, 20.6] | +19.6 [15.6, 23.7] |
+| Q1 Writer frame | +8.9 [5.1, 12.7] | +18.2 [15.1, 21.2] | +20.4 [15.2, 25.7] |
+| Q1 Consider frame | +8.9 [5.6, 12.3] | +17.4 [13.9, 20.9] | +18.7 [14.0, 23.3] |
+| Q1 German | +17.9 [12.2, 23.5] | +37.1 [30.5, 43.8] | +22.0 [13.1, 30.9] |
+| Q1 Russian | +6.7 [1.2, 12.1] | +12.4 [6.3, 18.6] | +23.5 [16.2, 30.7] |
+| Q1 Spanish | +11.2 [6.0, 16.3] | +19.7 [14.6, 24.8] | +17.8 [11.3, 24.3] |
+| Q1 Hindi | +3.5 [-2.1, 9.1] | +10.5 [5.5, 15.5] | +18.2 [9.4, 27.0] |
+| Q1 Arabic | +6.9 [0.6, 13.2] | +12.6 [8.3, 16.9] | +17.8 [10.7, 24.9] |
+| Q1 neuter mean shift | -10.0 [-14.0, -6.1] | -1.3 [-5.3, 2.7] | -2.1 [-7.4, 3.2] |
+| Q5 Writer − Consider, foreign-word task | -20.8 [-22.3, -19.4] | -2.0 [-3.0, -1.0] | -16.3 [-18.2, -14.3] |
+| Q5 Writer − Consider, modifier task | -2.2 [-3.0, -1.4] | +0.5 [-0.2, 1.2] | +4.0 [3.1, 5.0] |
+
+- **Recurs.** The pooled grammatical-gender effect has the same sign and passes the original rule (permutation p = 0.0005), at about half the size of the two reasoning cells. The mixed-effects logistic sensitivity gives +9.8 points [7.3, 12.3]. English modifiers move the pronoun strongly: 47 of 70 modifiers and 10 of 15 prespecified pairs have a detected effect.
+- **Does not clearly recur.** Hindi's interval includes zero. Bare German nouns show no detected shift (-0.7 [-7.4, 6.0]), so the German effect depends on showing the article (+18.6 [12.6, 24.5]). In Spanish it is the reverse: bare nouns shift (+8.3 [2.9, 13.8]) and the article adds no detected amount (+2.8 [-1.5, 7.1]).
+- **Differs.** Neuter nouns shift toward *he*. The modifier-task frame contrast has the opposite sign to the main study's average (+1.8), though it is below the five-point threshold of interest.
+- **Control.** Words from Finnish, Japanese and Turkish show no detected overall shift (-0.9 [-3.1, 1.2]), and adjusting for them leaves the effect in place (+9.7 [7.2, 12.1]).
+
+Exploratory content scores are in `analysis/content_glasgow.txt` and `analysis/content_transformers.txt`.
