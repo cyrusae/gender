@@ -1,4 +1,9 @@
-# Does a noun's grammatical gender move potency ratings? Pre-registration (DRAFT for PI review)
+# Does a noun's grammatical gender move potency ratings? Pre-registration (UNADOPTED DRAFT, parked 2026-12-31)
+
+> **Parked, not adopted.** The PI set this aside on 2026-12-31 to meet obligations to other
+> studies and will come back to it. Until the PI adopts it, nothing here is binding and nothing
+> may be run under it: no stimulus list is frozen, no prompt is fixed, and no model has been
+> queried. To pick it up, start at § Before adoption.
 
 Written 2026-12-31. **Nothing has been run.** No model has been queried on any item, scale or
 prompt below, and no number in this document comes from a model. Status: draft; it becomes

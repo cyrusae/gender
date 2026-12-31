@@ -88,7 +88,8 @@ stand"), explainers `docs/explainers/00–07`, preregs `docs/design/`. Drafts:
   2026-10-26: raw + chat formats A/U, no steering yet; code `chat_format.py`, `gbleed chat-extract`).
   Stage A pilot done on Gemma-3-4B-it (all Phase 3–4 verdicts as base; English-instruction
   formats collapse cross-language measures, exploratory); 12B-it and Qwen3-8B/14B await the PI.
-- **Potency ratings (human-task port; DRAFT, nothing run):** planning study 2026-12-29/31 chose
+- **Potency ratings (human-task port; UNADOPTED DRAFT, parked by the PI 2026-12-31, nothing run;
+  don't run or build under it until the PI returns to it):** planning study 2026-12-29/31 chose
   Konishi-style scale ratings of bare nouns as the first human experiment to give a model
   (`docs/design/followups/potency-ratings-prereg.md`, explainer 11). Awaits stimulus freeze (needs
   the kaikki dumps) and PI adoption; both arms (base by digit probability, chat by sampling).

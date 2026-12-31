@@ -21,6 +21,14 @@ this is a snapshot, and the repo is the record.
    30 jobs per model via `scripts/queue.sh`). The 4B-it pilot is done and recorded in the prereg.
 2. Stage B (steering) for instruct models: decided later by the prereg's rule; not started.
 
+- **Parked (2026-12-31): the potency-ratings pre-registration.**
+  `docs/design/followups/potency-ratings-prereg.md` is an unadopted draft. The PI set it aside
+  for more pressing obligations to other studies and will come back to it. Nothing may be run
+  under it meanwhile. When it is picked up: build and freeze the word lists (needs the kaikki
+  dumps), type in the two printed item lists with an English review sheet, fetch the replication's
+  open data, write the prompt frames with English glosses, then ask the PI to adopt. Explainer 11
+  and `docs/project-outline.md` §22 give the background.
+
 ## 3. Documentation updates
 
 **Done 2026-11-07** (PI away; commits 2689b02 … 455730b): CLAUDE.md state (character branch and
